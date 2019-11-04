@@ -14,8 +14,10 @@ Improve the structure and design of the Hack for LA website to achieve the follo
 
 ### [Resources](https://github.com/hackforla/website/wiki/resources)
 
+### [Tools](https://github.com/hackforla/website/wiki/tools)
+
 ### [Team](https://github.com/hackforla/website/wiki/team)
 
 ### [Agendas](https://github.com/hackforla/website/wiki/agendas)
 
-### **Deliverables**
+### [Deliverables](https://github.com/hackforla/website/wiki/deliverables)
