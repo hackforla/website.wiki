@@ -8,10 +8,10 @@ Improve the structure and design of the Hack for LA website to achieve the follo
 2. Support participation via providing: (a) Information about logistics of participation (b) Information about potential roles (c) Information about the projects.
 3. Create interest in financially supporting Hack for LA in both individual donors and corporate sponsors.
 
-**Resources**
+### **[Resources](https://github.com/hackforla/website/wiki/Resources)**
 
-**Team**
+### **Team**
 
-**Agendas**
+### **Agendas**
 
-**Deliverables**
+### **Deliverables**
