@@ -1,7 +1,7 @@
 ### Product Management
 
 [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit)  
-[Software Development Lifecycle Diagram](https://harishlingam-my.sharepoint.com/:u:/g/personal/hlingam_harishlingam_onmicrosoft_com/ETlHSoAGB-tLjFnZBX94DKsBt6ZgpyU81MbhdHw6o_Pv7w?e=RfB35Y)
+[Software Development Lifecycle Diagram](https://drive.google.com/file/d/1haWWzip-NyzXiWWmy616Sr7Gaux8l2wi/view?usp=sharing)
 
 ***
 
