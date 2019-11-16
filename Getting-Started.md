@@ -16,7 +16,7 @@ The below links provide a sequence of immediate action steps specific to you:
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
 
-UI Designer
+[UI Designer](https://github.com/hackforla/website/wiki/UI-Designer)
 
 UX Researcher
 
