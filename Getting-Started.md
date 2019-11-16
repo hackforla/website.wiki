@@ -19,4 +19,4 @@ Designer
 
 Project Manager
 
-[Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
+[Other](https://github.com/hackforla/website/wiki/Other-Volunteer)
