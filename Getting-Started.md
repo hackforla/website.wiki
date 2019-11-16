@@ -2,7 +2,7 @@
 
 Welcome to the Hack for LA website development team! This guide will help get you up to speed on what you need to know to get started as a member of the project.
 
-
+  
 ### Accessibility Standards
 
 Title III of the Americans with Disabilities Act (ADA) requires all websites are accessible to people with disabilities. The Web Content Accessibility Guidelines (WCAG) 2.0 Level AA are the current legal standard for website accessibility. 
@@ -10,7 +10,7 @@ Title III of the Americans with Disabilities Act (ADA) requires all websites are
 Please read: https://www.ada.gov/pcatoolkit/chap5toolkit.htm
 
 
-
+  
 ### Who are you?
 
 Use the links below to find a sequence of immediate action steps specific to you:
