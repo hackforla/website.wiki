@@ -12,4 +12,4 @@
 
 7. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
 
-7. Communicate with the product owner(s) to confirm your assignment to a task.
+8. Communicate with the product owner(s) to confirm your assignment to a task.
