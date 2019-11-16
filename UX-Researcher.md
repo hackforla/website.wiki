@@ -10,6 +10,6 @@
 
 6. Review the [Personas and User Stories Board](https://github.com/hackforla/website/projects/6).
 
-7. Review the [Side Redesign Planning Board](https://github.com/hackforla/website/projects/3).
+7. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
 8. Communicate with the product owner(s) to confirm your assignment to a task.
