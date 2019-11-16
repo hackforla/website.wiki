@@ -10,7 +10,7 @@
 
 6. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
-7. Review the [Side Redesign Planning Board](https://github.com/hackforla/website/projects/3). 
+7. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3). 
 
 8. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
 
