@@ -10,6 +10,8 @@
 
 6. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
-7. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify issues of interest.
+7. Learn how to use [Github Kanban boards](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit?usp=sharing).
 
-8. Communicate with the product owner(s) to confirm your assignment to a task.
+8. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify issues of interest.
+
+9. Communicate with the product owner(s) to confirm your assignment to a task.
