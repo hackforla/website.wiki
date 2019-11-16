@@ -20,6 +20,8 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI Designer](https://github.com/hackforla/website/wiki/UI-Designer)
 
+[Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)
+
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
 
 [Technical Writer]
