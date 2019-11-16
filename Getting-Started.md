@@ -12,7 +12,7 @@ Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.h
 
 ### Who are you?
 
-Find a sequence of immediate action steps specific to you:
+The below links provide a sequence of immediate action steps specific to you:
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
 
