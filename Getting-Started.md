@@ -1,6 +1,6 @@
 ### Introduction
 
-Welcome to the Hack for LA website development team! This guide will help get you up to speed on what you need to know to get started as a member of our project team.
+Welcome to the Hack for LA website development team! This guide will help get you up to speed on what you need to know to get started as a member of the project.
 
 ### Accessibility Standards
 
