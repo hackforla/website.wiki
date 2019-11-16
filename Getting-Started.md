@@ -9,6 +9,7 @@ Title III of the Americans with Disabilities Act (ADA) requires that all website
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
 
+***
 
 ### Who are you?
 
