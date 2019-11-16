@@ -15,7 +15,9 @@ Use the links below to find a sequence of immediate action steps specific to you
 
 [Developer](https://github.com/hackforla/website/wiki/Developer)
 
-Designer
+UI Designer
+
+UX Researcher
 
 Project Manager
 
