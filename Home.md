@@ -2,9 +2,6 @@
 
 
 ***
-
-### Getting Started
-
 ### Project Definition
 
 Redesign the structure and design of the Hack for LA website to achieve the following objectives:
@@ -12,6 +9,8 @@ Redesign the structure and design of the Hack for LA website to achieve the foll
 1. Create interest in participating with Hack for LA
 2. Support participation via providing: (a) Information about logistics of participation (b) Information about potential roles (c) Information about the projects
 3. Create interest in financially supporting Hack for LA in both individual donors and corporate sponsors
+
+### Getting Started
 
 ### [Tools](https://github.com/hackforla/website/wiki/tools)
 
