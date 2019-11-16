@@ -1,4 +1,4 @@
-Add yourself to the hfla-website Slack channel
+Add yourself to the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel
 
 Read the project [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)
 
