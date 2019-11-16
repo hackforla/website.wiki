@@ -1,6 +1,8 @@
-1. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
+1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). 
 
-2. Add yourself to the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
+2. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
+
+3. Add yourself to the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
 
 3. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
 
@@ -8,4 +10,6 @@
 
 5. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
 
-6. Communicate with the product owner(s) to confirm your assignment to a task.
+6. Become acquainted with the project's [analytics tools](https://github.com/hackforla/website/wiki/tools).
+
+7. Communicate with the product owner(s) to confirm your assignment to a task.
