@@ -1,6 +1,6 @@
 Acceptance Criteria  
-Epic 
-Kanban 
-Product Requirements Document  
+Epic   
+Kanban  
+Product Requirements Document   
 Scrum  
 User Story  
