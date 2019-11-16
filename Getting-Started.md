@@ -13,7 +13,7 @@ Please read: https://www.ada.gov/pcatoolkit/chap5toolkit.htm
 
 Use the links below to find a sequence of immediate action steps specific to your function:
 
-[Web Developer](https://github.com/hackforla/website/wiki/Developer)
+[Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
 
 UI Designer
 
