@@ -21,3 +21,5 @@ Redesign the structure and design of the Hack for LA website to achieve the foll
 ### [Agendas](https://github.com/hackforla/website/wiki/agendas)
 
 ### [Deliverables](https://github.com/hackforla/website/wiki/deliverables)
+
+### Glossary of Terms
