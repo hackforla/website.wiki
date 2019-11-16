@@ -1,4 +1,4 @@
-1. Get an overview of the project by reading the Product Requirements Document
+1. Get an overview of the project from the Wiki
 
 2. Meet a Hack for LA co-host to discuss your interest and background
 
