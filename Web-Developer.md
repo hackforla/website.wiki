@@ -2,10 +2,12 @@
 
 2. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
 
-3. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
+3. Set up third-party tools to verify WCAG 2.0 compliance.
 
-4. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
+4. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
 
-5. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify issues of interest.
+5. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
-6. Communicate with the product owner(s) to confirm your assignment to a task.
+6. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify issues of interest.
+
+7. Communicate with the product owner(s) to confirm your assignment to a task.
