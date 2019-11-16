@@ -16,9 +16,9 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
 
-[UI Designer](https://github.com/hackforla/website/wiki/UI-Designer)
-
 [UX Researcher](https://github.com/hackforla/website/wiki/UX-Researcher)
+
+[UI Designer](https://github.com/hackforla/website/wiki/UI-Designer)
 
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
 
