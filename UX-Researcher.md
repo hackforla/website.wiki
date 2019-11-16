@@ -12,4 +12,6 @@
 
 7. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
-8. Communicate with the product owner(s) to confirm your assignment to a task.
+8. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
+
+9. Communicate with the product owner(s) to confirm your assignment to a task.
