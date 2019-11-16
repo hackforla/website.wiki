@@ -8,4 +8,4 @@
 
 5. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2)
 
-6. Identify project cards of interest and communicate with the product owner(s)
+6. Identify any Project Cards of interest and communicate to the product owner(s)
