@@ -11,7 +11,7 @@ Please read: https://www.ada.gov/pcatoolkit/chap5toolkit.htm
 
 ### Who are you?
 
-Use the links below to find a sequence of immediate action steps specific to your function:
+Use the links below to find a sequence of immediate action steps specific to you:
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
 
