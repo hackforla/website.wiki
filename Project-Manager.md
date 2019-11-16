@@ -4,6 +4,8 @@
 
 3. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
 
-4. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
+4. Review the [Side Redesign Planning Board](https://github.com/hackforla/website/projects/3). 
 
-5. Communicate with the product owner(s) to confirm your assignment to a task.
+5. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
+
+6. Communicate with the product owner(s) to confirm your assignment to a task.
