@@ -1,6 +1,6 @@
-1. Add yourself to the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
+1. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
 
-2. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
+2. Add yourself to the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
 
 3. Set up third-party tools to verify [WCAG 2.0](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance) compliance.
 
