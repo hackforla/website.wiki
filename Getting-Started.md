@@ -18,7 +18,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI Designer](https://github.com/hackforla/website/wiki/UI-Designer)
 
-UX Researcher
+[UX Researcher](https://github.com/hackforla/website/wiki/UX-Researcher)
 
 Project Manager
 
