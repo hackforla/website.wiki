@@ -2,7 +2,7 @@
 
 2. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
 
-3. Set up third-party tools to verify [WCAG 2.0](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance).
+3. Set up third-party tools to verify [WCAG 2.0](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance) compliance.
 
 4. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
 
