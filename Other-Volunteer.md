@@ -4,4 +4,4 @@
 
 3. Join the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel
 
-4. Chat with a product owner or project manager by Slack
+4. Chat with the product owner or project manager by Slack
