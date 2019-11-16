@@ -12,11 +12,11 @@ Redesign the structure and design of the Hack for LA website to achieve the foll
 
 ### Getting Started
 
+### [Team](https://github.com/hackforla/website/wiki/team)
+
 ### [Tools](https://github.com/hackforla/website/wiki/tools)
 
 ### [Resources](https://github.com/hackforla/website/wiki/resources)
-
-### [Team](https://github.com/hackforla/website/wiki/team)
 
 ### [Agendas](https://github.com/hackforla/website/wiki/agendas)
 
