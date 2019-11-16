@@ -24,6 +24,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
 
-[Technical Writer]
+[Copywriter](https://github.com/hackforla/website/wiki/Copywriter)
 
 [Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
