@@ -6,6 +6,6 @@
 
 4. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)
 
-5. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2)
+5. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify issues of interest
 
-6. Identify any Project Cards of interest and communicate to the product owner(s)
+6. Communicate with the product owner(s) to confirm your assignment to a task
