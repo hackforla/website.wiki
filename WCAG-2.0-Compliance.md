@@ -1,4 +1,4 @@
-Use the following tools to ensure development code is accessibility compliant:
+Use the following tools to ensure that development code is accessibility compliant:
 
 [aXe](https://www.deque.com/axe/)  
 [SiteImprove](https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc)  
