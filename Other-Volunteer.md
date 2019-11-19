@@ -2,7 +2,7 @@
 
 2. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
 
-3. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
+3. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
 4. Meet a Hack for LA co-host to discuss your interest and background.
 
