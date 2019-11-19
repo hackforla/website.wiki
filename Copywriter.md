@@ -8,7 +8,7 @@
 
 5. Review existing copy on the [Hack for LA website](https://www.hackforla.org).
 
-6. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
+6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
 7. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
 
