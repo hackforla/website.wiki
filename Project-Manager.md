@@ -12,8 +12,6 @@
 
 7. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3). 
 
-8. Review the [Infrastructure and Operations Board](https://github.com/hackforla/website/projects/5).
+8. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
 
-9. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
-
-10. Communicate with the product owner(s) to confirm your assignment to a task.
+9. Communicate with the product owner(s) to confirm your assignment to a task.
