@@ -6,6 +6,4 @@
 
 4. Meet a Hack for LA co-host to discuss your interest and background.
 
-5. Join the [hfla-website](https://hackforla.slack.com/archives/C4UM52W93) Slack channel.
-
-6. Chat with the product owner(s) or project manager by Slack.
+6. Chat with the product owner(s) or project manager by Slack or in person.
