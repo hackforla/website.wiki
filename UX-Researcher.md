@@ -1,6 +1,6 @@
 1. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
 
-2. NSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW
+2. INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW.
 
 3. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
