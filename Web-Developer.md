@@ -12,6 +12,6 @@
 
 7. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify an actionable backlog item.
 
-8. Communicate to product owner(s) your interest in being assigned a task.
+8. Communicate with PM your interest in being assigned a task.
 
 9. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
