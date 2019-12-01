@@ -4,12 +4,12 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 
 ***
 
-### First Things First
+### First things first
 1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) slack channel and introduce yourself.
 2. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). 
 3. Let the PM know that you have added your info.
 
-### Accessibility Standards
+### Accessibility standards
 
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility. 
 
