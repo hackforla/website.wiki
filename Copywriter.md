@@ -1,6 +1,6 @@
 1. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).
 
-2. INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW
+2. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]
 
 3. Review existing copy on the [Hack for LA website](https://www.hackforla.org).
 
