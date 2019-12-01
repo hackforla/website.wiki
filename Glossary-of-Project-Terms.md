@@ -13,7 +13,7 @@ _Project management_
 </dl>  
 <br>
 
-_Architecture_
+_Redesign architecture_
 
 <dl>
 <dt>current-projects</dt>
