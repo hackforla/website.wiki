@@ -6,7 +6,7 @@
 
 4. Review existing copy on the [Hack for LA website](https://www.hackforla.org).
 
-5. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
+5. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item, if available.
 
 6. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
 
