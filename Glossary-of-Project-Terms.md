@@ -10,7 +10,8 @@ _Project management_
 <dt>kanban</dt>
 <br></br>
 <dd>
-</dl>
+</dl>  
+<br>
 
 _Architecture_
 
@@ -38,6 +39,7 @@ _Architecture_
 <br></br>
 <dd>To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
 </dl>  
+<br>
 
 _Scrum methodology_
 
