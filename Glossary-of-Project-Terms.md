@@ -1,8 +1,10 @@
+### Project management  
+
 **agile**  
 
 **kanban**  
 
-**pages**  
+### Website pages  
 
 <dl>
 <dt>current-projects</dt>
@@ -22,7 +24,7 @@ To be created is a new projects.html (or similar) file, which is linked and foun
 
 To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
 
-**scrum**  
+### Scrum methodology
 
 **acceptance criteria**  
 
