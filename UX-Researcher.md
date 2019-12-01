@@ -1,6 +1,6 @@
-1. Read the [Product Requirements Document](https://docs.google.com/document/d/15dAMDNknWGoyYfbHxq7JMlruePoNMmdl/edit).
+1. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project)
 
-2. INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW.
+2. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW.]
 
 3. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
@@ -9,3 +9,5 @@
 5. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
 6. Communicate with the product owner(s) to confirm your assignment to a task.
+
+7. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms)
