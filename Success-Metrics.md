@@ -1,9 +1,9 @@
-Potential KPI targets include:  
+KPI targets may include:  
 
 • Increase average weekly site-specific meetup foot traffic by X% in 3 months
 • Increase average project-specific membership by Y% in 3 months  
 
-Potential product and volunteer metrics include:  
+Product and volunteer success metrics may include:  
 
 • Home page bounce rate
 
