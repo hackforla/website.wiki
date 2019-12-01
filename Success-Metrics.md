@@ -21,4 +21,6 @@
 
 • Net Promotor Score  
 
+***
+
 **Note:** These metrics may evolve to better meet the priorities of product development at any given time.
