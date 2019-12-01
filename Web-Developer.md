@@ -10,7 +10,7 @@
 
 6. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]
 
-7. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify actionable backlog item.
+7. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify an actionable backlog item.
 
 8. Communicate to product owner(s) your interest in being assigned a task.
 
