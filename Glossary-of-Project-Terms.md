@@ -12,7 +12,7 @@
 <dd>
 </dl>
 
-### Web pages  
+### Architecture
 
 <dl>
 <dt>current-projects</dt>
@@ -25,24 +25,49 @@
 <dt>donor page</dt>
 <br></br>
 <dd>To be create is a new donor.html (or similar) file, which is linked and found by clicking the Donor” menu item on the home page (possible “www.hackforla.org/donor.html”). This page will provide information about Hack for LA donors, including level of sponsorship and recognition for contributions made.  
-</dl>
+</dl>  
 
-projects page 
+<dl>
+<dt>projects page</dt>
+<br></br>
+<dd>To be created is a new projects.html (or similar) file, which is linked and found by clicking the “Project” menu item on the home page (possibly “www.hackforla.org/projects.html”). This page will display all projects and a filter for finding projects that interest the user.  
+</dl>  
 
-To be created is a new projects.html (or similar) file, which is linked and found by clicking the “Project” menu item on the home page (possibly “www.hackforla.org/projects.html”). This page will display all projects and a filter for finding projects that interest the user.  
-
-single project page
-
-To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
+<dl>
+<dt>single project page</dt>
+<br><br>
+<dd>To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
+</dl>  
 
 ### Scrum methodology
 
-acceptance criteria
+<dl>
+<dt>acceptance criteria</dt>
+<br></br>
+<dd>Predefined conditions that a software product must satisfy in order to mark a user story complete.
+</dl>  
 
-epic
+<dl>
+<dt>epic</dt>
+<br></br>
+<dd>A large body of work that can be broken down into a number of smaller user stories. 
+</dl>  
 
-sprint
+<dl>
+<dt>sprint</dt>
+<br></br>
+<dd>Also known as an <i>iteration</i>
+<dd>A short period in which the development team implements and delivers a discrete and potentially shippable application increment (e.g. a working milestone version).
+</dl>  
 
-user story
+<dl>
+<dt>user story</dt>
+<br></br>
+<dd>Development tasks often expressed as “persona + need + purpose."
+</dl>  
 
-velocity
+<dl>
+<dt>velocity</dt>
+<br></br>
+<dd>The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues.
+</dl>  
