@@ -6,7 +6,6 @@ Earlier HFLA discovery research found that ~25% of survey respondents felt the w
 
 The current presentation of project cards on the home page forces users to scroll in a cumbersome way through one or more pages. This makes it difficult to find and locate projects of interest quickly. Furthermore, project cards do not provide a clear call to action to prospective volunteers.  
 
-![Screenshot of projects page on existing website](https://drive.google.com/file/d/1IBQ-CiqMkXnFPpHNq8pFAdwarqnQM55d/view?usp=sharing)
 
 ### What are our objectives?  
 
