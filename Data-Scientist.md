@@ -14,6 +14,6 @@
 
 8. Become acquainted with the project's [analytics tools](https://github.com/hackforla/website/wiki/tools).
 
-9. Communicate with the product owner(s) to confirm your assignment to a task.
+9. Communicate with PM your interest in being assigned a task.
 
 10. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
