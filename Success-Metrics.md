@@ -1,5 +1,9 @@
 We have identified several preliminary KPIs and metrics that will allow the project team to gauge success in resolving the established objectives. These KPIs and metrics may change over time to better reflect the priorities of product development at any given time. Any feedback that may improve our analytic measures is welcome.
 
+
+***
+
+
 **KPI targets may include:**  
 
 1. Increase average weekly site-specific meetup foot traffic by X% in 3 months
