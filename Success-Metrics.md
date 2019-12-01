@@ -1,3 +1,5 @@
+We have identified several preliminary KPIs and metrics that will allow the project team to gauge its success. These KPIs and metrics may change over time to better reflect the priorities of product development at a given time. Input and feedback to inform our analytics is welcome.
+
 **KPI targets may include:**  
 
 1. Increase average weekly site-specific meetup foot traffic by X% in 3 months
@@ -20,7 +22,3 @@
 7. Monthly attendee churn rate = Volunteers lost / Total volunteers
 
 8. Net Promotor Score  
-
-***
-
-**Note:** The aforementioned KPIs and metrics may evolve to better meet the priorities of product development at any given time.
