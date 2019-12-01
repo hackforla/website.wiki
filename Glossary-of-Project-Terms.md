@@ -17,13 +17,15 @@
 <dl>
 <dt>current-projects</dt>
 <br></br>
-<dd>Also known as <i>home page projects</i>
+<dd>Also known as <i>home page projects</I>.
 <dd>Refers to the current projects section of the home page. It is also referenced by the “current-projects.html” file.
 </dl>  
 
-donor page 
-
-To be create is a new donor.html (or similar) file, which is linked and found by clicking the Donor” menu item on the home page (possible “www.hackforla.org/donor.html”). This page will provide information about Hack for LA donors, including level of sponsorship and recognition for contributions made.  
+<dl>
+<dt>donor page</dt>
+<br></br>
+<dd>To be create is a new donor.html (or similar) file, which is linked and found by clicking the Donor” menu item on the home page (possible “www.hackforla.org/donor.html”). This page will provide information about Hack for LA donors, including level of sponsorship and recognition for contributions made.  
+</dl>
 
 projects page 
 
