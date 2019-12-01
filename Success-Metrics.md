@@ -1,9 +1,9 @@
-**KPI success targets may include:  **
+**KPI success targets may include:**  
 
 • Increase average weekly site-specific meetup foot traffic by X% in 3 months
 • Increase average project-specific membership by Y% in 3 months  
 
-**Product and volunteer success metrics may include:  **
+**Product and volunteer success metrics may include:**  
 
 • Home page bounce rate
 
