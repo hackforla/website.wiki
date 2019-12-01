@@ -6,7 +6,7 @@
 
 **current-projects**  
 
-Also known as home page projects page
+Also known as home page projects page  
 Refers to the current projects section of the home page. It is also referenced by the “current-projects.html” file.
 
 **donor page**  
