@@ -10,6 +10,6 @@
 
 6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item.
 
-7. Communicate with the product owner(s) to confirm your assignment to a task.
+7. Communicate with PM your interest in being assigned a task.
 
 8. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
