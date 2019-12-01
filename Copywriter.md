@@ -10,6 +10,6 @@
 
 6. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
 
-7. Communicate with the product owner(s) to confirm your assignment to a task.  
+7. Communicate with PM your interest in being assigned a task.
 
 8. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
