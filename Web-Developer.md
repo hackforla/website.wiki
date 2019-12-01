@@ -10,8 +10,10 @@
 
 6. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]
 
-7. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify issues of interest/capability from the Prioritized Backlog.
+7. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify actionable item from the prioritized backlog.
 
-8. Communicate with the product owner(s) to confirm your assignment to a task.
+think about actionable prioritized backlog item (iii) communicate to PM interest in being assigned a task.
+
+8. Communicate to product owner(s) your interest in being assigned a task.
 
 9. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
