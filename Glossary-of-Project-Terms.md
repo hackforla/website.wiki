@@ -2,9 +2,9 @@
 
 **agile**  
 
-**kanban**  
+**kanban**    
 
-### Website pages  
+### Web pages  
 
 <dl>
 <dt>current-projects</dt>
