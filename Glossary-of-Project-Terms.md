@@ -1,8 +1,16 @@
-### Project management
+### Project management  
 
-**agile**  
+<dl>
+<dt>agile</dt>
+<br></br>
+<dd>
+</dl>  
 
-**kanban**    
+<dl>
+<dt>kanban</dt>
+<br></br>
+<dd>
+</dl>
 
 ### Web pages  
 
@@ -10,28 +18,29 @@
 <dt>current-projects</dt>
 <br></br>
 <dd>Also known as <i>home page projects</i>
-<dd>Refers to the current projects section of the home page. It is also referenced by the “current-projects.html” file.</dl>  
+<dd>Refers to the current projects section of the home page. It is also referenced by the “current-projects.html” file.
+</dl>  
 
-**donor page**  
+donor page 
 
 To be create is a new donor.html (or similar) file, which is linked and found by clicking the Donor” menu item on the home page (possible “www.hackforla.org/donor.html”). This page will provide information about Hack for LA donors, including level of sponsorship and recognition for contributions made.  
 
-**projects page**  
+projects page 
 
 To be created is a new projects.html (or similar) file, which is linked and found by clicking the “Project” menu item on the home page (possibly “www.hackforla.org/projects.html”). This page will display all projects and a filter for finding projects that interest the user.  
 
-**single project page**  
+single project page
 
 To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
 
 ### Scrum methodology
 
-**acceptance criteria**  
+acceptance criteria
 
-**epic**  
+epic
 
-**sprint**  
+sprint
 
-**user story**  
+user story
 
-**velocity**  
+velocity
