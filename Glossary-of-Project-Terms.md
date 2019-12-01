@@ -73,3 +73,9 @@ _Scrum methodology_
 <br></br>
 <dd>The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues.
 </dl>  
+
+
+***
+
+**Sources**  
+Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
