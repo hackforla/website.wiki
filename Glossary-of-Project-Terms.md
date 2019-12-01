@@ -12,7 +12,7 @@ _Project management_
 <dd>
 </dl>
 
-### Architecture
+_Architecture_
 
 <dl>
 <dt>current-projects</dt>
@@ -39,7 +39,7 @@ _Project management_
 <dd>To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
 </dl>  
 
-### Scrum methodology
+_Scrum methodology_
 
 <dl>
 <dt>acceptance criteria</dt>
