@@ -9,9 +9,12 @@ The current presentation of project cards on the home page forces users to scrol
 
 ### What are our objectives?  
 
-1. To present interested volunteers a clear and compelling value proposition for participation in projects.
+1. To present interested volunteers a clear and compelling value proposition for participation in projects.  
+
 2. To provide interested volunteers an idea of which project(s) they may want to join.  
-3. To enable interested volunteers to identify and join projects that align with both their interest areas and skills.
+
+3. To enable interested volunteers to identify and join projects that align with both their interest areas and skills.  
+
 4. To enable volunteers to quickly find all information that they seek from the website.
 
 
