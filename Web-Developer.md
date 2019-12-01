@@ -1,6 +1,6 @@
 1. Read the development [Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment.
 
-2. Set up two-factor authentication in your GitHub account. It is recommended (but optional) that you set your Hack for LA membership public.
+2. Set up two-factor authentication in your GitHub account. It is recommended (but optional) that you set your Hack for LA membership to public.
 
 3. Set up third-party tools to verify [WCAG 2.0](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance) compliance.
 
