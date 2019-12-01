@@ -3,13 +3,13 @@ _Project management_
 <dl>
 <dt>agile</dt>
 <br></br>
-<dd>An iterative approach to project management and software development that helps teams deliver value to their customers faster and with fewer headaches. Instead of betting everything on a "big bang" launch, an agile team delivers work in small, but consumable, increments.
+<dd>An iterative approach to project management and software development that helps teams deliver value to their customers faster and with fewer headaches. Instead of betting everything on a "big bang" launch, an agile team delivers work in small, but consumable, increments.[1]
 </dl>  
 
 <dl>
 <dt>kanban</dt>
 <br></br>
-<dd>A popular framework used to implement agile software development. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.
+<dd>A popular framework used to implement agile software development. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.[1]
 </dl>  
 <br>
 
@@ -52,30 +52,30 @@ _Scrum methodology_
 <dl>
 <dt>epic</dt>
 <br></br>
-<dd>A large body of work that can be broken down into a number of smaller user stories. 
+<dd>A large body of work that can be broken down into a number of smaller user stories.[1]
 </dl>  
 
 <dl>
 <dt>sprint</dt>
 <br></br>
 <dd>Also known as an <i>iteration</I>.
-<dd>A short period in which the development team implements and delivers a discrete and potentially shippable application increment (e.g. a working milestone version).
+<dd>A short period in which the development team implements and delivers a discrete and potentially shippable application increment (e.g. a working milestone version).[1]
 </dl>  
 
 <dl>
 <dt>user story</dt>
 <br></br>
-<dd>Development tasks often expressed as “persona + need + purpose."
+<dd>Development tasks often expressed as “persona + need + purpose."[1]
 </dl>  
 
 <dl>
 <dt>velocity</dt>
 <br></br>
-<dd>The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues.
+<dd>The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues.[1]
 </dl>  
 
 
 ***
 
-### Sources  
-Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
+### References
+1. Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
