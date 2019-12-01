@@ -23,4 +23,4 @@
 
 ***
 
-**Note:** The aforementioned KPIs and metrics will evolve to better meet the priorities of product development at any given time.
+**Note:** The aforementioned KPIs and metrics may evolve to better meet the priorities of product development at any given time.
