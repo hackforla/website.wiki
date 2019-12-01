@@ -13,7 +13,7 @@ _Project management_
 </dl>  
 <br>
 
-_Redesign architecture_
+_Website architecture_
 
 <dl>
 <dt>current-projects</dt>
