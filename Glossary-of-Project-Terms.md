@@ -35,7 +35,7 @@
 
 <dl>
 <dt>single project page</dt>
-<br><br>
+<br></br>
 <dd>To be created is a new project-template.html file (or similar), which provides a deep dive into a single project. This page will have expanded information like team members and links for both the new potential volunteer and the team members.   
 </dl>  
 
