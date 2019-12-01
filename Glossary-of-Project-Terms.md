@@ -77,5 +77,5 @@ _Scrum methodology_
 
 ***
 
-**Sources**  
+### Sources  
 Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
