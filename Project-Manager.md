@@ -8,9 +8,9 @@
 
 5. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
-6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3). 
+6. Review our [success metrics](https://github.com/hackforla/website/wiki/Success-Metrics).
 
-7. Review our [success metrics](https://github.com/hackforla/website/wiki/Success-Metrics).
+7. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item.
 
 8. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
 
