@@ -3,13 +3,13 @@ _Project management_
 <dl>
 <dt>agile</dt>
 <br></br>
-<dd>
+<dd>An iterative approach to project management and software development that helps teams deliver value to their customers faster and with fewer headaches. Instead of betting everything on a "big bang" launch, an agile team delivers work in small, but consumable, increments.
 </dl>  
 
 <dl>
 <dt>kanban</dt>
 <br></br>
-<dd>
+<dd>A popular framework used to implement agile software development. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.
 </dl>  
 <br>
 
