@@ -1,4 +1,4 @@
-_Project management  _
+_Project management_
 
 <dl>
 <dt>agile</dt>
