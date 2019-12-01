@@ -2,7 +2,7 @@
 
 2. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
 
-3. Set up two-factor authentication in your GitHub account. It is recommended (but optional) that you set your Hack for LA membership public.  
+3. Set up two-factor authentication in your GitHub account. It is recommended (but optional) that you set your Hack for LA membership to public.  
 
 4. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]
 
