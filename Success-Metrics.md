@@ -1,4 +1,4 @@
-We have identified several preliminary KPIs and metrics that will allow the project team to gauge its success. These KPIs and metrics may change over time to better reflect the priorities of product development at a given time. Input and feedback to inform our analytics is welcome.
+We have identified several preliminary KPIs and metrics that will allow the project team to gauge success in satisfying its established objectives. These KPIs and metrics may change over time to better reflect the priorities of product development at a given time. Input and feedback to inform our analytics is welcome.
 
 **KPI targets may include:**  
 
