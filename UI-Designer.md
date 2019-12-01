@@ -8,7 +8,7 @@
 
 5. Review the [Personas and User Stories Board](https://github.com/hackforla/website/projects/6).
 
-6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
+6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item.
 
 7. Communicate with the product owner(s) to confirm your assignment to a task.
 
