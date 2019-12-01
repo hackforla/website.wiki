@@ -7,7 +7,7 @@
 <dl>
 <dt>current-projects</dt>
 
-<dd>Also known as home page projects page
+<dd>Also known as _home page projects_
 <dd>Refers to the current projects section of the home page. It is also referenced by the “current-projects.html” file.</dl>  
 
 **donor page**  
