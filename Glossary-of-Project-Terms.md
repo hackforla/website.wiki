@@ -56,7 +56,7 @@
 <dl>
 <dt>sprint</dt>
 <br></br>
-<dd>Also known as an <i>iteration</i>
+<dd>Also known as an <i>iteration</I>.
 <dd>A short period in which the development team implements and delivers a discrete and potentially shippable application increment (e.g. a working milestone version).
 </dl>  
 
