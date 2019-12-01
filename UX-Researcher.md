@@ -1,13 +1,15 @@
 1. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).
 
-2. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW.]
+2. Set up two-factor authentication on GitHub account. It is recommended (but optional) that you set your Hack for LA membership public.
 
-3. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
+3. [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW.]
 
-4. Review the [Personas and User Stories Board](https://github.com/hackforla/website/projects/6).
+4. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
-5. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
+5. Review the [Personas and User Stories Board](https://github.com/hackforla/website/projects/6).
 
-6. Communicate with the product owner(s) to confirm your assignment to a task.
+6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
-7. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
+7. Communicate with the product owner(s) to confirm your assignment to a task.
+
+8. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
