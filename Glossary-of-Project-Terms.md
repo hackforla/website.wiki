@@ -1,5 +1,7 @@
 _Project management_
 
+
+
 <dl>
 <dt>agile</dt>
 <br></br>
@@ -10,6 +12,13 @@ _Project management_
 <dt>kanban</dt>
 <br></br>
 <dd>A popular framework used to implement agile software development. Work items are represented visually on a kanban board, allowing team members to see the state of every piece of work at any time.[2]
+</dl>  
+<br>
+
+<dl>
+<dt>scrum</dt>
+<br></br>
+<dd>A software development framework that describes a set of meetings, tools, and roles that work in concert to help teams structure and manage their work. Scrum encourages teams to learn through experiences, self-organize while working on a problem, and reflect on their wins and losses to continuously improve.[2]
 </dl>  
 <br>
 
