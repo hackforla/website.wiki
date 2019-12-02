@@ -5,7 +5,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 ***
 
 ### Let's Go!
-(if you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), start there)
+If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), start there.
 1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) slack channel and introduce yourself.
 2. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). 
 3. Let the PM know that you have added your info.
