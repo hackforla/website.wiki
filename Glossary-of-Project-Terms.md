@@ -53,6 +53,7 @@ _Scrum methodology_
 <br></br>
 <dd>The average amount of work a scrum team completes during a sprint. This can be measured in either "story points" or number of issues.[2]
 </dl>  
+<br>
 
 _Site architecture_
 
