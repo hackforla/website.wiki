@@ -1,6 +1,6 @@
 _Project management_  
 
-The practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time.  
+The practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time. [3]
 
 <dl>
 <dt>agile</dt>
@@ -91,3 +91,4 @@ The below terms describe product development milestones for HFLA Website 2.0.
 ### References
 1. Altexsoft blog. https://www.altexsoft.com/blog/. Retrieved 1 December 2019.
 2. Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
+3. Scrum (software development). Wikipedia. https://en.wikipedia.org/wiki/Scrum_(software_development). Retrieved 1 December 2019.
