@@ -22,4 +22,4 @@ Redesign the structure and design of the Hack for LA website to achieve the foll
 
 ### [Deliverables](https://github.com/hackforla/website/wiki/deliverables)
 
-### Glossary
+### [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms)
