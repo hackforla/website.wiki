@@ -1,6 +1,6 @@
 _Project management_  
 
-Project management is the practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time.  
+The practice of initiating, planning, executing, controlling, and closing the work of a team to achieve specific goals and meet specific success criteria at the specified time.  
 
 <dl>
 <dt>agile</dt>
