@@ -57,7 +57,7 @@ _Scrum methodology_
 
 _Site architecture_
 
-The below terms refer to product development milestones for HFLA Website 2.0.
+The below terms describe product development milestones for HFLA Website 2.0.
 
 <dl>
 <dt>current-projects</dt>
