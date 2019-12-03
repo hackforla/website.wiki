@@ -17,5 +17,7 @@ The current presentation of project cards on the home page forces users to scrol
 
 * To enable volunteers to quickly find all information that they seek from the website.
 
+* To generate financial support for Hack for LA from individual donors and institutional sponsors.
+
 
  
