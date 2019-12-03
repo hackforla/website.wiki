@@ -1,4 +1,4 @@
-### Welcome to the HFLA Website Wiki!
+### Welcome to the HackForLA.org Website Wiki!
 
 
 ***
