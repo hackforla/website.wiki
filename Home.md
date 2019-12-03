@@ -1,4 +1,4 @@
-### Welcome to the HackForLA.org Website Wiki!
+### Welcome to the HackforLA.org Website Wiki!
 
 
 ***
