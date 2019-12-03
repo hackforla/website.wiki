@@ -8,4 +8,4 @@
 
 5. Chat with the product owner(s) or project manager by Slack or in person.  
 
-6. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
+6. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
