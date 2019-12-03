@@ -2,7 +2,7 @@
 
 2. Set up two-factor authentication in your GitHub account. It is recommended (but optional) that you set your Hack for LA membership to public.
 
-3. Set up third-party tools to verify [WCAG 2.0](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance) compliance.
+3. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up third-party tools for compliance testing.
 
 4. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).
 
