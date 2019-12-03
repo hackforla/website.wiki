@@ -16,4 +16,4 @@
 
 9. Communicate with PM your interest in being assigned a task.
 
-10. Review the [Glossary of Project Terms](https://github.com/hackforla/website/wiki/Glossary-of-Project-Terms).
+10. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
