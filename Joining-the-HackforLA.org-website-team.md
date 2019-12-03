@@ -21,15 +21,13 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
 
-[UX Researcher](https://github.com/hackforla/website/wiki/UX-Researcher)
-
-[UI Designer](https://github.com/hackforla/website/wiki/UI-Designer)
+[UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)
 
 [Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)
 
-[Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
-
 [Copywriter](https://github.com/hackforla/website/wiki/Copywriter)
+
+[Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
 
 [Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
 
