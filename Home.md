@@ -12,7 +12,7 @@ Redesign the structure and design of the Hack for LA website to achieve the foll
 
 ### [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project)
 
-### [Join the HackforLA.org Website Team](https://github.com/hackforla/website/wiki/Joining-the-HackforLA.org-website-team)
+### [Joining the HackforLA.org Website Team](https://github.com/hackforla/website/wiki/Joining-the-HackforLA.org-website-team)
 
 ### [Team](https://github.com/hackforla/website/wiki/team)
 
