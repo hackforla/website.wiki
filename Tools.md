@@ -11,8 +11,6 @@
 [Stakeholder Government Survey](https://www.hackforla.org/survey4)  
 [Project Leader Survey](https://www.hackforla.org/survey5)  
 
-***
-
 ### Product Analytics
 
 [Hotjar](https://www.hotjar.com)  
