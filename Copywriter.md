@@ -1,4 +1,4 @@
-1. Review existing copy on the [Hack for LA website](https://www.hackforla.org).
+1. Review existing copy on the <a href="https://www.hackforla.org" target="_blank">Hack for LA website.</a>
 
 2. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item, if available.
 
