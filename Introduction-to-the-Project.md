@@ -9,7 +9,7 @@ The current presentation of project cards on the home page forces users to scrol
 
 ### What are our guiding objectives?  
 
-* To present interested volunteers a clear and compelling value proposition for participation in projects.  
+* To present interested volunteers a clear and compelling value proposition for participation in Hack for LA.  
 
 * To enable interested volunteers to identify and join projects that align with both their interest areas and skills.  
 
