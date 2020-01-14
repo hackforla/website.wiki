@@ -6,7 +6,7 @@ We have identified several preliminary KPIs and metrics that will allow the proj
 
 **KPI targets may include:**  
 
-1. Increase average weekly site-specific meetup foot traffic by X% in 3 months
+1. Increase average weekly site-specific meetup foot traffic by X% in 3 months  
 2. Increase average project-specific membership by Y% in 3 months  
 
 **Web metrics may include:**  
