@@ -11,7 +11,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 3. Accept the Google Drive invite after you've been added.
 4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). 
 5. Slack the PM to confirm that you have added yourself to the Team Roster.
-6. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).
+6. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
 _7. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]._
 
 ***
