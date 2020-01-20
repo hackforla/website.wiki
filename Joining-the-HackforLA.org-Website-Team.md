@@ -10,7 +10,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 2. Slack our PM [Harish](https://app.slack.com/team/ULYUA6MNF) with your email address.
 3. Accept your Google Drive invite to access the shared folder.
 4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
-5. Slack the PM the message "Added to Roster."
+5. Slack the PM the message, "Added to Roster."
 6. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
 
 *7. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
