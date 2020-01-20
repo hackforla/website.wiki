@@ -12,7 +12,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). Then, Slack our PM with "Added to Roster".
 5. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
 
-*7. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
+*6. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
 *This step is under development.
 ***
 
