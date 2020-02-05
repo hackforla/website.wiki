@@ -9,9 +9,17 @@ alt:
 image-hero:
 alt-hero:
 links: 
-  - name: link text here
-    url: https://www.example.com
-    show_at_top: true
+  - name: Github
+    url: 'https://www.example.com'
+  - name: Slack
+    url: 'https://www.example.com'
+  - name: Testing Site
+    url: 'https://www.example.com'
+  - name: Live Site
+    url: 'https://www.example.com'
+# unused links can be commented out
+  # - name: Showcase deck
+  #   url: ''
 name:
 url:
 partner:
