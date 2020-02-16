@@ -2,12 +2,6 @@
 
 FullStory provides the following data for any Segment: Usage trends over time, Segment Health (events per session, session length, and active time), Click type (Rage, Error, Dead), Device/Browser/Screen Resolution Breakdown, Website Referrers.
 
-**Frustration Signals**
-
-Know the difference between Rage Clicks, Error Clicks, and Dead Clicks: https://help.fullstory.com/hc/en-us/articles/360020624154-Rage-Clicks-Error-Clicks-Dead-Clicks-and-Thrashed-Cursor-Frustration-Signals
-
-Frustrated Sessions: https://help.fullstory.com/hc/en-us/articles/360020828013-Frustrated-Sessions
-
 **Page Insights**
 
 Within each Session Playback, we can view Page Insights. Page Insights include (1) Click Maps for each element of the Page and (2) Inspect Mode, which shows insights by clicking on the specific page element of interest.
@@ -15,6 +9,12 @@ Within each Session Playback, we can view Page Insights. Page Insights include (
 An Engagement Heatmap overlay for each Click Map may be toggled on/off.
 
 More information here: https://help.fullstory.com/hc/en-us/articles/360020624074-Page-Insights-User-Guide
+
+**Frustration Signals**
+
+Know the difference between Rage Clicks, Error Clicks, and Dead Clicks: https://help.fullstory.com/hc/en-us/articles/360020624154-Rage-Clicks-Error-Clicks-Dead-Clicks-and-Thrashed-Cursor-Frustration-Signals
+
+Frustrated Sessions: https://help.fullstory.com/hc/en-us/articles/360020828013-Frustrated-Sessions
 
 **How FullStory attributes clicks:**
 
