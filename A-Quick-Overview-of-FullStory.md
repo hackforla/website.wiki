@@ -4,7 +4,7 @@ FullStory provides the following data for any Segment: Usage trends over time, S
 
 **Page Insights**
 
-Within each Session Playback, we can view Page Insights. Page Insights include (1) Click Maps for each element of the Page and (2) Inspect Mode, which shows insights by clicking on the specific page element of interest.
+Within each Session Playback, we can view Page Insights. Page Insights include: (1) Click Maps for each element of the Page, and (2) Inspect Mode, which shows insights by clicking on the specific page element of interest.
 
 An Engagement Heatmap overlay for each Click Map may be toggled on/off.
 
