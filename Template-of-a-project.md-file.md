@@ -5,9 +5,9 @@ Template of a project.md file
 title:
 description:
 image:
-alt: '1500x700'
+alt: 
 image-hero:
-alt-hero:
+alt-hero: '1500x700'
 links: 
   - name: Github
     url: 'https://www.example.com'
