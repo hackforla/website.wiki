@@ -5,7 +5,7 @@ Template of a project.md file
 title:
 description:
 image:
-alt:
+alt: 1500x700
 image-hero:
 alt-hero:
 links: 
