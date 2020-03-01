@@ -9,3 +9,5 @@
 5. Communicate with PM your interest in being assigned a task.
 
 6. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
+
+7. Your first commit will likely be to update a project card.  Familiarize yourself with our [project card format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file)
