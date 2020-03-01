@@ -16,11 +16,13 @@ links:
     url: 'https://www.example.com'
   - name: Testing Site
     url: 'https://www.example.com'
-  - name: Live Site
+  - name: Site
     url: 'https://www.example.com'
 # unused links can be commented out
   # - name: Showcase deck
   #   url: ''
+  #   image: ''
+  #   alt: ''
 name:
 url:
 partner:
