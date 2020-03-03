@@ -1,4 +1,4 @@
-## Resource Links
+## Resources
 
 ### General
 [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology)
@@ -24,9 +24,9 @@
 [FullStory Overview](https://github.com/hackforla/website/wiki/A-Quick-Overview-of-FullStory).
 
 ### Copywriter
-[Hack for LA Website](https://www.hackforla.org)
-
-## Functional Guides
+[Hack for LA Website](https://www.hackforla.org)  
+  
+## Guides by Function
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)  
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)  
