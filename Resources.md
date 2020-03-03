@@ -1,15 +1,10 @@
 ### Web Developer
-1. [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md) and set up your development environment
-
-2. [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)
-
-3. [Development Project Board](https://github.com/hackforla/website/projects/2)
-
-4. [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177).
-
-6. [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
-
-7. [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file).
+[Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)
+[Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)
+[Development Project Board](https://github.com/hackforla/website/projects/2)
+[WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177).
+[Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
+[Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file).
 
 ### Project Manager
 
