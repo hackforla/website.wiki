@@ -13,7 +13,7 @@
 
 ### Product Analytics
 
-[FullStory](https://www.fullstory.com)
+[FullStory](https://www.fullstory.com)  
 [Hotjar](https://www.hotjar.com)  
 [Mixpanel](https://mixpanel.com)  
 [Optimizely](https://www.optimizely.com)
