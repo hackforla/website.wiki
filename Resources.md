@@ -26,7 +26,7 @@
 
 ***
 
-### Functional Guides
+### Functions
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)  
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)  
