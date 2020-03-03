@@ -15,7 +15,7 @@
 [Hack for LA Document Templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true)  
 
 ### UI/UX Designer
-
+[Personas and User Stories Board](https://github.com/hackforla/website/projects/6)
 
 ### Data Scientist
 
