@@ -10,4 +10,4 @@
 
 6. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
 
-7. Your first commit will likely be to update a project card. Familiarize yourself with our [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file).
+7. Your first commit will likely be to update a project card. Familiarize yourself with the [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file).
