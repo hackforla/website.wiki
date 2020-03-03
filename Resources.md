@@ -1,10 +1,10 @@
 ### Web Developer
-[Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)
-[Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)
-[Development Project Board](https://github.com/hackforla/website/projects/2)
-[WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177).
-[Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
-[Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file).
+[Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
+[Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)  
+[Development Project Board](https://github.com/hackforla/website/projects/2)  
+[WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177)  
+[Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology)  
+[Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file)  
 
 ### Project Manager
 
