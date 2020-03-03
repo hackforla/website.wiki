@@ -8,7 +8,7 @@
 [Development Project Board](https://github.com/hackforla/website/projects/2)  
 [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file)  
 
-### Project Manager
+### Project/Product Manager
 [GitHub Kanban Board Setup](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)  
 [Initial Discovery Research](https://docs.google.com/document/d/147dkULzPX5i8hJCzXoMGoJnDEPkKhk9VhpcFMRe5VJE/edit)  
 [Hack for LA Document Templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true)  
