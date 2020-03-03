@@ -22,9 +22,6 @@
 [Analytics Tools](https://github.com/hackforla/website/wiki/tools)  
 [FullStory Overview](https://github.com/hackforla/website/wiki/A-Quick-Overview-of-FullStory) 
 
-### Copywriter
-[Hack for LA Website](https://www.hackforla.org)  
-
 ***
 
 ### Role-Specific Guides
