@@ -22,9 +22,12 @@
 [FullStory Overview](https://github.com/hackforla/website/wiki/A-Quick-Overview-of-FullStory).
 
 ### Copywriter
-
-
+[Hack for LA Website](https://www.hackforla.org)
 
 ### Functional Roles
 
-
+[Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)  
+[Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)  
+[UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)  
+[Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)  
+[Copywriter](https://github.com/hackforla/website/wiki/Copywriter)  
