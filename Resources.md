@@ -23,8 +23,10 @@
 
 ### Copywriter
 [Hack for LA Website](https://www.hackforla.org)  
-  
-## Roles
+
+***
+
+### Functional Guides
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)  
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)  
