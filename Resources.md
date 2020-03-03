@@ -1,5 +1,3 @@
-## Resources
-
 ### General
 [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology)
 [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)  
@@ -26,7 +24,7 @@
 ### Copywriter
 [Hack for LA Website](https://www.hackforla.org)  
   
-## Guides by Function
+## Roles
 
 [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)  
 [Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)  
