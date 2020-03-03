@@ -18,8 +18,8 @@
 [Personas and User Stories Board](https://github.com/hackforla/website/projects/6)
 
 ### Data Scientist
-[Analytics Tools](https://github.com/hackforla/website/wiki/tools).
-[FullStory Overview](https://github.com/hackforla/website/wiki/A-Quick-Overview-of-FullStory).
+[Analytics Tools](https://github.com/hackforla/website/wiki/tools)  
+[FullStory Overview](https://github.com/hackforla/website/wiki/A-Quick-Overview-of-FullStory)  
 
 ### Copywriter
 [Hack for LA Website](https://www.hackforla.org)  
