@@ -1,7 +1,7 @@
 ### General
 [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology)
 [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)  
-[WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177)  
+[WCAG 2.0 Accessibility Standards](https://github.com/hackforla/website/issues/177)  
 
 ### Web Developer
 [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
