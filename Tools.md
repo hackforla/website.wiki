@@ -7,8 +7,8 @@
 
 [New Member Survey](https://www.hackforla.org/survey1)  
 [Donor/Sponsor Survey](https://www.hackforla.org/survey2)  
-[Not-for-Profit Survey](https://www.hackforla.org/survey3)  
-[Government Survey](https://www.hackforla.org/survey4)  
+[Non-Profit Organization Survey](https://www.hackforla.org/survey3)  
+[Government Agency Survey](https://www.hackforla.org/survey4)  
 [Project Leader Survey](https://www.hackforla.org/survey5)  
 
 ### Product Analytics
