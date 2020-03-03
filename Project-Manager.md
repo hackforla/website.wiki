@@ -1,4 +1,4 @@
-1. Learn how we setup our [Github Kanban boards](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit?usp=sharing).
+1. Learn how we setup our [GitHub Kanban boards](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit?usp=sharing).
 
 2. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
 
