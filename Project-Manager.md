@@ -8,6 +8,6 @@
 
 5. Communicate with PM and Leadership to discuss project priorities and strategic direction.
 
-6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item.
+6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/7) and identify an actionable backlog item.
 
 7. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
