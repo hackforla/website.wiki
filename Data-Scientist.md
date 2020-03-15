@@ -4,7 +4,7 @@
 
 3. Review our [success metrics](https://github.com/hackforla/website/wiki/Success-Metrics).
 
-4. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3) and identify an actionable backlog item.
+4. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/7) and identify an actionable backlog item.
 
 5. Become acquainted with the project's [analytics tools](https://github.com/hackforla/website/wiki/tools).
 
