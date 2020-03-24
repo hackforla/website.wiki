@@ -21,6 +21,12 @@ The practice of initiating, planning, executing, controlling, and closing the wo
 </dl>  
 <br>  
 
+<dl>
+<dt>user-centered design</dt>
+<br></br>
+<dd>User-centered design (UCD) or user-driven development (UDD) is a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process. [4]
+</dl>
+
 _Scrum methodology_
 
 <dl>
@@ -41,12 +47,6 @@ _Scrum methodology_
 <dd>Also known as an <i>iteration</I>.
 <dd>A short period in which the development team implements and delivers a discrete and potentially shippable application increment (e.g. a working milestone version). [2]
 </dl>  
-
-<dl>
-<dt>user-centered design</dt>
-<br></br>
-<dd>User-centered design (UCD) or user-driven development (UDD) is a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process. [4]
-</dl>
 
 <dl>
 <dt>user story</dt>
