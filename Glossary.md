@@ -18,14 +18,14 @@ The practice of initiating, planning, executing, controlling, and closing the wo
 <dt>scrum</dt>
 <br></br>
 <dd>A software development framework that describes a set of meetings, tools, and roles that work in concert to help teams structure and manage their work. Scrum encourages teams to learn through experiences, self-organize while working on a problem, and reflect on their wins and losses to continuously improve. [2]
-</dl>  
-<br>  
+</dl>    
 
 <dl>
 <dt>user-centered design</dt>
 <br></br>
 <dd>User-centered design (UCD) or user-driven development (UDD) is a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process. [4]
 </dl>
+<br>
 
 _Scrum methodology_
 
