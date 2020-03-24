@@ -43,6 +43,12 @@ _Scrum methodology_
 </dl>  
 
 <dl>
+<dt>user-centered design</dt>
+<br></br>
+<dd>User-centered design (UCD) or user-driven development (UDD) is a framework of processes (not restricted to interfaces or technologies) in which usability goals, user characteristics, environment, tasks and workflow of a product, service or process are given extensive attention at each stage of the design process. [4]
+</dl>
+
+<dl>
 <dt>user story</dt>
 <br></br>
 <dd>Development tasks often expressed as “persona + need + purpose." [2]
@@ -61,3 +67,4 @@ _Scrum methodology_
 1. Altexsoft blog. https://www.altexsoft.com/blog/. Retrieved 1 December 2019.
 2. Atlassian Agile Coach. https://www.atlassian.com/agile. Retrieved 1 December 2019.
 3. Scrum (software development). Wikipedia. https://en.wikipedia.org/wiki/Scrum_(software_development). Retrieved 1 December 2019.
+4. User-centered design (UCD) or user-driven development (UDD). Wikipedia. https://en.wikipedia.org/wiki/User-centered_design. Retrieved 23 March 2020.
