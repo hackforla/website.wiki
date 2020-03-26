@@ -15,7 +15,7 @@ The current presentation of project cards on the home page forces users to scrol
 
 * To present interested volunteers a clear and compelling value proposition for participation in Hack for LA.  
 
-* To enable interested volunteers to identify and join projects that align with both their interest areas and skills.  
+* To enable interested volunteers to identify and join Hack for LA projects that align with their interest areas and skills.  
 
 * To generate financial support for Hack for LA from individual donors and institutional sponsors.
 
