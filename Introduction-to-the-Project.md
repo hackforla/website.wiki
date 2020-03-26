@@ -9,8 +9,8 @@ Earlier HFLA discovery research found that ~25% of survey respondents felt the w
 (3) Other - Includes information about GitHub and Python workshops, working examples of past successful projects, what goes on at Meetup meetings, and whether beginner-level technologists can join.  
 
 The current presentation of project cards on the home page forces users to scroll in a cumbersome way through one or more pages. This makes it difficult to find and locate projects of interest quickly. Furthermore, project cards do not provide a clear call to action to prospective volunteers.  
-
-
+  
+  
 ### What are our guiding objectives?  
 
 * To present interested volunteers a clear and compelling value proposition for participation in Hack for LA.  
