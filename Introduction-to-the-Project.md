@@ -2,7 +2,11 @@
 
 The primary functions of the Hack for LA website is to recruit and match prospective volunteers to ongoing technology projects. The website must achieve two key goals: (1) present a clear and compelling value proposition for participation; (2) enable interested volunteers to identify and join projects that align with both their areas of interest and skills.  
 
-Earlier HFLA discovery research found that ~25% of survey respondents felt the website’s UI/UX could be improved. Nearly 1 in 5 respondents could not find all the information they sought. In descending order, the top three categories of information sought include (1) volunteer opportunities (2) current project information (3) and other. The other category includes information about GitHub and Python workshops, working examples of past successful projects, what goes on at Meetup meetings, and whether beginner-level technologists can join.  
+Earlier HFLA discovery research found that ~25% of survey respondents felt the website’s UI/UX could be improved. Nearly 1 in 5 respondents could not find all the information they sought. In descending order, the top three categories of information sought are: 
+
+(1) Volunteer opportunities 
+(2) Current project information 
+(3) Other - Includes information about GitHub and Python workshops, working examples of past successful projects, what goes on at Meetup meetings, and whether beginner-level technologists can join.  
 
 The current presentation of project cards on the home page forces users to scroll in a cumbersome way through one or more pages. This makes it difficult to find and locate projects of interest quickly. Furthermore, project cards do not provide a clear call to action to prospective volunteers.  
 
