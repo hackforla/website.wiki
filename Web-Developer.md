@@ -2,7 +2,7 @@
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing).
 
-3. Review the [Coding Project Board](https://github.com/hackforla/website/projects/2) and identify an actionable backlog item.
+3. Review the [Coding Project Board](https://github.com/hackforla/website/projects/7) and identify an actionable backlog item.
 
 4. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
