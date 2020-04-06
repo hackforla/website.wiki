@@ -50,7 +50,7 @@ tools: figma, photoshop, sketch, phone calls.
 # hide: true
 ---
 ```
-Data for the 'languages' and 'contributors' sections is pulled from the project's GitHub main repository using the GitHub API.
+Data for the 'languages' and 'contributors' sections is pulled from the project's GitHub main repository using the GitHub API. In order to merge the GitHub API data into the finished card, you need to put the project's GitHub id in the 'identification field'. To find the id, go to the GitHub homepage for the project's main repository and search the page source for `<meta name="octolytics-dimension-user_id" content="#####">`; the number in the 'content' field is the id you want.
 
 [Sample](https://raw.githubusercontent.com/hackforla/website/gh-pages/_projects/hellogov.md) project .md file for reference 
 
