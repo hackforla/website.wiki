@@ -48,6 +48,8 @@ status:
 tools: figma, photoshop, sketch, phone calls.
 # If the card should not be included on the site, add the following line (uncommented):
 # hide: true
+# If the project should not have a project homepage for any given reason, add the following line (uncommented):
+# project-homepage: false
 ---
 ```
 Data for the 'languages' and 'contributors' sections is pulled from the project's GitHub main repository using the GitHub API. In order to merge the GitHub API data into the finished card, you need to put the project's GitHub id in the 'identification field'. To find the id, go to the GitHub homepage for the project's main repository and search the page source for `<meta name="octolytics-dimension-user_id" content="#####">`; the number in the 'content' field is the id you want.
