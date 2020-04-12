@@ -30,10 +30,12 @@ links:
     url: 'https://www.example.com'
   - name: Slack
     url: 'https://www.example.com'
-  - name: Testing Site
-    url: 'https://www.example.com'
+  - name: Test Site
+    url: 'https://test.example.com'
+  - name: Demo Site
+    url: 'https://demo.example.com'
   - name: Site
-    url: 'https://www.example.com'
+    url: 'https://live.example.com'
   # unused links can be commented out
   # - name: Showcase deck
   #   url: ''
