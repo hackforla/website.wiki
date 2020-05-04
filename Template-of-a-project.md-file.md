@@ -23,7 +23,7 @@ leadership:
     role: Lead
     links:
       slack: 'https://app.slack.com/team/xxxxxx'
-      github: 'https://github.com/githubusername'
+      linkedin" 'https://linkedin.com/linkedin-username'
     picture: https://avatars.githubusercontent.com/githubusername
 links: 
   - name: Github
@@ -44,7 +44,8 @@ looking:
   - One skill
   - another skill
   - a compound skill (part 1, part 2)
-location:
+frameworks: Node, React, Ruby on Rails, other.
+location: One or more of: Downtown LA, Santa Monica, or Remote
 partner:
 status:
 tools: figma, photoshop, sketch, phone calls.
