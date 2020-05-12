@@ -1,5 +1,3 @@
-# Structure of the Project Cards and Project Pages
-
 If you are unfamiliar or new to Jekyll, please see the walk-through for editing projects and project cards below.
 
 1. View the [index.html](https://github.com/hackforla/website/blob/gh-pages/index.html) located in the root directory.
