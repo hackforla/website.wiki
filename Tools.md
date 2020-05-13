@@ -17,3 +17,6 @@
 [Hotjar](https://www.hotjar.com)  
 [Mixpanel](https://mixpanel.com)  
 [Optimizely](https://www.optimizely.com)
+
+### Free tools
+[Full screen capture tool for Chrome](https://chrome.google.com/webstore/detail/full-page-screen-capture/fdpohaocaechififmbbbbbknoalclacl/related?hl=en)
