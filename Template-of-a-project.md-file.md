@@ -60,3 +60,14 @@ Data for the 'languages' and 'contributors' sections is pulled from the project'
 [Sample](https://raw.githubusercontent.com/hackforla/website/gh-pages/_projects/hellogov.md) project .md file for reference 
 
 [image naming decision record](https://github.com/hackforla/website/issues/233)
+
+### Links
+On the project homepage:
+
+* Links with the names "GitHub", "Site", "Demo Site", and "Test Site" displayed in the "Links" section in the left half of the Project Overview.
+* Links named Wiki and Readme are displayed under the "Getting Started" dropdown
+* All links are also displayed in the "Resources" section at the bottom of the project homepage
+
+On the project card on HfLA homepage:
+
+* all links are displayed
