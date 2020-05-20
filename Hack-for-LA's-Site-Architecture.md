@@ -1,4 +1,3 @@
-# Hack for LA's Site Architecture
 If you are unfamiliar or new to Jekyll, please see the walk-through below.
 
 Contents: 
