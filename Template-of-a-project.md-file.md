@@ -51,6 +51,8 @@ status:
 tools: figma, photoshop, sketch, phone calls.
 # If the card should not be included on the site, add the following line (uncommented):
 # hide: true
+# If the project should not have a project homepage for any given reason, add the following line (uncommented):
+# project-homepage: false
 # For completed projects. Uncomment and add contact info if provided
 # completed-contact:
 ---
