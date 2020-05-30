@@ -25,8 +25,7 @@ __Contents__:
     This is here to filter between two views - one displaying Hack Nights (when we do have in-person meetings), and one without (to accomodate for working remotely due to Covid-19). 
 
 * [Getting-Started.html](https://github.com/hackforla/website/blob/gh-pages/getting-started.html): The 'Getting Started' button on the home page leads to this page. Thus, this html file is using the default layout. The page is divided into four sections/cards, including the introduction, Self Onboarding, Guided Onboarding, and the Once you have joined a team section. 
-* [Project-Meetings.html](https://github.com/hackforla/website/blob/gh-pages/project-meetings.html): Similar to the Getting-Started page, Project Meetings also has its own page and is using the default layout. Currently, this page is not displayed.
-
+* [Project-Meetings.html](https://github.com/hackforla/website/blob/gh-pages/project-meetings.html): *Section Under Construction*
 
 ### Redirect Files
 Files using the redirect layout to redirect user to external links include: 
