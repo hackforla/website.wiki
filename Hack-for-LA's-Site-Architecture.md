@@ -1,4 +1,3 @@
-# Hack for LA's Site Architecture
 If you are unfamiliar or new to Jekyll, please see the walk-through below, as well as the Jekyll and Liquid documentation to get started. This guide provides a description of the folders and files in the [Hack for LA Website repository](https://github.com/hackforla/website) and how to work with them. 
 
 **Documentation**
