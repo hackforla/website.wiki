@@ -14,6 +14,7 @@ If you are unfamiliar or new to Jekyll, please see the walk-through below, as we
 2. [Includes](#includes)
 3. [Projects](#projects)
 4. [Styling](#styling)
+5. [API Endpoints](#api-endpoints)
 
 ## Overall Layout
 ### Files
@@ -211,3 +212,24 @@ The layouts folder contains ```_main.scss``` which is different from the primary
 The variables folder holds a list of variables that we use throughout the website. For example, the ```_colors.scss``` defines the various colors that are used in the site's color scheme. The ```_layout.scss``` file contains various width values for different screen sizes (i.e. mobile, tablet, desktop). The last file, ```_typography.scss``` defines the various styles for fonts and the styling of fonts based on HTML tags.
 
 **Return to [Contents](#contents)**
+<br><br>
+
+## API Endpoints
+This section aggregates all the API endpoints used throughout the project. 
+
+1. **Project Meetings**<br>
+    Project meetings display all the meetings times of each project team. Currently, it is using a static JSON file to load meeting times onto the page and then updating meeting times using an API linking to VRMS data. See the Files section for more information about [project meetings](#files).
+2. **Project Languages**<br>
+    While most information for a project is pulled from its markdown file, languages for projects are pulled from a project's Github API. See the [project layout wiki](https://github.com/hackforla/website/wiki/Guide-to-the-Project-Layout-File) for additional detail. 
+3. **Project Contributors**<br>
+    Similar to project languages, project contributors are also pulled from Github's list. Currently, the contributors list is showing members based on commits (individuals who have made more Github commits show up on top of the list). We are working on a way to use Github to also include members who contribute to discussions or project issues (i.e. UI/UX designers) without commiting code. See the [project layout wiki](https://github.com/hackforla/website/wiki/Guide-to-the-Project-Layout-File) for additional detail on how the contributor information is pulled from the API. 
+4. **Action Network**<br>
+    Hack for LA is currently using Action Network to collect and store an email subscription list for users who are interested in receiving updates from Hack for LA. The script for embedding the API into the sign up forms can be found in [assets\js\api-actionnetwork.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/api-actionnetwork.js). The script is using the DOM to create and embed Action Network into the signup form, and sending any submissions to Action Network. 
+5. **Hotjar**<br>
+    [Hotjar](https://www.hotjar.com/) is a behavior analytics tool that we are using to analyze how visitors are interacting with the Hack for LA site. The script for the Hotjar API can be found in the [head.html](https://github.com/hackforla/website/blob/gh-pages/_includes/head.html) file which sets the ```<head>``` for every site page. 
+6. **Google Calendar**<br>
+    Prior to Covid-19, we utilized Google Calendars to display recurring Hack Night events. Now that meetings and events are held remotely, the calendar is not being displayed. The script for embedding the Google Calendar can be found in [assets\js\api-calendar.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/api-calendar.js).
+
+
+**Return to [Contents](#contents)**
+<br><br>
