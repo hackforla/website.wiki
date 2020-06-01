@@ -33,15 +33,18 @@ The link will lead to the ```https://www.hackforla.org/project-meetings``` page.
     The Project Meetings page is similar to the 'Getting Started' because they are standalone HTML files that are deployed as their own page (unlike project pages which derive their information from markdown files). 
 
     Currently, the page is generated through a two-step process to load the meeting times. We're doing this process in two-steps to ensure that the user will always see a page loaded with meeting times. Otherwise, the page may indicate that there are no meetings available as a placeholder message while the page is loading, despite the actual meeting information. 
-1. The first step in the process is to load the page using a static JSON file,  [project-meetings-from-vrms.json](https://github.com/hackforla/website/blob/gh-pages/_data/project-meetings-from-vrms.json) in the ```_data``` folder. The logic ```{% assign localData = site.data.project-meetings-from-vrms | jsonify %}``` is pulling information from the static JSON file located in the data folder and converting the JSON into a more usable form, then loading the information onto the page using DOM manipulation, all executed within the ```schedule``` function.<br>
+1. The first step in the process is to load the page using a static JSON file,  [project-meetings-from-vrms.json](https://github.com/hackforla/website/blob/gh-pages/_data/project-meetings-from-vrms.json) in the ```_data``` folder. The logic ```{% assign localData = site.data.project-meetings-from-vrms | jsonify %}``` is pulling information from the static JSON file located in the data folder and converting the JSON into a more usable form, then loading the information onto the page using DOM manipulation, all executed within the ```schedule``` function.<br><br>
     ![image](https://user-images.githubusercontent.com/49918375/83339970-ec7b2700-a287-11ea-8b09-fbfd8ab87c9d.png)
 
-2. The next step is to check the information on the loaded page with up-to-date information from VRMS. The data is being pulled from [https://www.vrms.io/api/recurringevents](https://www.vrms.io/api/recurringevents). After the data is fetched from the API url, the information inside the new JSON is also converted into a usable form, is checked for differences between the static JSON that was initially loaded onto the page, and any differences that were found will be replaced with the updated VRMS information. <br>
+2. The next step is to check the information on the loaded page with up-to-date information from VRMS. The data is being pulled from [https://www.vrms.io/api/recurringevents](https://www.vrms.io/api/recurringevents). After the data is fetched from the API url, the information inside the new JSON is also converted into a usable form, is checked for differences between the static JSON that was initially loaded onto the page, and any differences that were found will be replaced with the updated VRMS information. <br><br>
 ![image](https://user-images.githubusercontent.com/49918375/83339985-0caae600-a288-11ea-9af2-182a5af21590.png)
 
 
 ### Redirect Files
-Files using the redirect layout to redirect user to external links include: 
+Certain files use the redirect layout to redirect the user to external links. The redirect file does this by using an anchor tag with Liquid logic to pull the external link from the associated markdown file: ```<a href="{{ page.redirect_to }}">```. <br><br>
+    ![image](https://user-images.githubusercontent.com/49918375/83370867-72c16700-a375-11ea-955b-79a6672c6307.png)
+
+The files using the redirect layout include: 
 * ```conduct.md```: links to Hack for LA's Code of Conduct 
 * ```donate.md```: links to donorbox.org
 * ```github.md```: Hack for LA's Website Github page
@@ -180,7 +183,6 @@ If you're new or unfamiliar with SASS, take a look at these links below:
 * Mixins: Similar to variables, mixins are a good way to keep code DRY. However, instead of using a variable to store a small piece of information, mixins are used to store chunks of code to be reused over and over. Mixins can be used with ```@include mixin-name```. A good use of mixins would be to store values for vendor prefixes.
 * Extend/Inheritance: The use of ```@extend``` allows you to share a set of CSS properties from one selector to another. A selector that is to be shared will be prefixed with ```%```.
 * Operators: Sass allows the use of standard math operators such as +, -, *, /, and %.
-<br>
 
 ### Styling Files
 All of Hack for LA's styling files are contained in [_sass](https://github.com/hackforla/website/tree/gh-pages/_sass).
