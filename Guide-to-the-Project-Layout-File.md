@@ -19,6 +19,15 @@
 15. [Getting Started Drop Down](#Getting-Started-Drop-Down)
 16. [Call to Action Message](#Call-to-Action-Message)
 <br>
+
+content markdownify - 
+page.hero-image
+looping thru that for leadership - variables defined in markdown 
+for text underneath front matter, and content of blog post - markdownify would take all text outside of front matter and dump it into page
+-take it out and test it to see if it braks or not, if everythingis ok - delete/remove it
+
+
+
 _________________
 
 ### Layout
@@ -296,7 +305,8 @@ _________________
 ## JavaScript Code
 
 ### Fetching Correct Project
-The script is using data being pulled through our [github-actions](https://github.com/hackforla/website/tree/gh-pages/github-actions) with the data being stored in [_data/github-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/github-data.json) with objects of each project and their identification number, name, languages, url, and contributor list. The contributors' data includes their Github id number, github url, avator url, and a count of their contributions. This script fetches the identification number and compares it against to markdown file to make sure it's correct.<br>
+The script is using data being pulled through our [github-actions](https://github.com/hackforla/website/tree/gh-pages/github-actions) with the data being stored in [_data/github-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/github-data.json) with objects of each project and their identification number, name, languages, url, and contributor list. The contributors' data includes their Github id number, github url, avator url, and a count of their contributions. This script fetches the identification number and compares it against to markdown file to make sure it's correct. Within [github\workflows\main.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/main.yml), you'll see that the JSON file is updated every day at 3am Pacific time. 
+<br>
 ![image](https://user-images.githubusercontent.com/49918375/82959194-fccf9100-9f6b-11ea-8a8d-a6d4a62ca42f.png)
 
 ```
