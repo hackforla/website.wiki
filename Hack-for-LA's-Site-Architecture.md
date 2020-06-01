@@ -46,7 +46,7 @@ Certain files use the redirect layout to redirect the user to external links. Th
 
 The files using the redirect layout include: 
 * ```conduct.md```: links to Hack for LA's Code of Conduct 
-* ```donate.md```: links to donorbox.org
+* ```donate.md```: links to https://www.codeforamerica.org/donate
 * ```github.md```: Hack for LA's Website Github page
 * ```meetup.md```: Hack for LA's Meetup page
 * ```nationalday.md```: Hack for LA's 2019 Day of Civic Hacking
