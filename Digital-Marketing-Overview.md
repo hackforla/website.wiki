@@ -1,11 +1,11 @@
 ### A digital marketer must answer three questions:
 
 1) Audience — Who are your customers?  
-Age & Gender
+Age & Gender  
 Interests: Apply to all Google Ads platforms, including Search, Display, YouTube, and Gmail (Affinity categories, in-market segments)
 
 2) Acquisition — Where are they coming from?  
-All traffic
+All traffic  
 Channels - Understand types of traffic
 Source/Medium - Identify top traffic sources
 
