@@ -8,8 +8,6 @@
 
 5. Become acquainted with the project's [analytics tools](https://github.com/hackforla/website/wiki/tools).
 
-6. Read the [FullStory Overview](https://github.com/hackforla/website/wiki/A-Quick-Overview-of-FullStory).
+6. Communicate with PM your interest in being assigned a task.
 
-7. Communicate with PM your interest in being assigned a task.
-
-8. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
+7. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
