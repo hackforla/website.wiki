@@ -12,5 +12,5 @@ All traffic
 Channels - Understand types of traffic  
 Source/Medium - Identify top traffic sources
 
-3) Conversions — How do you get more?
+3) Conversions — How do you get more?  
 Goal URLs: Compare site goal performance
