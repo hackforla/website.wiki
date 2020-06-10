@@ -1,4 +1,4 @@
-### A digital marketer must answer 3 overarching questions:
+### A digital marketer must answer 3 questions:
 
 1) Audience — Who are your customers?
 Age & Gender  
