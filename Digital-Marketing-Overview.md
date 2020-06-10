@@ -1,3 +1,7 @@
+### Introduction to Google Analytics
+
+https://analytics.google.com/analytics/academy/course/6
+
 ### A digital marketer must answer 3 questions:
 
 1) Audience — Who are your customers?
