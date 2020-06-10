@@ -5,8 +5,8 @@
 
 ### Survey Forms  
 
-[Remote Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLScXnJSyCXgO_RCAuCyOkG4sqGILpAepTlJ0HOaK4H_ccEVmNw/viewform)
-[New Member Survey](https://www.hackforla.org/survey1)
+[Remote Onboarding Survey](https://docs.google.com/forms/d/e/1FAIpQLScXnJSyCXgO_RCAuCyOkG4sqGILpAepTlJ0HOaK4H_ccEVmNw/viewform)  
+[New Member Survey](https://www.hackforla.org/survey1)  
 [Project Leader Survey](https://www.hackforla.org/survey5)    
 [Donor/Sponsor Survey](https://www.hackforla.org/survey2)  
 [Non-Profit Survey](https://www.hackforla.org/survey3)  
