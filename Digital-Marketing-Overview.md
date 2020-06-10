@@ -1,4 +1,4 @@
-A digital marketer must answer 3 key questions:
+### # A digital marketer must answer 3 key questions:
 
 1) Audience — Who are your customers?
 Age & Gender
