@@ -6,7 +6,7 @@ Interests: Apply to all Google Ads platforms, including Search, Display, YouTube
 
 2) Acquisition — Where are they coming from?  
 All traffic  
-Channels - Understand types of traffic
+Channels - Understand types of traffic  
 Source/Medium - Identify top traffic sources
 
 3) Conversions — How do you get more?  
