@@ -10,4 +10,6 @@
 
 6. Review the [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology).
 
-7. Your first commit will likely be to update a project card. Familiarize yourself with the [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file) as well as [Hack for LA's Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture).
+7. Your first commit will likely be to update a project card. Familiarize yourself with the [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file).
+
+8. Read through [Hack for LA Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture) and come up with questions 1) it does not answer immediately and 2) as you begin work. Supply all feedback in [Issue 529](https://github.com/hackforla/website/issues/529). 
