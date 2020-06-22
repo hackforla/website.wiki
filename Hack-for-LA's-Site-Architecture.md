@@ -44,6 +44,8 @@ The link will lead to the ```https://www.hackforla.org/project-meetings``` page.
 Certain files use the redirect layout to redirect the user to external links. The redirect file does this by using an anchor tag with Liquid logic to pull the external link from the associated markdown file: ```<a href="{{ page.redirect_to }}">```. <br><br>
     ![image](https://user-images.githubusercontent.com/49918375/83370867-72c16700-a375-11ea-955b-79a6672c6307.png)
 
+The ```redirect.html``` file also includes code for the Google Analytics API, in order to analyze user interaction with redirected pages.  
+
 The files using the redirect layout include: 
 * ```conduct.md```: links to Hack for LA's Code of Conduct 
 * ```donate.md```: links to https://www.codeforamerica.org/donate
@@ -109,7 +111,7 @@ Each collection will include markdown files for each of the items. The markdown 
 * ```current-projects.html```: Populates the project cards' markdown files (from the ```_projects``` folder onto the home page in the order of project status and project names. 
 * ```footer.html```: Footer navigation bar, includes social media links which are populated from the front matter located in [_data\navigation\social.yml](https://github.com/hackforla/website/blob/gh-pages/_data/navigation/social.yml). 
 * ```hack-nights.html```: (Currently disabled) Displays weekly Hack Nights information. Hack Night location and other information are populated from the [_hack-nights](https://github.com/hackforla/website/tree/gh-pages/_hack-nights) folder. 
-* ```head.html```: Contains information about the page (such as title and description) based on the page's front matter, as well as API script for Google Analytics and Hotjar. Pages with the 'default' layout (as well as 'project' layouts since project layouts also use the default layout) contain a ```head``` element using ```head.html```.
+* ```head.html```: Contains Liquid logic to extract the page title, and includes API scripts for Google Analytics and Hotjar. Pages with the 'default' and 'project' layout (since project layouts use the default layout) contain ```head.html```.
 * ```header.html```: Includes Hack for LA's logo and provides a container for ```main-nav.html``` and social media links (using ```social.html```).
 * ```hero.html```: Introduction to Hack for LA on the home page.
 * ```home-getting-started.html```: 'Getting Started' button linking to the Getting Started page. There are two of these buttons, one located beneath the hero introductory message and one located in the 'Contact Us' section on the home page. 
@@ -229,9 +231,9 @@ This section aggregates all the API endpoints used throughout the project.
 4. **Action Network**<br>
     Hack for LA is currently using Action Network to collect and store an email subscription list for users who are interested in receiving updates from Hack for LA. The script for embedding the API into the sign up forms can be found in [assets\js\api-actionnetwork.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/api-actionnetwork.js). The script is using the DOM to create and embed Action Network into the signup form, and sending any submissions to Action Network. 
 5. **Hotjar**<br>
-    [Hotjar](https://www.hotjar.com/) is a behavior analytics tool that we are using to analyze how visitors are interacting with the Hack for LA site. The script for the Hotjar API can be found in the [head.html](https://github.com/hackforla/website/blob/gh-pages/_includes/head.html) file which sets the ```<head>``` for every site page. 
+    [Hotjar](https://www.hotjar.com/) is a behavior analytics tool that we are using to analyze how visitors are interacting with the Hack for LA site. However, since the free tier of Hotjar provides 3 funnels, we are limited to tracking only Home page and the Getting Started page. We've also chosen to use Google Analytics in conjunction with Hotjar. The script for the Hotjar API can be found in the [head.html](https://github.com/hackforla/website/blob/gh-pages/_includes/head.html) file which sets the ```<head>``` for every site page. 
 6. **Google Analytics**<br>
-    Google Analytics is our primary tool to analyzing user interaction and traffic to the Hack for LA website. The script for the Google Analytics API can be found in [head.html](https://github.com/hackforla/website/blob/gh-pages/_includes/head.html) file which sets the ```<head>``` for every site page. 
+    Google Analytics is our primary tool for analyzing user interaction and traffic to the Hack for LA website. The script for the Google Analytics API can be found in the [head.html](https://github.com/hackforla/website/blob/gh-pages/_includes/head.html) file as well as the [redirect.html](https://github.com/hackforla/website/blob/gh-pages/_layouts/redirect.html) layout file, to ensure that every page will be analyzed. 
 7. **Google Calendar**<br>
     Prior to Covid-19, we utilized Google Calendars to display recurring Hack Night events. Now that meetings and events are held remotely, the calendar is not being displayed. The script for embedding the Google Calendar can be found in [assets\js\api-calendar.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/api-calendar.js).
 
