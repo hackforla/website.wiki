@@ -13,8 +13,9 @@ If you are unfamiliar or new to Jekyll, please see the walk-through below, as we
     4. [Collections](#collections)
 2. [Includes](#includes)
 3. [Projects](#projects)
-4. [Styling](#styling)
-5. [API Endpoints](#api-endpoints)
+4. [Guide Pages](#guide-pages)
+5. [Styling](#styling)
+6. [API Endpoints](#api-endpoints)
 
 ## Overall Layout
 ### Files
@@ -71,8 +72,9 @@ The files using the redirect layout include:
         Our primary tool is Google Analytics, as it allows us flexibility and offers a wide range of analysis. Our legacy tool, [Hotjar](https://www.hotjar.com/), will still be in use as it provides us heatmaps of the Home page and the Getting Started page.
         * **header.html**: includes the Hack for LA logo, navigation bar, and social media links/icons (on top of the page). 
         * **footer.html**: includes social media links/icons for the bottom of the page.
-    2. ```project.html```: includes the default layout and sets additional layout and styling for individual project pages. (See additional details in the [Projects](#projects) section).
-    3. ```redirect.html```: includes the header and footer HTML files, as well as a message to the user that they are being redirected to an external page. This layout is primarily used for our surveys, which uses Google Forms.
+    2. ```guide-pages.html```: includes the default layout and sets additional layout for the header content - such as the hero image, title of the page, description of the page, and a list of contents. (See additional details in the [Guide Pages](#guide-pages) section).
+    3. ```project.html```: includes the default layout and sets additional layout and styling for individual project pages. (See additional details in the [Projects](#projects) section).
+    4. ```redirect.html```: includes the header and footer HTML files, as well as a message to the user that they are being redirected to an external page. This layout is primarily used for our surveys, which uses Google Forms.
 * ```Site```: The _site folder is where Jekyll will generate HTML versions of our other files to display onto the browser. Therefore, no changes have to be made to the site folder. However, do note that for collections to be displayed as their own page, output has to be set to true in the _config.yml file. 
 
     ![image](https://user-images.githubusercontent.com/49918375/82394442-e9697680-99fd-11ea-9862-d6835e81ed66.png)
@@ -101,6 +103,7 @@ Each collection will include markdown files for each of the items. The markdown 
 * [Projects](https://github.com/hackforla/website/tree/gh-pages/_projects): Each markdown file represents each project listed on the home page's Projects section. (See additional details in the [Projects](#projects) section).
 * [Sponsors](https://github.com/hackforla/website/tree/gh-pages/_sponsors): These markdown files are for Hack for LA's Sponsors, and include each sponsor's name, link, logo, and order/position to be displayed on the webpage. 
 * [Testimonials](https://github.com/hackforla/website/tree/gh-pages/_testimonials): Includes Mayor Garcetti's testimonial of Hack for LA's amazing work! :)
+* [Guide Pages](#guide-pages): Markdown files in the Guide Pages folder represent each guide page. The guide pages are structured using the ```guide-page.html``` layout (to consistently format the header content) with additional HTML under the front matter to display content unique to each page. (See additional details in the [Guide Pages](#guide-pages) section).
 
 **Return to [Contents](#contents)** 
 <br><br>
@@ -165,6 +168,27 @@ This is where all the sections (i.e. project cards, about, contact, etc.) of the
     * Technologies used for the project
 
 5. To update the logic, styling, and layout of ALL **project pages**, see [project.html](https://github.com/hackforla/website/blob/gh-pages/_layouts/project.html) layout in the _layout folder. For a walk-through of the project layout, see the [Guide to the Project Layout](https://github.com/hackforla/website/wiki/Guide-to-the-Project-Layout-File).
+
+**Return to [Contents](#contents)** 
+<br><br>
+
+## Guide Pages
+The guide pages are a collection of pages that use the ```guide-page.html``` layout to format the header content. 
+
+![image](https://user-images.githubusercontent.com/49918375/86416631-57e95780-bc7f-11ea-81aa-c22cc3d5ce95.png)
+
+The header content uses the front matter in the markdown files from the _guide-pages folder to populate the title, description of the page, and the list of contents.
+
+HTML is placed after the front matter to populate the content, as each guide page is uniquely structured. However, styling for the major elements have been created in the ```_guide-pages.scss``` file, and are demonstrated below. 
+
+![image](https://user-images.githubusercontent.com/49918375/86419955-c16e6380-bc89-11ea-8ade-3d7d52571840.png)
+![image](https://user-images.githubusercontent.com/49918375/86416674-72bbcc00-bc7f-11ea-8add-47c92c66639f.png)
+![image](https://user-images.githubusercontent.com/49918375/86416685-7a7b7080-bc7f-11ea-99de-087ce01be6ec.png)
+
+To add unique formats or styles, create a Sass file inside the ```_sass/components/guide-pages``` folder, with a name that corresponds to your markdown file. Don't forget to import your new Sass file in the main  ```_sass/main.scss``` file with the other guide pages.
+
+To add images, or to reuse images (such as arrows), see the 
+```assets/images/guides``` folder. Create a folder to add the images for your guide page.
 
 **Return to [Contents](#contents)** 
 <br><br>
