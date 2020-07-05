@@ -8,6 +8,7 @@
 [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
 [Development Project Board](https://github.com/hackforla/website/projects/2)  
 [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file)  
+[Hack for LA's Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture)
 
 ### Project Manager
 [GitHub Kanban Board Setup](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)  
