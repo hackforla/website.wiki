@@ -44,8 +44,15 @@ looking:
   - One skill
   - another skill
   - a compound skill (part 1, part 2)
-frameworks: Node, React, Ruby on Rails, other.
-location: One or more of: Downtown LA, Santa Monica, or Remote
+technologies: 
+  - Node 
+  - React 
+  - Ruby on Rails
+  - other etc.
+location: 
+  - Downtown LA
+  - Santa Monica
+  - Other City
 partner:
 status:
 tools: figma, photoshop, sketch, phone calls.
