@@ -41,9 +41,12 @@ links:
   #   url: ''
   #   alt: ''
 looking:
-  - One skill
-  - another skill
-  - a compound skill (part 1, part 2)
+  - category: Development
+  - skill: one skill
+  - category: UI/UX
+  - skill: another skill
+  - category: Content
+  - skill: Researcher
 technologies: 
   - Node 
   - React 
