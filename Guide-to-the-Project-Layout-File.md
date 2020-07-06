@@ -1,4 +1,4 @@
-## Contents
+### ## Contents
 1. [Layout](#layout)
 2. [Hero Image](#hero-image)
 3. [Project Status](#Project-Status)
@@ -100,6 +100,8 @@ The following code is for placing project links. First, we'll count the number o
 
 ![image](https://user-images.githubusercontent.com/49918375/82748435-ae957480-9d56-11ea-88db-51b800164214.png)
 
+
+
 ```
                 <!-- Links Logic to filter prioritized links and to correct comma placement -->
                 {% if page.links %}
@@ -154,19 +156,25 @@ Lastly, languages are pulled from Github instead of the project markdown file. T
 ### Open Roles
 Description and open roles for the project, with open roles structured as list items. This list is pulling from the ```looking:``` front matter of the project markdown file.
 
-![image](https://user-images.githubusercontent.com/49918375/82959871-ae22f680-9f6d-11ea-9711-b37f491daf69.png)
-![image](https://user-images.githubusercontent.com/49918375/82959892-c135c680-9f6d-11ea-8805-0d288855ac8d.png)
+<img src="https://user-images.githubusercontent.com/58455740/86554284-07cdf780-bf02-11ea-8ed6-5713a010d0b6.png" width="250px">
+<img src="https://user-images.githubusercontent.com/58455740/86554282-06043400-bf02-11ea-9b86-2fe6b7065ebe.png" width="250px">
+
+
 ```
             <!--Project Summary and Getting Started Button-->
             <div class='description-grid-item'>
                 <p>{{page.description}}</p>
-                {% if page.looking %}
-                    <p style='margin-bottom:7px;'><strong>Open roles:</strong></p>
-                    <ul id='open-roles'>
-                        {% for item in page.looking %}
-                            <li><p class='role-paragraph'>{{ item }}</p></li>
-                        {% endfor %}
-                    </ul>
+                {% if page.status == "Completed" and page.completed-contact %}
+                    <p>If you would like to talk to us about this completed project, please reach out to <a href="mailto:{{ page.completed-contact }}?subject=Question%20about%20{{ page.title }}">{{ page.completed-contact }}</a></p>
+                {% elsif page.status == "Completed" %}
+                    <p>If you would like to talk to us about this completed project, please reach out to <a href="mailto:team@hackforla.org?subject=Question%20about%20{{ page.title }}">team@hackforla.org</a></p>
+                {% elsif page.looking %}
+                <p class='open-roles'><strong>Open roles:</strong></p>
+                <ul id='open-roles-list'>
+                    {% for item in page.looking %}
+                        <li><p class='role-paragraph'>{% if item.skill %}{{ item.skill }}{% endif %}</p></li>
+                    {% endfor %}
+                </ul>
                 {% endif %}
             </div>
         </div>
