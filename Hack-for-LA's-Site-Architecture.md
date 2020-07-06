@@ -177,9 +177,29 @@ The guide pages are a collection of pages that use the ```guide-page.html``` lay
 
 ![image](https://user-images.githubusercontent.com/49918375/86416631-57e95780-bc7f-11ea-81aa-c22cc3d5ce95.png)
 
-The header content uses the front matter in the markdown files from the _guide-pages folder to populate the title, description of the page, and the list of contents.
+The header content uses the front matter in the markdown files from the _guide-pages folder to populate the title, description of the page, and the list of contents. An example of the markdown file is show below: 
+```
+---
+title: Getting the Most Out of GitHub Issues
+description: Each of Hack for LA’s GitHub project repositories (repos) use <a href="https://guides.github.com/features/issues/">issues</a> to track and organize ideas, enhancements, and tasks. All team members will use GitHub issues to communicate in our multifunctional teams. <br><br> When creating a new GitHub issue, the following tips will help you provide consistent formatting, a clear and concise overview, actionable tasks, explanatory resources, and resumé items to add value for all volunteers. <br><br>        <em>All GitHub Issues use <strong>markdown</strong> for formatting. View GitHub’s <a href="https://guides.github.com/features/mastering-markdown/">Mastering Markdown</a> for a simple guide.</em>
+in-this-guide: 
+  - name: Example of a Good End-to-End Issue
+    link: '#example-issue'
+  - name: Issue Sections - Description and Tips
+    link: '#issue-sections'
+  - name: Issue Template
+    link: '#issue-template'
+  - name: Member Analytics
+    link: '#member-analytics'
+---
 
-HTML is placed after the front matter to populate the content, as each guide page is uniquely structured. However, styling for the major elements have been created in the ```_guide-pages.scss``` file, and are demonstrated below. 
+<HTML CODE GOES HERE>
+```
+
+HTML is placed after the front matter to populate the content, as each guide page is uniquely structured. In the ```guide-pages.html``` layout file, you'll see 
+```{{ content | markdownify }}```, which is a Liquid filter that helps with converting the code below the front matter into HTML. 
+
+To help keep the guide page elements consistent and DRY, styling for the majority of elements have been created in the ```_guide-pages.scss``` file, and are demonstrated below. Please note the tags and classes used as you create your guide page. 
 
 ![image](https://user-images.githubusercontent.com/49918375/86419955-c16e6380-bc89-11ea-8ade-3d7d52571840.png)
 ![image](https://user-images.githubusercontent.com/49918375/86416674-72bbcc00-bc7f-11ea-8add-47c92c66639f.png)
