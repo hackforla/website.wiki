@@ -175,7 +175,7 @@ This is where all the sections (i.e. project cards, about, contact, etc.) of the
 ## Guide Pages
 The guide pages are a collection of pages that use the ```guide-page.html``` layout to format the header content. 
 
-![image](https://user-images.githubusercontent.com/49918375/86416631-57e95780-bc7f-11ea-81aa-c22cc3d5ce95.png)
+![image](https://user-images.githubusercontent.com/49918375/86847713-9c9b3700-c061-11ea-9be9-27753e729542.png)
 
 The header content uses the front matter in the markdown files from the _guide-pages folder to populate the title, description of the page, and the list of contents. An example of the markdown file is show below: 
 ```
@@ -201,7 +201,9 @@ HTML is placed after the front matter to populate the content, as each guide pag
 
 To help keep the guide page elements consistent and DRY, styling for the majority of elements have been created in the ```_guide-pages.scss``` file, and are demonstrated below. Please note the tags and classes used as you create your guide page. 
 
-![image](https://user-images.githubusercontent.com/49918375/86419955-c16e6380-bc89-11ea-8ade-3d7d52571840.png)
+
+
+![image](https://user-images.githubusercontent.com/49918375/86847740-af157080-c061-11ea-829e-3fa1ad5edf60.png)
 ![image](https://user-images.githubusercontent.com/49918375/86416674-72bbcc00-bc7f-11ea-8add-47c92c66639f.png)
 ![image](https://user-images.githubusercontent.com/49918375/86416685-7a7b7080-bc7f-11ea-99de-087ce01be6ec.png)
 
