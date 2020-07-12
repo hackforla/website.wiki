@@ -20,7 +20,7 @@ The current presentation of project cards on the home page forces users to scrol
 * To generate financial support for Hack for LA from individual donors and institutional sponsors.
 
 
-
+![Screenshot of HFLA Homepage](https://user-images.githubusercontent.com/66918724/87251956-80badb00-c43d-11ea-97a3-8c2c76aced21.png)
 
 
 
