@@ -6,7 +6,7 @@
 
 4. Review our [success metrics](https://github.com/hackforla/website/wiki/Success-Metrics).
 
-5. Communicate with PM and Leadership to discuss project priorities and strategic direction.
+5. Communicate with other product team members and Leadership to discuss project priorities and strategic direction.
 
 6. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/7) and identify an actionable backlog item.
 
