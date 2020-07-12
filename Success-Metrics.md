@@ -21,4 +21,4 @@ We have identified several preliminary KPIs and metrics that will allow the proj
 5. Weekly attendees / Monthly attendees  
 6. Monthly attendee retention rate = (volunteers at end of period – new volunteers gained during period) / (volunteers at start of period) * 100  
 7. Monthly attendee churn rate = Volunteers lost / Total volunteers  
-8. Net Promotor Score  
+8. Net Promoter Score  
