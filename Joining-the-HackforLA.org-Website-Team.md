@@ -12,9 +12,9 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
 5. Slack the [Product Owner](https://hackforla.slack.com/archives/DMKQD9K0E) a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
 6. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
+7. Review [How we set up Kanban boards deck](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5e46fb07f1_0_1)
 
-*6. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
-*This step is under development.
+
 ***
 
 
