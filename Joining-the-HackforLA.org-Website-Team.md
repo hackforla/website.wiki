@@ -7,7 +7,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
 1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
-2. Slack our PM [Harish](https://app.slack.com/team/ULYUA6MNF) with your Gmail address.
+2. Slack our PM [Alex](https://app.slack.com/team/U015KCAN676) with your Gmail address.
 3. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT).
 4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
 5. Slack the [Product Owner](https://hackforla.slack.com/archives/DMKQD9K0E) a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
