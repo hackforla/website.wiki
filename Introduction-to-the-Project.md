@@ -29,7 +29,7 @@ COVID-19 safer at home policies created urgency to move all the teams to fully r
 * Refine collection and reporting of analytics
 
 
-### Why redesign the website?
+### And where are we going from here?
 
 The primary functions of the Hack for LA website is to recruit and match prospective volunteers to ongoing technology projects. The website must achieve two key goals: (1) present a clear and compelling value proposition for participation; (2) enable interested volunteers to identify and join projects that align with both their areas of interest and skills.  
 
