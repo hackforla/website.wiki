@@ -48,8 +48,8 @@ looking:
   - category: Content
   - skill: Researcher
 technologies: 
-  - Node 
-  - React 
+  - Node.js 
+  - ReactJS 
   - Ruby on Rails
   - other etc.
 location: 
