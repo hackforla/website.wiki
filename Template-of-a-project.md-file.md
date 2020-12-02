@@ -56,7 +56,7 @@ location:
   - Downtown LA
   - Santa Monica
   - South LA
-#   must choose one of the above (closest)
+  # must choose one of the above (closest)
 partner:
 status:
 tools: figma, photoshop, sketch, phone calls.
