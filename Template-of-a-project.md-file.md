@@ -55,7 +55,8 @@ technologies:
 location: 
   - Downtown LA
   - Santa Monica
-  - Other City
+  - South LA
+#   Must choose one of the above (closest)
 partner:
 status:
 tools: figma, photoshop, sketch, phone calls.
