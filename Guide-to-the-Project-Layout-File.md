@@ -1,4 +1,5 @@
 ### ## Contents
+1. [Visible](#visible)
 1. [Layout](#layout)
 2. [Hero Image](#hero-image)
 3. [Project Status](#Project-Status)
@@ -29,6 +30,15 @@ for text underneath front matter, and content of blog post - markdownify would t
 
 
 _________________
+
+### Visible
+To include a page on the site's project listing, your card should contain the following line. If you do not want the project to be listed, change visible to "false".
+```
+---
+visible: true
+---
+```
+<br>
 
 ### Layout
 The project layout incorporates the default layout, which contains the head, header, and footer elements.
