@@ -42,11 +42,11 @@ links:
   #   alt: ''
 looking:
   - category: Development
-  - skill: one skill
+    skill: one skill
   - category: UI/UX
-  - skill: another skill
+    skill: another skill
   - category: Content
-  - skill: Researcher
+    skill: Researcher
 technologies: 
   - Node.js 
   - ReactJS 
