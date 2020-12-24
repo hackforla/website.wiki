@@ -30,7 +30,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Copywriter](https://github.com/hackforla/website/wiki/Copywriter)
 
-[Product Manager/Owner](https://github.com/hackforla/website/wiki/Project-Manager)
+[Product Manager/Owner](https://github.com/hackforla/website/wiki/Product-Manager-and-Owner)
 
 [Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
 
