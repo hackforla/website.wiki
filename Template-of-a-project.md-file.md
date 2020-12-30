@@ -59,6 +59,7 @@ location:
   # must choose one of the above (closest)
 partner:
 tools: figma, photoshop, sketch, phone calls.
+vertical:
 status:
 # If the card should not be included on the site, change visible to "false"
 visible: true
