@@ -16,13 +16,13 @@ leadership:
   - name: First Last
     role: Product Manager
     links:
-      slack: 'https://app.slack.com/team/xxxxxx'
+      slack: 'https://hackforla.slack.com/team/xxxxxx'
       github: 'https://github.com/githubusername'
     picture: https://avatars.githubusercontent.com/githubusername
   - name: Given Surname
     role: Lead
     links:
-      slack: 'https://app.slack.com/team/xxxxxx'
+      slack: 'https://hackforla.slack.com/team/xxxxxx'
       linkedin" 'https://linkedin.com/linkedin-username'
     picture: https://avatars.githubusercontent.com/githubusername
 links: 
