@@ -5,7 +5,7 @@ We are standardizing the buttons, page cards, and other reusable components acro
 1. Prevent the slight differences we found between components on different pages during our site audit
 1. Make the site’s code more scalable and easier to manage
 1. Help designers pull from existing standard designs when creating new pages
-1. Help developers build new pages with existing component code instead of starting from scratch on each new page
+1. Help developers build new pages with existing styles instead of starting from scratch on each new page
 
 We are following bootstrap and other class standards and naming conventions, as well as input from the HfLA team.
 
