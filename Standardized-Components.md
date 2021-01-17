@@ -41,13 +41,13 @@ Now the style of a specific button is also easy to quickly adjust, by switching 
 
 Reusable component class names include:
 
-* **Base class:** used in every single instance of a component, this is the foundational class with properties they all share (ex: .btn, .page-card)
+* **Base class:** used in every single instance of a component, this is the foundational class with properties they all share (ex: `.btn`, `.page-card`)
 
-* **Size class:** from xs to xl, this class sets and relates to the size of the component (ex: .btn-xl, .page-card-lg)
+* **Size class:** from xs to xl, this class sets and relates to the size of the component (ex: `.btn-xl`, `.page-card-lg`)
 
-* **Color class:** Sets the color of the component (ex: .btn-primary, .page-card-secondary)
+* **Color class:** Sets the color of the component (ex: `.btn-primary`, `.page-card-secondary`)
 
-* **Page-specific class:** Includes any features that are unique to a component on a specific page - usually its placement (ex: .btn--about-us)
+* **Page-specific class:** Includes any features that are unique to a component on a specific page - usually its placement (ex: `.btn--about-us`)
 
 Additional standard classes may be added in the future as new components and variations are created.
 
