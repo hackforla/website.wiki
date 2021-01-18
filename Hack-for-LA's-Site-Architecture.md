@@ -236,7 +236,6 @@ If you're new or unfamiliar with SASS, take a look at these links below:
 ### Styling Files
 All of Hack for LA's styling files are contained in [_sass](https://github.com/hackforla/website/tree/gh-pages/_sass).
 1. [Main.scss and Normalize.scss Files](#main.scss-and-normalize.scss-files)
-2. [Bourbon](#bourbon)
 3. [Components](#components)
 4. [Elements](#elements)
 5. [Layouts](#layouts)
@@ -246,9 +245,6 @@ All of Hack for LA's styling files are contained in [_sass](https://github.com/h
 ```Main.scss``` is the primary file that imports all the other stylesheets within the various subfolders contained in the main ```_sass``` folder. It is also the file that Jekyll will use to compile into CSS within the ```_site``` folder. 
 
 ```Normalize.scss``` helps normalize styling across all browsers to preserve consistency.
-
-#### Bourbon
-Bourbon is a library of Sass mixins and functions, with features such as cross-browser vendor prefixes, mixins for advanced CSS features, functions to do calculations, and add-ons for changing items such as font-family and button styling. Additional documentation can be found on [https://www.bourbon.io/docs/latest/](https://www.bourbon.io/docs/latest/).
 
 #### Components
 This folder contains stylesheets for specific pages or page components. Any styling that is unique to a page or component should be made in these stylesheets.
