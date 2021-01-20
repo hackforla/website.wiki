@@ -4,16 +4,26 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 
 ***
 
-### Let's go!
-If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
-1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
-2. Slack our PM [Alex](https://app.slack.com/team/U015KCAN676) with your Gmail address.
-3. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT).
-4. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
-5. Slack the [Product Owner](https://app.slack.com/team/U015KCAN676) a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
-6. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
-7. Review [How we set up Kanban boards deck](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5e46fb07f1_0_1)
+### Meeting Times 
+1. [Sunday Team Meeting](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09#success) at 10AM PST, 11AM MT, 12PM CST, 1PM EST
+2. [Tuesday Civic Tech Index Meeting](https://us02web.zoom.us/j/81336032278?pwd=WEFNcXJUS3F6SjBNYkNZb0xraTdkUT09#success) at 11AM PST, 12PM MT, 1PM CST, 2PM EST
+3. [Tuesday Developer Meeting](https://us04web.zoom.us/j/9713267227?pwd=WkpvODlGSjhwdUpiK3FtY21aQjMwQT09#success) at 7PM PST, 8PM MT, 9PM CST, 10PM EST
+4. [Wednesday HfLA Website Meeting](https://us02web.zoom.us/j/81883421332?pwd=U1NJRjNDMjBOcmZnbHNoVjdzMzZrdz09#success) at 10AM PST, 11AM MT, 12PM CST, 1PM EST 
 
+***
+### Let's go!
+If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.                               
+    
+1. Make sure you can make the appropriate meeting times. 
+2. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
+3. Slack our PM [Alex](https://app.slack.com/team/U015KCAN676) with your Gmail address.
+4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT).
+5. Add yourself to the [Team Roster]
+(https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
+6. Slack the [Product Owner](https://app.slack.com/team/U015KCAN676) a link to the [Team Roster] 
+   (https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
+7. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).  
+8. Review [How we set up Kanban boards deck](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5e46fb07f1_0_1)
 
 ***
 
