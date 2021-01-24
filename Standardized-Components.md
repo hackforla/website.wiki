@@ -9,7 +9,7 @@ We are standardizing the buttons, page cards, and other reusable components acro
 
 We are following bootstrap and other class standards and naming conventions, as well as input from the HfLA team.
 
-This is a work in progress and we want to make sure this is actually useful and usable, so please feel free to provide any feedback on the hfla-site slack channel or DM **@daniellenedivi** who worked on the design system.
+This is a work in progress and we want to make sure this is actually useful and usable, so please feel free to provide any feedback on the #hfla-site slack channel or DM **@daniellenedivi** who worked on the design system.
 
 <br />
 
