@@ -103,7 +103,7 @@ The color classes `.btn-primary`, `.btn-primary-on-dark`, and `.btn-dark` etc. s
 
 <br />
 
-Finally, add the page-specific class name, which in this case usually relates to the placement of the button on the page. The class naming standard `.btn--page-name` should be used in the dedicated scss file for a specific page, for instance in `_wins-page.scss`..
+Finally, add the page-specific class name, which in this case usually relates to the placement of the button on the page. The class naming standard `.btn--page-name` should be used in the dedicated scss file for a specific page, for instance in `_wins-page.scss`. If there is more than one type of the same component in a page, the class name can also include more specifics about the component- i.e. `.btn--wins-page-submit`.
 
 <br />
 
