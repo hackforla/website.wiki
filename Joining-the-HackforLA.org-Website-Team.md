@@ -7,7 +7,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 ### Meeting Times 
 
 | Typical Attendees                         | GMT Time       | PST Time        | MST Time        | EST Time      | Meeting Link                                                                          |
-| ---------------------------- | -------------- | --------------- | --------------- | ------------- | ---------------------------------------------------------------------------------- |
+| ------------------ | -------------- | --------------- | --------------- | ------------- | ---------------------------------------------------------------------------------- |
 | Developers, UI/UX, Product Management        | 6 PM Monday    | 10 AM Sunday    | 11AM Sunday     | 1PM Sunday    | [Zoom](https://us02web.zoom.us/j/81769947715?pwd=SVM2T3B3SlhjTmltWVBjVXZ0dmZUdz09)         |
 | Developers, Product <br> Management (Optional) | 3 AM Wednesday |  7 PM Tuesday   | 8PM Tuesday     | 10PM Tuesday  | [Zoom](https://us04web.zoom.us/j/9713267227?pwd=WkpvODlGSjhwdUpiK3FtY21aQjMwQT09#success)  |
 | Product Management                        | 6 PM Thursday  | 10 AM Wednesday | 11 AM Wednesday | 1PM Wednesday | [Zoom](https://us02web.zoom.us/j/81883421332?pwd=U1NJRjNDMjBOcmZnbHNoVjdzMzZrdz09#success) |
