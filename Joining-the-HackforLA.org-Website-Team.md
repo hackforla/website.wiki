@@ -5,10 +5,11 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 ***
 
 ### Meeting Times 
-1. [Sunday Team Meeting](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09#success) at 10AM PST, 11AM MT, 12PM CST, 1PM EST
-2. [Tuesday Civic Tech Index Meeting](https://us02web.zoom.us/j/81336032278?pwd=WEFNcXJUS3F6SjBNYkNZb0xraTdkUT09#success) at 11AM PST, 12PM MT, 1PM CST, 2PM EST
-3. [Tuesday Developer Meeting](https://us04web.zoom.us/j/9713267227?pwd=WkpvODlGSjhwdUpiK3FtY21aQjMwQT09#success) at 7PM PST, 8PM MT, 9PM CST, 10PM EST
-4. [Wednesday HfLA Website Meeting](https://us02web.zoom.us/j/81883421332?pwd=U1NJRjNDMjBOcmZnbHNoVjdzMzZrdz09#success) at 10AM PST, 11AM MT, 12PM CST, 1PM EST 
+| Meeting  Category        | Type of Meeting                           | Cadence/Frequency | Times                                | Zoom Link                                                                          |
+| ------------------------ | ----------------------------------------- | ----------------- | ------------------------------------ | ---------------------------------------------------------------------------------- |
+| Sunday Team Meeting      | Developers, UX, Product Management        | Weekly            | 10AM PST, 11AM MT, 12PM CST, 1PM EST | [Meeting Link](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09#success)  |
+|Tuesday Developers Meeting       | Developers, Product Management (Optional) | Weekly            | 7PM PST, 8PM MT, 9PM CST, 10PM EST   | [Meeting Link](https://us04web.zoom.us/j/9713267227?pwd=WkpvODlGSjhwdUpiK3FtY21aQjMwQT09#success)  |
+| Wednesday Product Manager Meeting | Product Management                        | Weekly            | 10AM PST, 11AM MT, 12PM CST, 1PM EST | [Meeting Link](https://us02web.zoom.us/j/81883421332?pwd=U1NJRjNDMjBOcmZnbHNoVjdzMzZrdz09#success) |
 
 ***
 ### Let's go!
