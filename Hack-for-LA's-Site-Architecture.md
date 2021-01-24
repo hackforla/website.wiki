@@ -250,7 +250,7 @@ All of Hack for LA's styling files are contained in [_sass](https://github.com/h
 This folder contains stylesheets for specific pages or page components. Any styling that is unique to a page or component should be made in these stylesheets.
 
 #### Elements
-The elements folder contains the reusable styles for basic elements of a page such as the base of a page (including styles for elements that may be included in a page such as images), buttons, forms, icons, lists, and typography. Please read instructions for how to implement these reusable components [HERE](https://github.com/hackforla/website/wiki/Standardized-Components).
+The elements folder contains the reusable styles for basic elements of a page such as the base of a page (including styles for elements that may be included in a page such as images), buttons, forms, icons, lists, and typography. Please read instructions for how to implement reusable components [HERE](https://github.com/hackforla/website/wiki/Standardized-Components).
 
 #### Layouts
 The layouts folder contains ```_main.scss``` which is different from the primary _main.scss, although it does act as a global file in that it affects all pages on the website. The styles within this ```_main.scss``` are used to push the footer to the bottom of the page. Also included in the layouts folder is the  ```_redirect.scss``` which makes adjustments to pages that use the 'redirect' layout.
