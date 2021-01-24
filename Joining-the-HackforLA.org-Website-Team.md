@@ -18,7 +18,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
     
 1. Make sure you can make the appropriate meeting times. 
 2. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) Slack channel and introduce yourself.
-3. Reach out to one of our PM's ⬆️ on our Slack channel with your Gmail address. To find the names of our PMs, check out our [project page](https://www.hackforla.org/projects/website). 
+3. Reach out to one of our PM's ⬆️ on our Slack channel with your Gmail address (To find the names of our PMs, check out our [project page](https://www.hackforla.org/projects/website)). 
 4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT).
 5. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
 6. Slack the PM a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). To ensure you get added to our Github.                                                     
