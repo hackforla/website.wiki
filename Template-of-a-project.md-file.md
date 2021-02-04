@@ -37,7 +37,7 @@ links:
   - name: Site
     url: 'https://live.example.com'
   - name: Overview
-    url: https://github.com/hackforla/[REPLACE WITH NAME OF REPO]/blob/master/[REPLACE WITH NAME OF PROJECT]-Project-One-Sheet.pdf
+    url: https://github.com/hackforla/product-management/project-one-sheets/blob/master/[REPLACE WITH NAME OF PROJECT]-Project-One-Sheet.pdf
   # unused links can be commented out
   # - name: Showcase deck
   #   url: ''
