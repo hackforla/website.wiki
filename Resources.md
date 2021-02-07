@@ -17,6 +17,7 @@
 
 ### UI/UX Designer
 [Personas and User Stories Board](https://github.com/hackforla/website/projects/6)
+[Create and MD File](https://docs.google.com/document/d/1_IuYQfJmbJPWTCgJcN9_-JOk6T5NGhjRD9EY6O-CZb8/edit)
 
 ### Data Scientist
 [Success Metrics](https://github.com/hackforla/website/wiki/Success-Metrics)  
