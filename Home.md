@@ -4,7 +4,7 @@
 ***
 ### Project Definition
 
-The purpose of the HfLA website is to showcase all of the projects we are working on to attract new volunteers & generate financial support from donors/sponsors.  
+The purpose of the website is to showcase all of the projects HfLA is working on to attract new volunteers & generate financial support from donors/sponsors.  
 
 ### [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project)
 
