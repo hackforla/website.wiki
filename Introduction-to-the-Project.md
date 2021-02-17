@@ -19,7 +19,7 @@ COVID-19 safer at home policies created urgency to move all the teams to fully r
 
 ### HackforLA.org under development for launch in coming three months
 
-* Step-by-step guides for onboarding (e.g., [2 Factor Authentication](https://www.hackforla.org/guide-pages/2FA), How to write a good github issue, Creating a Project Board in Github, etc.)
+* Step-by-step guides for onboarding (e.g., [2 Factor Authentication](https://www.hackforla.org/guide-pages/2FA), [How to write a good github issue](https://www.hackforla.org/guide-pages/github-issues), Creating a Project Board in Github, etc.)
 * Integration of our Google Data Studio analytics dashboard into the website, for transparency for all members
 * Launch project filtering by skill, language, topic area, etc.
 * Create credits page
