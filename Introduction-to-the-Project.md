@@ -27,6 +27,24 @@ COVID-19 safer at home policies created urgency to move all the teams to fully r
 * Create wins page to encourage the capture and celebration of new jobs, promotions, skills learned, etc.
 * Redesign of mobile version of site
 * Refine collection and reporting of analytics
+*About Us Page - Helpful information about our goals, roadmap and north star
+* Civic engagement - project details, how to help, important members and tools
+* Communities of practice - Provide users information regarding different communities (UI, Data, Eng, PM, etc). Helpful for users to connect with specific groups.
+* Credits Page - Photo and icon credits along with those who contributed to it. 
+* Events Page - List of events our users can attend to help our project along with learning more skills. 
+* Guide Page - Various guides on how tos and metrics. Useful for users to quickly learn something 
+* Impact Page - Projects we’ve worked on and their impact. We can showcase to potential partners and new volunteers how their work can make a difference.
+* Getting Started Page - New user onboarding. This is useful for new users and getting them up to speed.
+* Join Us Page - Page to let users know various way they can join our cause and contribute. 
+* Organizational Dashboard Page - 
+* Organizational Metrics Page - Website metrics. Useful to help us analyze where and what our users are doing and how we can help them better
+* Project Page - New project page with all our current projects. Helps users see whats available and where their interested in helping out
+* Project Verticales Page - Projects grouped under various social and civic efforts to better help users pick their project based on their choice of political engagement field.
+* Project Team Meetings page - Meeting times for all groups. Users can quickly check and attend those they are interested in working with 
+* Roles- All available roles users can volunteer for and help out 
+* Site map Page - Map of the website and all its pages. Let’s users know how they can access certain parts of the site
+* Toolkit Page - Guides on how to set up github 2fa, create issues etc. Useful for new users 
+* Wins Page -  Helping our volunteers recognize their milestones and motivate them to reach higher. 
 
 
 ### And where are we going from here?
