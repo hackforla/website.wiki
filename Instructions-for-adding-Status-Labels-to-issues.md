@@ -6,7 +6,7 @@ Once they got the help, they removed the Help Wanted label and added the Needs U
 
 After they do the update, the next thing they will do is remove the Needs Update label and add the Update added label. 
 
-1. Blockers: Needs assistance during the meeting, external factors are preventing progress.
+1. Blockers: Factors are preventing progress.
 1. Help Wanted: Internal assistance is required to make progress.
 1. Update Added: No blockers and update is ready for review.
 1. Needs Update: No update has been provided, needs to an update in order to be reviewed.
