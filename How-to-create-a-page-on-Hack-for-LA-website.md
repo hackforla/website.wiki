@@ -18,8 +18,8 @@ Helpful links:
 * [Standardized-Components](https://github.com/hackforla/website/wiki/Standardized-Components)
 * [Hack for LA's Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture)
 ```js
-<!-- Make sure to include your page name below -->
-
+<!-- Make sure to include the Jekyll Front Matter as the first thing in the file. Following the format below. -->
+<!-- Any file that contains a YAML front matter block will be processed by Jekyll as a special file.-->
 --- 
 layout: default 
 title: Your Page Name 
