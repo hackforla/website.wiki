@@ -14,6 +14,9 @@ Starting Instructions:
 4. Create a folder within ``assets/images`` named exactly like your html file. Here you can place all the images you are using in this folder
 > ``assets/images/yourPageName``
 
+Helpful links:
+* [Standardized-Components](https://github.com/hackforla/website/wiki/Standardized-Components)
+* [Hack for LA's Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture)
 ```js
 <!-- Make sure to include your page name below -->
 
