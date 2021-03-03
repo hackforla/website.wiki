@@ -21,7 +21,7 @@ You should never blindly add all files that have been changed using ``git add .`
 5.  After checking and adding all the files you would like, you can double-check all files that are staged by using the command ``git status`` or looking at the Staged Changes header in the Git GUI sidebar.
 ![](https://i.imgur.com/xuGOJYC.png)
 
-6. You can now proceed with the regular process and use the commands``git commit -m "changes made"``, ``git fetch upstream``, and ``git push`` outlined in the [contributing wiki](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
+6. You can now proceed with the regular process and use the commands``git commit -m "changes made"``, ``git fetch upstream``, and ``git push`` outlined in the [contributing wiki](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md#step-6-work-on-an-issue-using-git)
 
 
 
