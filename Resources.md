@@ -8,6 +8,7 @@
 [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
 [Development Project Board](https://github.com/hackforla/website/projects/2)  
 [Project Card Format](https://github.com/hackforla/website/wiki/Template-of-a-project.md-file)  
+[Creating a page for Hack for LA](https://github.com/hackforla/website/wiki/How-to-create-a-page-on-Hack-for-LA-website)<br>
 [Hack for LA's Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture)
 
 ### Project Manager
