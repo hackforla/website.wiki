@@ -10,7 +10,8 @@ If you are unfamiliar or new to Jekyll, please see the walk-through below, as we
     1. [Files](#files)
     2. [Redirect Files](#redirect-files)
     3. [Folders](#folders)
-    4. [Collections](#collections)
+    4. [Collections](#collections)<br>
+    1. [Creating a page for Hack for LA](https://github.com/hackforla/website/wiki/How-to-create-a-page-on-Hack-for-LA-website) 
 2. [Includes](#includes)
 3. [Projects](#projects)
 4. [Guide Pages](#guide-pages)
