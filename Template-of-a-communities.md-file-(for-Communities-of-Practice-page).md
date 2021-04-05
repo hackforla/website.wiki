@@ -1,7 +1,8 @@
 Use this to describe a Community of Practice
 Entries are placed in the _communities/ folder. Jekyll pulls them into the cards on the Communities of Practice page.
 
-`---
+`
+---
 # the name of the CoP
 name: 
 description: 
