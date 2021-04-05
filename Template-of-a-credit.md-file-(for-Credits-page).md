@@ -21,3 +21,5 @@ alt:
 type: 
 ---
 ```
+
+[Sample](https://github.com/hackforla/website/blob/gh-pages/_credits/brochure.md) credit.md file
