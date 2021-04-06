@@ -2,7 +2,7 @@ Hack for LA uses [Jekyll](https://jekyllrb.com/), which is a Content Management 
 
 This guide provides a description of the folders and files in the [Hack for LA Website repository](https://github.com/hackforla/website) and how to work with them. 
 
-**Helpful documentation if you're new to Jekyll or front-end development: **
+**Helpful documentation if you're new to Jekyll or front-end development:**
 * [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/) - the CMS we're using
 * [Liquid](https://shopify.github.io/liquid/tags/control-flow/) - a templating language used to program what Jekyll generates
 * [Markdown](https://markdown-guide.readthedocs.io/en/latest/) - a markup language used in .md files to convert plain text to HTML format
@@ -23,7 +23,11 @@ This guide provides a description of the folders and files in the [Hack for LA W
 
 ## Overall Layout
 ### Files
-* [_config.yml](https://github.com/hackforla/website/blob/gh-pages/_config.yml): stores *site-wide* configuration data (variables). This may be information we can use for web pages, or may be information that Jekyll can use to render our site. For example, ```title: Hack for LA``` is setting Hack for LA as the value for the variable ```title```, which we can use in our HTML using Liquid logic. If you are unfamiliar with Liquid, see the following links: [link1](https://jekyllrb.com/docs/liquid/) and [link2](https://shopify.github.io/liquid/tags/control-flow/).
+* [_config.yml](https://github.com/hackforla/website/blob/gh-pages/_config.yml): stores *site-wide* configuration data (variables). This may be: 
+    * information that Jekyll uses to render our site (for example: whether pages should be accessed as page.html or page/), or
+    * information we can use on web pages using Liquid. (See the [Jekyll documentation](https://jekyllrb.com/docs/liquid/) and [Liquid reference](https://shopify.github.io/liquid/tags/control-flow/) for more information on Liquid.)  
+For example, ```title: Hack for LA``` sets "Hack for LA" as the value for the variable ```title```. We can use the Liquid tag ```{{ site.title }}``` in our HTML, and Jekyll will output "Hack for LA" at that location.  
+
 * [Index.html](https://github.com/hackforla/website/blob/gh-pages/index.html): is where all the sections (i.e. project cards, about, contact, etc.) of the home page are laid out. The files that are "included" are from the ```_includes``` folder. Note: You'll also notice there is this condition ``` {% assign remote-only = 'true' %} ```:
     
     ![image](https://user-images.githubusercontent.com/49918375/82394556-39e0d400-99fe-11ea-99a2-5cf3525a5f56.png)
