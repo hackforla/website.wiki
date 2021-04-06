@@ -1,9 +1,12 @@
-If you are unfamiliar or new to Jekyll, please see the walk-through below, as well as the Jekyll and Liquid documentation to get started. This guide provides a description of the folders and files in the [Hack for LA Website repository](https://github.com/hackforla/website) and how to work with them. 
+Hack for LA uses [Jekyll](https://jekyllrb.com/), which is a Content Management System (CMS), to generate the HfLA website. In a nutshell, Jekyll takes a bunch of building blocks (HTML, SCSS, and Markdown), and compiles (organizes/combines) these building blocks into the many pages that you see on the site.
 
-**Documentation**
-* [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/)
-* [Liquid](https://shopify.github.io/liquid/tags/control-flow/)
+This guide provides a description of the folders and files in the [Hack for LA Website repository](https://github.com/hackforla/website) and how to work with them. 
 
+**Helpful documentation if you're new to Jekyll or front-end development: **
+* [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/) - the CMS we're using
+* [Liquid](https://shopify.github.io/liquid/tags/control-flow/) - a templating language used to program what Jekyll generates
+* [Markdown](https://markdown-guide.readthedocs.io/en/latest/) - a markup language used in .md files to convert plain text to HTML format
+* [Sass](https://sass-lang.com/documentation) - a stylesheet language used in .scss files that Jekyll compiles into CSS
 
 ### Contents: 
 1. [Overall Layout](#overall-layout)
@@ -20,7 +23,7 @@ If you are unfamiliar or new to Jekyll, please see the walk-through below, as we
 
 ## Overall Layout
 ### Files
-* [_config.yml](https://github.com/hackforla/website/blob/gh-pages/_config.yml): stores configuration data, which may be informtion we can use for web pages or may be information that Jekyll can use to render our site. For example, ```title: Hack for LA``` is setting Hack for LA as the value for the variable ```title```, which we can use in our HTML using Liquid logic. If you are unfamiliar with Liquid, see the following links: [link1](https://jekyllrb.com/docs/liquid/) and [link2](https://shopify.github.io/liquid/tags/control-flow/).
+* [_config.yml](https://github.com/hackforla/website/blob/gh-pages/_config.yml): stores *site-wide* configuration data (variables). This may be information we can use for web pages, or may be information that Jekyll can use to render our site. For example, ```title: Hack for LA``` is setting Hack for LA as the value for the variable ```title```, which we can use in our HTML using Liquid logic. If you are unfamiliar with Liquid, see the following links: [link1](https://jekyllrb.com/docs/liquid/) and [link2](https://shopify.github.io/liquid/tags/control-flow/).
 * [Index.html](https://github.com/hackforla/website/blob/gh-pages/index.html): is where all the sections (i.e. project cards, about, contact, etc.) of the home page are laid out. The files that are "included" are from the ```_includes``` folder. Note: You'll also notice there is this condition ``` {% assign remote-only = 'true' %} ```:
     
     ![image](https://user-images.githubusercontent.com/49918375/82394556-39e0d400-99fe-11ea-99a2-5cf3525a5f56.png)
