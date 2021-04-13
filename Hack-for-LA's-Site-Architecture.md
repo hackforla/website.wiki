@@ -9,24 +9,67 @@ This guide provides a description of the folders and files in the [Hack for LA W
 * [Sass](https://sass-lang.com/documentation) - a stylesheet language used in .scss files that Jekyll compiles into CSS
 
 ### Contents: 
-1. [Overall Layout](#overall-layout)
-    1. [Files](#files)
-    2. [Redirect Files](#redirect-files)
-    3. [Folders](#folders)
-    4. [Collections](#collections)<br>
-    1. [Creating a page for Hack for LA](https://github.com/hackforla/website/wiki/How-to-create-a-page-on-Hack-for-LA-website) 
+1. [Repository Parts](#overall-layout)
+    1. [Settings Files](#settings-files)
+    2. [Jekyll Folders](#jekyll-folders)
+    3. [Collections Folders](#collections-folders)
+    4. [Other Asset Folders](#other-asset-folders)
+    5. [Pages](#pages-files)
+    6. [Redirect Files](#redirect-files)
+    7. [Creating a page for Hack for LA](https://github.com/hackforla/website/wiki/How-to-create-a-page-on-Hack-for-LA-website) 
 2. [Includes](#includes)
 3. [Projects](#projects)
 4. [Guide Pages](#guide-pages)
 5. [Styling](#styling)
 6. [API Endpoints](#api-endpoints)
 
-## Overall Layout
-### Files
+## Repository Parts
+### Settings Files
 * [_config.yml](https://github.com/hackforla/website/blob/gh-pages/_config.yml): stores *site-wide* configuration data (variables). This may be: 
     * information that Jekyll uses to render our site (for example: whether pages should be accessed as page.html or page/), or
     * information we can use on web pages using Liquid. (See the [Jekyll documentation](https://jekyllrb.com/docs/liquid/) and [Liquid reference](https://shopify.github.io/liquid/tags/control-flow/) for more information on Liquid.)  
 For example, ```title: Hack for LA``` sets "Hack for LA" as the value for the variable ```title```. We can use the Liquid tag ```{{ site.title }}``` in our HTML, and Jekyll will output "Hack for LA" at that location.  
+
+* [_.gitignore](https://github.com/hackforla/website/blob/gh-pages/.gitignore): Tells git which files shouldn't be tracked for changes. Most if not all repos have a .gitignore file. You probably won't need to touch it unless you're a lead dev. .dockerignore has a similar function.
+
+* [CNAME](https://github.com/hackforla/website/blob/gh-pages/CNAME): part of the setup that allows the domain name "hackforla.org" point to our repo on the GitPages servers. You don't need to touch this.
+
+### Jekyll Folders
+Standard Jekyll builds include the following folders:
+* ```_site```: When you run Jekyll on your local machine (e.g., using Docker), Jekyll compiles your local code and outputs the website to _site/. Note that _site/ is listed in .gitignore and doesn't exist on the github repo - it's only there for your local viewing. Do not make changes to files in the site folder.
+
+* [_data](https://github.com/hackforla/website/tree/gh-pages/_data): Data files (possible formats include CSV, JSON, XML) can be stored here, and referenced in pages using Liquid via ```site.data.[filename]```
+    * [Navigation](https://github.com/hackforla/website/tree/gh-pages/_data/navigation): Contains yml files for the navigation bar for different sections of the home page/individual site pages, as well as social media links. 
+    * Github-data.json: Contains contributor information for each project, which is automatically pulled from Github.
+    
+* [_includes](https://github.com/hackforla/website/tree/gh-pages/_includes): Best place to put HTML building blocks that are repeated on multiple pages.
+    * Forms: Includes HTML files for the Contact Us section and a generic sign up form (for email subscriptions). The Contact Us form can be edited to change the look of the section on the home page.
+    * Svg: Contains svg files for all the icons used on the site.
+    * The remaining HTML files correspond to various HTML snippets seen on every page of the site. When the Liquid tag (i.e. ```{% include [filename].html %}```) is used in a page file (HTML or Markdown), the content from the included HTML snippet gets pulled in at that point. For more details on each include, see the [Includes](#includes) section below. 
+    
+* [_layouts](https://github.com/hackforla/website/tree/gh-pages/_layouts): A .md or HTML file can call a layout in its front matter (the section between the ```---``` bars). The Layout determines the HTML shell of the page. The content of the .md file (anything after the front matter) gets inserted into the shell at the point where the layout says ```{{ content }}```. We use layouts when we want different pages to have the same overall shell (e.g., header, footer, etc.).
+    1. ```default.html```: layout used for most pages (including project pages). Includes page elements such as the head, header, and footer, which are pulled from the _includes folder.
+    2. ```guide-pages.html```: is based on the default layout, and sets additional layout for the header content - such as the hero image, title of the page, description of the page, and a list of contents. (See additional details in the [Guide Pages](#guide-pages) section).
+    3. ```project.html```: is based on the default layout, and sets additional layout and styling for individual project pages. (See additional details in the [Projects](#projects) section).
+    4. ```redirect.html```: includes the header and footer HTML files, as well as a message to the user that they are being redirected to an external page. This layout is primarily used for our surveys, which uses Google Forms.
+
+### Collections Folders
+[Collections](https://jekyllrb.com/docs/collections/) are always folders with a preceding underscore (_), and are used to group related content. Usually the items in a collection are .md files. Jekyll is able to process items in a collection iteratively - for example, ```_projects/``` contains an .md file containing information for each H4LA project. With just a few lines of Liquid code on our front page file, we're able to publish information for our 20+ projects.
+
+To use a collection, it must be defined in the _config.yml file, under the ```collections:``` section. Set ```output: true``` if and only if you want Jekyll to generate separate HTML pages for each item within the collection. Output is set to true for the Project pages, because we want each Project to have its own page.
+
+    ![image](https://user-images.githubusercontent.com/49918375/82394442-e9697680-99fd-11ea-9862-d6835e81ed66.png)
+ 
+ See [Collections](#collections) for an explanation of each collection.
+
+(Further updates after this point to follow)
+
+### Other Asset Folders
+* [Sass](https://github.com/hackforla/website/tree/gh-pages/_sass): Jekyll uses Sass for styling. Individual sass files are imported to the ```main.scss file```, which will then be processed into a single stylesheet, ```main.css```, which defines all the styles used on the site. For more information on styling, see the [Styling](#styling) section).
+* css
+* images
+
+### Pages
 
 * [Index.html](https://github.com/hackforla/website/blob/gh-pages/index.html): is where all the sections (i.e. project cards, about, contact, etc.) of the home page are laid out. The files that are "included" are from the ```_includes``` folder. Note: You'll also notice there is this condition ``` {% assign remote-only = 'true' %} ```:
     
@@ -65,30 +108,8 @@ The files using the redirect layout include:
 * ```survey.md ```files: redirects to various Google Forms surveys
 * ```calendar.md```:  redirects to Hack for LA's Google Calendar with workshops that run outside of regular Hack Nights. These workshops are currently onhold, due to Covid-19, with the possibility of being held remotely. 
 
-### Folders
-* [Data](https://github.com/hackforla/website/tree/gh-pages/_data): 
-    * [Navigation](https://github.com/hackforla/website/tree/gh-pages/_data/navigation): Contains yml files for the navigation bar for different sections of the home page/individual site pages, as well as social media links. 
-    * Github-data.json: Contains contributor information for each project, which is automatically pulled from Github.
-* [Includes](https://github.com/hackforla/website/tree/gh-pages/_includes):
-    * Forms: Includes HTML files for the Contact Us section and a generic sign up form (for email subscriptions). The Contact Us form can be edited to change the look of the section on the home page.
-    * Svg: Contains svg files for all the icons used on the site.
-    * The remaining HTML files in the folder correspond to the various sections or page elements of the home page. Any liquid used (i.e. ```{% ... %}```) is pulling information from their corresponding markdown file's front matter. For example, the [sponsors.html](https://github.com/hackforla/website/blob/gh-pages/_includes/sponsors.html) shown at the bottom of the home page is looping through the folder [_sponsors](https://github.com/hackforla/website/tree/gh-pages/_sponsors), which contains individual markdown files for each of the sponsors. For details on each includes file, see the [Includes](#includes) section below. 
-* [Layouts](https://github.com/hackforla/website/tree/gh-pages/_layouts): 
-    * The layout folder contains layouts for 3 types of pages.
-    1. ```default.html```: layout to be used for most pages (including project pages), and includes page elements such as the head, header, and footer that are pulled from the _includes folder.
-        * **head.html** : includes the page title, as well as API for tools we use to analyze how users interact with the Hack for LA website. Our goals for using these tools is to determine our audience, how they found Hack for LA (web traffic), and using this data to improve our website to increase engagement and volunteer members. 
-        Our primary tool is Google Analytics, as it allows us flexibility and offers a wide range of analysis. Our legacy tool, [Hotjar](https://www.hotjar.com/), will still be in use as it provides us heatmaps of the Home page and the Getting Started page.
-        * **header.html**: includes the Hack for LA logo, navigation bar, and social media links/icons (on top of the page). 
-        * **footer.html**: includes social media links/icons for the bottom of the page.
-    2. ```guide-pages.html```: includes the default layout and sets additional layout for the header content - such as the hero image, title of the page, description of the page, and a list of contents. (See additional details in the [Guide Pages](#guide-pages) section).
-    3. ```project.html```: includes the default layout and sets additional layout and styling for individual project pages. (See additional details in the [Projects](#projects) section).
-    4. ```redirect.html```: includes the header and footer HTML files, as well as a message to the user that they are being redirected to an external page. This layout is primarily used for our surveys, which uses Google Forms.
-* ```Site```: The _site folder is where Jekyll will generate HTML versions of our other files to display onto the browser. Therefore, no changes have to be made to the site folder. However, do note that for collections to be displayed as their own page, output has to be set to true in the _config.yml file. 
+### some other folders, organize this later.
 
-    ![image](https://user-images.githubusercontent.com/49918375/82394442-e9697680-99fd-11ea-9862-d6835e81ed66.png)
-
-
-* [Sass](https://github.com/hackforla/website/tree/gh-pages/_sass): Jekyll uses Sass for styling. Individual sass files are imported to the ```main.scss file```, which will then be processed into a single stylesheet, ```main.css```, which defines all the styles used on the site. For more information on styling, see the [Styling](#styling) section).
 * [Github\Workflows](https://github.com/hackforla/website/tree/gh-pages/.github/workflows): holds a single file, ```main.yml```, which is running three github actions. This file also works in conjunction with the Github-actions folder to run the Github API.
 * [Github-actions](https://github.com/hackforla/website/tree/gh-pages/github-actions): holds four files
     * ```action.yml```: contains front matter for pulling Github API data into a JSON with information relating to project contributors and languages used.
@@ -101,11 +122,6 @@ The files using the redirect layout include:
     * ```js```: includes two API files. One of the files is for the Action Network API, Hack for LA is currently using Action Network to collect and maintain emails for users who are interested in receiving updates and Hack for LA's email subscription. The second file is for the Google Calendar API, which currently redirects to Google Calendars, displaying Hack Night events (which are currently held remotely). 
 
 ### Collections
-[Collections](https://jekyllrb.com/docs/collections/) in Jekyll are a way to group related content, and be able to easily and uniformly display this content onto a page. To use a collection, it must be defined in the _config.yml file.
-
- ![image](https://user-images.githubusercontent.com/49918375/82394297-837cef00-99fd-11ea-9355-3b49235bebaf.png)
-
-Each collection will include markdown files for each of the items. The markdown files will include front matter, which is information displayed as variable-value pairs. The corresponding HTML files (from the _includes folder) for each collection utilizes Liquid logic to display the values from the front matter.
 * [Hack-Nights](https://github.com/hackforla/website/tree/gh-pages/_hack-nights): These markdown files displayed the various locations for Hack for LA's in-person meetings (before Covid-19).
 * [Press](https://github.com/hackforla/website/tree/gh-pages/_press): Includes the markdown files for press releases related to Hack for LA. The markdown files include front matter for the link, title, and source of the article. The press.html in the includes folder uses Liquid to extract the front matter from these markdown files to display this information onto the home page.
 * [Projects](https://github.com/hackforla/website/tree/gh-pages/_projects): Each markdown file represents each project listed on the home page's Projects section. (See additional details in the [Projects](#projects) section).
@@ -131,10 +147,16 @@ Each collection will include markdown files for each of the items. The markdown 
 * ```project-card.html```: Populates the relevant information for each project card based on the project's markdown file. More details in the [Projects](#projects) section. 
 * ```resource-card.html```: Populates the 'Getting Started' panel on individual project pages. The Liquid in the code is determining what resources the project is using, and looking up the corresponding svg icon in the [_includes\svg](https://github.com/ye-susan/website/tree/gh-pages/_includes/svg) folder. 
 
-    ![image](https://user-images.githubusercontent.com/49918375/82748391-4777c000-9d56-11ea-89d2-5a089db78286.png)
+![image](https://user-images.githubusercontent.com/49918375/82748391-4777c000-9d56-11ea-89d2-5a089db78286.png)
 
 * ```social.html```: Populates linked social media icons in the header navigation bar. The front matter comes from [_data\navigation\social.yml](https://github.com/hackforla/website/blob/gh-pages/_data/navigation/social.yml).
 * ```sponsors.html```: Populates linked icons for Sponsors on the home page. 
+
+(Fold this in to above)
+    * **head.html** : includes the page title, as well as API for tools we use to analyze how users interact with the Hack for LA website. Our goals for using these tools is to determine our audience, how they found Hack for LA (web traffic), and using this data to improve our website to increase engagement and volunteer members. 
+    Our primary tool is Google Analytics, as it allows us flexibility and offers a wide range of analysis. Our legacy tool, [Hotjar](https://www.hotjar.com/), will still be in use as it provides us heatmaps of the Home page and the Getting Started page.
+    * **header.html**: includes the Hack for LA logo, navigation bar, and social media links/icons (on top of the page). 
+    * **footer.html**: includes social media links/icons for the bottom of the page.
 
 **Return to [Contents](#contents)**
 <br><br>
