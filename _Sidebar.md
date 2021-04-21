@@ -1,5 +1,0 @@
-  - [Hack for LA Website (HackforLA.org)](#hack-for-la-website-hackforlaorg)
-    - [History](#history)
-    - [COVID-accelerated Development](#covid-accelerated-development)
-    - [HackforLA.org under development for launch in coming three months](#hackforlaorg-under-development-for-launch-in-coming-three-months)
-    - [And where are we going from here?](#and-where-are-we-going-from-here)
