@@ -1,5 +1,5 @@
 Use this to describe the attribution/credit for any images used on the HfLA website.  
-Entries are placed in the _credits/ folder. Jekyll pulls them into the cards on the Credits page.
+Entries are placed in the _data/internal/credits folder. Jekyll pulls them into the cards on the Credits page.
 
 ```yaml
 ---
