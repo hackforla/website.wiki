@@ -54,7 +54,7 @@ Test-link2 [123]
 | [The Do's and Don't's when Reviewing Pull Requests](#Reminders) |
 | [Checklist](#Checklist) |
 | [Sample Feedback](#Example) |
-| [TL;DR version*](#Brief) |
+| [Flowchart*](#Brief) |
 | [End](#End)|
 ###### *For when you are familiar with the steps and only need a refresher!
 
@@ -366,7 +366,7 @@ WIP
 
 <a name="Brief"/>
 
-## TL;DR version
+## Flowchart
 
 <details>
 <summary>Flowchart of Steps</summary>
