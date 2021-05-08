@@ -55,7 +55,7 @@ Test-link2 [123]
 | [Checklist](#Checklist) |
 | [Sample Feedback](#Example) |
 | [Flowchart*](#Brief) |
-| [End](#End)|
+| [Documentation](#End)|
 ###### *For when you are familiar with the steps and only need a refresher!
 
 ---
@@ -378,5 +378,13 @@ WIP
 <br>
 
 </details>
+
+[Return to top](#Top)
+
+<a name="End"/>
+
+## Documentation
+
+Github: [Reviewing changes in pull requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests)
 
 [Return to top](#Top)
