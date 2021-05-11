@@ -171,7 +171,7 @@ Every pull request comes with a post by the collaborator. Usually, a post contai
 
 When a collaborator make changes, they implement them based on **issues** with the website. These issues are outlined in a separate post called a ***linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
 
-Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940](https://github.com/hackforla/website/issues/940), Fixed [#1151](https://github.com/hackforla/website/issues/1151), Issue [#1326](https://github.com/hackforla/website/issues/1326), Closes [#1444](https://github.com/hackforla/website/issues/1444).
+Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940](https://github.com/hackforla/website/issues/940), Fixed [#1151](https://github.com/hackforla/website/issues/1151), Resolves [#1326](https://github.com/hackforla/website/issues/1326), Closes [#1444](https://github.com/hackforla/website/issues/1444).
 
 If the linked issue is not in the correct format, the review can still proceed, but do leave a comment on [how to properly add a linked issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword). However, if there the linked issue is missing, the review stops. Leave a comment for the collaborator to add a linked issue.
 
