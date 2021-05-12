@@ -27,11 +27,28 @@
 
 <!-- Links -->
 <!--
-[name]: link
-[1]: http://localhost:4000
+"Different Ways of Leaving Feedback for a Collaborator"
+[1]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#adding-line-comments-to-a-pull-request
 
-Test-link [1]
-Test-link2 [123]
+"Step 1: Is there a linked issue?"
+[2]: https://github.com/hackforla/website/issues/940
+[3]: https://github.com/hackforla/website/issues/1151
+[4]: https://github.com/hackforla/website/issues/1326 
+[5]: https://github.com/hackforla/website/issues/1444
+[6]: https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword
+
+"Step 2: Understand the linked issue."
+[7]: https://en.wikipedia.org/wiki/Rubber_duck_debugging
+
+"Step 3: View the changes in the browser."
+[8]: http://localhost:4000
+[9]: https://www.hackforla.org/
+
+"The Do's and Don'ts when Reviewing Pull Requests"
+[10]: TODO
+
+"Documentation"
+[11]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests
 -->
 
 <a name="Top"/>
@@ -169,7 +186,7 @@ If neither of the two criteria are met, then the collaborator might have made a 
 
 Every pull request comes with a post by the collaborator. Usually, a post contains: 1) a linked issue, 2) comments on the changes, and 3) screenshots of the changes. For this step, we will focus on the **linked issue**.
 
-When a collaborator make changes, they implement them based on **issues** with the website. These issues are outlined in a separate post called a ***linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
+When a collaborator make changes, they implement them based on **issues** with the website. These issues are outlined in a separate post called a **linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
 
 Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940](https://github.com/hackforla/website/issues/940), Fixed [#1151](https://github.com/hackforla/website/issues/1151), Resolves [#1326](https://github.com/hackforla/website/issues/1326), Closes [#1444](https://github.com/hackforla/website/issues/1444).
 
@@ -223,7 +240,7 @@ The easiest way to view the collaborator's changes is to see them for yourself! 
 
 </details>
 
-Once the branch is installed, run the website and [view it in the browser](http://localhost:4000). You also want to open [our website](https://www.hackforla.org) in a new tab. Locate where the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
+Once the branch is installed, run the website and [view it in the browser](http://localhost:4000). You will also want to open [our website](https://www.hackforla.org) in a new tab. Locate where the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
 
 1. Are the changes applicable to the issue?
 2. Are there changes beyond those applicable to the issue?
@@ -260,7 +277,7 @@ After viewing these changes in your browser, you might discover that the changes
 
 ## Step 4: Take a look at the source code.
 
-At this step, you assess whether the changes are *applicable* and *clean*. Click the **Files changed** tab on the pull request page and examine the code. Green highlights represent additions to the base website's code while red are deletions. Although *clean* is a subjective term, do make sure that the changes follow typical coding style guidelines. Good questions to ask are:
+At this step, you assess whether the changes are *applicable* and *clean*. Click the **Files changed** tab on the pull request page and examine the code. Green highlights (or lines with a plus sign) represent additions to the base website's code while red (or lines with a - sign) are deletions. Although *clean* is a subjective term, do make sure that the changes follow typical coding style guidelines. Good questions to ask are:
 
 1. Can the changes be condensed?
 2. Can the collaborator add comments to clarify any complex changes made?
