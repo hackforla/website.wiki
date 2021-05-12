@@ -137,7 +137,7 @@ When changes fail at least one of the *ABCs* criteria, the best way to leave fee
 
 </details>
 
-When leaving a comment or requesting changes, you also have the option of commenting directly on the source code, through [Github's line comments feature][github_inline_comments]. If you have the time, I would encourage you to use line comments as often as possible as they improve communication between reviewer and collaborator and minimize development time.
+When leaving a comment or requesting changes, you also have the option of commenting directly on the source code, through [Github's line comments feature](github_inline_comments). If you have the time, I would encourage you to use line comments as often as possible as they improve communication between reviewer and collaborator and minimize development time.
 
 [Return to top](#Top)
 
