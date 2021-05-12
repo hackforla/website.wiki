@@ -1,28 +1,41 @@
-<!-- Copy and paste for new section -->
+<!-- README -->
 <!-- 
+This wiki is formatted into two main sections: the metadata, and the content. This README, and directly below, is the metadata. These are not seen by visitors, but is there to utilize markdowns limited programatic abilities.
 
-<a name="Link"/>
+Directly below the README are the Markdown Reference-links, which are key, value pairs. The keys follow Python's convention for variable names. The first word of every key is always the linked website, followed by one or two words related to the link's content. If the links are ever dead, for any reason, please only replace it from the Markdown Reference-links below and not further into the document. For more information, visit: https://www.markdownguide.org/basic-syntax/ and https://guides.github.com/features/mastering-markdown/.
 
-## Title
+The image links are not made into reference-links. Images might require resizing, so putting them in HTML <img> tags are more convenient for code maintanence purposes.
 
-[Return to top](#Top).
+After the metadata, is the content of the Wiki. The style of this section is as such:
 
--->
+<a name="Title">
 
-<!--Copy and paste for new images -->
-<!--
+### Title
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. 
+
+[Return to top](#Top)
+
+The purpose of this pattern is to provide a better user experience by creating an ease of navigation.
+
+Likewise, most images are placed in dropdown using this format:
 
 <details>
-<summary></summary>
+<summary>Title</summary>
 
 <br>
 
-> <img src="" width="" length="" />
+> <img src="images/title-detail.png" width="" height="" />
 
 <br>
 
-</details> 
+</details>
 
+This format prevents cluttering.
+
+On the topic of images, the images lives in the 'images' directory. The names of the images follow the format 'title of section'-'detail1'-'detail2'.
+
+Do note that the styles outlined in this README are not set in stone. They are only there to assist people who read and/or edit this Wiki. Should any of the styles no longer serve this purpose, feel free to perform edits as needed and update this README.
 -->
 
 <!-- Markdown Reference-links -->
@@ -31,23 +44,26 @@
 
 <!-- "Step 1: Is there a linked issue?" -->
 [github_issue_940]: https://github.com/hackforla/website/issues/940
-[github]: https://github.com/hackforla/website/issues/1151
-[4]: https://github.com/hackforla/website/issues/1326 
-[5]: https://github.com/hackforla/website/issues/1444
-[6]: https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword
+[github_issue_1151]: https://github.com/hackforla/website/issues/1151
+[github_issue_1326]: https://github.com/hackforla/website/issues/1326 
+[github_issue_1444]: https://github.com/hackforla/website/issues/1444
+[github_linked_issue]: https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword
 
 <!-- "Step 2: Understand the linked issue." -->
-[7]: https://en.wikipedia.org/wiki/Rubber_duck_debugging
+[wikipedia_rubberduck_debug]: https://en.wikipedia.org/wiki/Rubber_duck_debugging
 
 <!-- "Step 3: View the changes in the browser." -->
-[8]: http://localhost:4000
-[9]: https://www.hackforla.org/
+[localhost_4000]: http://localhost:4000
+[hackforla_homepage]: https://www.hackforla.org/
+[chrome_developer]: https://developer.chrome.com/docs/devtools/device-mode
+[microdoft_developer]: https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/device-mode
+[firefox_developer]: https://developer.mozilla.org/en-US/docs/Tools/Responsive_Design_Mode
 
 <!-- "The Do's and Don'ts when Reviewing Pull Requests" -->
 [10]: TODO
 
 <!-- "Documentation" -->
-[11]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests
+[github_review_doc]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests
 
 <a name="Top"/>
 
@@ -79,7 +95,7 @@
 
 ## Introduction
 
-Hi! Before we begin, allow me to thank you for taking your time to read this document! Pull requests are the heart and soul of the website project. By reviewing them, you ensure that the hackforla website is always up-to-date and provides a bug-free experience for our visitors.
+Hi! Before we begin, allow me to thank you for taking your time to read this document! Pull requests are the heart and soul of the Hack for LA website project. By reviewing them, you ensure that the hackforla website is always up-to-date and provides a bug-free experience for our visitors.
 
 As a member of the website team, you are expected to review **pull requests**. If the phrase, "pull request", inspires apprehension, worry not! This guide will equip you with the confidence you need to succeed at reviewing your first, and all subsequent, pull requests.
 
@@ -186,9 +202,9 @@ Every pull request comes with a post by the collaborator. Usually, a post contai
 
 When a collaborator make changes, they implement them based on **issues** with the website. These issues are outlined in a separate post called a **linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
 
-Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940][github_issue_940], Fixed [#1151](https://github.com/hackforla/website/issues/1151), Resolves [#1326](https://github.com/hackforla/website/issues/1326), Closes [#1444](https://github.com/hackforla/website/issues/1444).
+Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940][github_issue_940], Fixed [#1151][github_issue_1151], Resolves [#1326][github_issue_1326], Closes [#1444][github_issue_1444].
 
-If the linked issue is not in the correct format, the review can still proceed, but do leave a comment on [how to properly add a linked issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword). However, if there the linked issue is missing, the review stops. Leave a comment for the collaborator to add a linked issue.
+If the linked issue is not in the correct format, the review can still proceed, but do leave a comment on [how to properly add a linked issue][github_linked_issue]. However, if there the linked issue is missing, the review stops. Leave a comment for the collaborator to add a linked issue.
 
 As an aside, we also ask that collaborators include before and after screenshots of their changes as part of the **pull request**. These images are there to help visualize the changes. If the images are not there, please gently remind the collaborator to include images before continuing with Step 2 of the review.
 
@@ -203,7 +219,7 @@ As an aside, we also ask that collaborators include before and after screenshots
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step2-issue-comments.png" width="" length="" />
+> <img src="images/step2-issue-comments.png" width="" length="" />
 
 <br>
 
@@ -211,7 +227,7 @@ As an aside, we also ask that collaborators include before and after screenshots
 
 Before a reviewer can understand the collaborator's changes, they must first have an firm grasp on the **linked issue**. Visit the linked issue. Read the post and the comments below, visit all relevant links, and click on any dropdowns. Approach the issue with the goal of understanding the issue, so that, later, you may accurately assess the collaborator's changes.
 
-A good way to test your understanding is to restate or summarize the issue in your own words (or to your [rubber duck](https://en.wikipedia.org/wiki/Rubber_duck_debugging), if desired). This helps in finding gaps to your knowledge of the issue and prevents you from blindly reviewing changes you have a hard time understanding.
+A good way to test your understanding is to restate or summarize the issue in your own words (or to your [rubber duck][wikipedia_rubberduck_debug], if desired). This helps in finding gaps to your knowledge of the issue and prevents you from blindly reviewing changes you have a hard time understanding.
 
 If after reading the linked issue, you find yourself confused, do not panic! This can arise from unclear wording, or unfamiliar jargon. At this point you have several options:
 
@@ -232,13 +248,13 @@ The easiest way to view the collaborator's changes is to see them for yourself! 
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step3-download-branch.png" width="" length="" />
+> <img src="images/step3-download-branch.png" width="" length="" />
 
 <br>
 
 </details>
 
-Once the branch is installed, run the website and [view it in the browser](http://localhost:4000). You will also want to open [our website](https://www.hackforla.org) in a new tab. Locate where the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
+Once the branch is installed, run the website and [view it in the browser][localhost_4000]. You will also want to open [our website][hackforla_homepage] in a new tab. Locate where the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
 
 1. Are the changes applicable to the issue?
 2. Are there changes beyond those applicable to the issue?
@@ -252,7 +268,7 @@ In addition to viewing changes on your desktop browser, you must also assess the
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step3-devmode-edge.png" width="" height="" />
+> <img src="images/step3-devmode-edge.png" width="" height="" />
 
 <br>
 
@@ -261,9 +277,9 @@ In addition to viewing changes on your desktop browser, you must also assess the
 <details>
 <summary>Links to developer mode documentation in popular browsers (bookmark this for future reference 😊)</summary>
 
-1. [Google Chrome](https://developer.chrome.com/docs/devtools/device-mode)
-2. [Microsoft Edge](https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/device-mode)
-3. [Mozilla Firefox](https://developer.mozilla.org/en-US/docs/Tools/Responsive_Design_Mode)
+1. [Google Chrome][chrome_developer]
+2. [Microsoft Edge][microdoft_developer]
+3. [Mozilla Firefox][firefox_developer]
 
 </details>
 
@@ -297,7 +313,7 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step5-adding-reviewer.png" width="" height="" />
+> <img src="images/step5-adding-reviewer.png" width="" height="" />
 
 <br>
 
@@ -314,7 +330,7 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step6-comment-approve.png" width="" height="" />
+> <img src="images/step6-comment-approve.png" width="" height="" />
 
 <br>
 
@@ -329,7 +345,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step6-warning.png" width="" height="" />
+> <img src="images/step6-warning.png" width="" height="" />
 
 <br>
 
@@ -388,7 +404,7 @@ WIP
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/brief-flowchart.png" width="" length="" />
+> <img src="images/brief-flowchart.png" width="" length="" />
 
 <br>
 
@@ -400,6 +416,6 @@ WIP
 
 ## Documentation
 
-Github: [Reviewing changes in pull requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests)
+Github: [Reviewing changes in pull requests][github_review_doc]
 
 [Return to top](#Top)
