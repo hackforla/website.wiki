@@ -25,34 +25,29 @@
 
 -->
 
-<!-- Links -->
+<!-- Markdown Reference-links -->
 <!-- "Different Ways of Leaving Feedback for a Collaborator" -->
-[intro-comment-collab]: images/intro-comment-collab.png
-[intro-inline-review]: images/intro-inline-review.png
 [github_inline_comments]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#adding-line-comments-to-a-pull-request
-<!--
-"Step 0: Is the pull request done with the correct branch?"
 
-"Step 1: Is there a linked issue?"
-[2]: https://github.com/hackforla/website/issues/940
-[3]: https://github.com/hackforla/website/issues/1151
+<!-- "Step 1: Is there a linked issue?" -->
+[github_issue_940]: https://github.com/hackforla/website/issues/940
+[github]: https://github.com/hackforla/website/issues/1151
 [4]: https://github.com/hackforla/website/issues/1326 
 [5]: https://github.com/hackforla/website/issues/1444
 [6]: https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword
 
-"Step 2: Understand the linked issue."
+<!-- "Step 2: Understand the linked issue." -->
 [7]: https://en.wikipedia.org/wiki/Rubber_duck_debugging
 
-"Step 3: View the changes in the browser."
+<!-- "Step 3: View the changes in the browser." -->
 [8]: http://localhost:4000
 [9]: https://www.hackforla.org/
 
-"The Do's and Don'ts when Reviewing Pull Requests"
+<!-- "The Do's and Don'ts when Reviewing Pull Requests" -->
 [10]: TODO
 
-"Documentation"
+<!-- "Documentation" -->
 [11]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests
--->
 
 <a name="Top"/>
 
@@ -136,7 +131,7 @@ When changes fail at least one of the *ABCs* criteria, the best way to leave fee
 
 </details>
 
-When leaving a comment or requesting changes, you also have the option of commenting directly on the source code, through [Github's line comments feature](github_inline_comments). If you have the time, I would encourage you to use line comments as often as possible as they improve communication between reviewer and collaborator and minimize development time.
+When leaving a comment or requesting changes, you also have the option of commenting directly on the source code, through [Github's line comments feature][github_inline_comments]. If you have the time, I would encourage you to use line comments as often as possible as they improve communication between reviewer and collaborator and minimize development time.
 
 [Return to top](#Top)
 
@@ -157,7 +152,7 @@ WIP
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step0-branches.png" width="" length="" />
+> <img src="images/step0-branches.png" width="" length="" />
 
 <br>
 
@@ -181,7 +176,7 @@ If neither of the two criteria are met, then the collaborator might have made a 
 
 <br>
 
-<img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/step1-linkedissue.png" width="" height="" />
+<img src="images/step1-linkedissue.png" width="" height="" />
 
 <br>
 
@@ -191,7 +186,7 @@ Every pull request comes with a post by the collaborator. Usually, a post contai
 
 When a collaborator make changes, they implement them based on **issues** with the website. These issues are outlined in a separate post called a **linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
 
-Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940](https://github.com/hackforla/website/issues/940), Fixed [#1151](https://github.com/hackforla/website/issues/1151), Resolves [#1326](https://github.com/hackforla/website/issues/1326), Closes [#1444](https://github.com/hackforla/website/issues/1444).
+Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940][github_issue_940], Fixed [#1151](https://github.com/hackforla/website/issues/1151), Resolves [#1326](https://github.com/hackforla/website/issues/1326), Closes [#1444](https://github.com/hackforla/website/issues/1444).
 
 If the linked issue is not in the correct format, the review can still proceed, but do leave a comment on [how to properly add a linked issue](https://docs.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword). However, if there the linked issue is missing, the review stops. Leave a comment for the collaborator to add a linked issue.
 
