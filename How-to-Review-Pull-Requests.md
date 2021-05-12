@@ -26,12 +26,11 @@
 -->
 
 <!-- Links -->
-<!--
-"Different Ways of Leaving Feedback for a Collaborator"
+<!-- "Different Ways of Leaving Feedback for a Collaborator" -->
 [intro-comment-collab]: images/intro-comment-collab.png
 [intro-inline-review]: images/intro-inline-review.png
 [github_inline_comments]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#adding-line-comments-to-a-pull-request
-
+<!--
 "Step 0: Is the pull request done with the correct branch?"
 
 "Step 1: Is there a linked issue?"
