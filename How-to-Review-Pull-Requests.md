@@ -28,7 +28,11 @@
 <!-- Links -->
 <!--
 "Different Ways of Leaving Feedback for a Collaborator"
-[1]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#adding-line-comments-to-a-pull-request
+[intro-comment-collab]: images/intro-comment-collab.png
+[intro-inline-review]: images/intro-inline-review.png
+[github_inline_comments]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#adding-line-comments-to-a-pull-request
+
+"Step 0: Is the pull request done with the correct branch?"
 
 "Step 1: Is there a linked issue?"
 [2]: https://github.com/hackforla/website/issues/940
@@ -104,7 +108,7 @@ If the changes passes the *ABC's*, the pull request is **approved** for eventual
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/intro-comment-collab.png" width="" height="" />
+> <img src="images/intro-comment-collab.png" width="" height="" />
 
 <br>
 
@@ -127,13 +131,13 @@ When changes fail at least one of the *ABCs* criteria, the best way to leave fee
 
 <br>
 
-> <img src="https://github.com/Aveline-art/website/blob/Aveline-art-patch-1/images-folder-for-wiki/wiki-images/intro-inline-review.png" width="" length="" />
+> <img src="images/intro-inline-review.png" width="" length="" />
 
 <br>
 
 </details>
 
-When leaving a comment or requesting changes, you also have the option of commenting directly on the source code, through [Github's line comments feature](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#adding-line-comments-to-a-pull-request). If you have the time, I would encourage you to use line comments as often as possible as they improve communication between reviewer and collaborator and minimize development time.
+When leaving a comment or requesting changes, you also have the option of commenting directly on the source code, through [Github's line comments feature][github_inline_comments]. If you have the time, I would encourage you to use line comments as often as possible as they improve communication between reviewer and collaborator and minimize development time.
 
 [Return to top](#Top)
 
