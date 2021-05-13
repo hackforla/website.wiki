@@ -429,8 +429,6 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 
 > <img src="images/sample-feedback-1.png" width="" height="" />
 
-<br>
-
 ### Why this works:
 
 * Positive tone.
