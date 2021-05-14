@@ -43,7 +43,11 @@ Likewise, most images are placed in dropdown using this format:
 
 This format prevents cluttering.
 
-On the topic of images, the images lives in the 'images' directory. The names of the images follow the format 'title of section'-'detail1'-'detail2'.
+On the topic of images, the images lives in the 'images' directory, which is housed inside the wiki's repository. On Github's interface, the 'images' directory is invisible. To make changes to the directory, the wiki's repository must first be cloned locally.
+
+When editting this wiki on the Github's interface, previews of the images are broken. This is normal, and is the result of using relative links as the source of the images. When not editting, the images should appear as normal.
+
+The names of the images follow the format 'title of section'-'detail1'-'detail2'.
 
 Also, images are marked using purple/orange rather than red because Github's green color scheme makes it hard for those with red-green blindness to discern the marks from Github's colors.
 
