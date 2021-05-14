@@ -172,6 +172,7 @@ When leaving a comment or requesting changes, you also have the option of commen
 * Do: Be specific when requesting changes. This helps the collaborator locate the necessary changes.
 * Do: Be specific when giving praise. This reinforces excellence from one another and creates a positive environment. A "I like how readable your code is!" gives a lot more oxytocin than "Great job!"
 * Do: Use language that you would use with a team member and a peer. That is, be courteous, be positive/encouraging, be clear, and be open/approachable.
+* Do: Ask for input or help from other members of the team when relevant.
 
 ---
 
@@ -432,9 +433,26 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 ### Why this works:
 
 * Positive tone.
-* Specific changes requested.
+* Specific when requesting changes.
 * Courteous.
 * Appropriate language.
+
+</details>
+
+<details>
+<summary>Sample Feedback 2</summary>
+
+<br>
+
+> <img src="images/sample-feedback-2.png" width="" height="" />
+
+### Why this works:
+
+* Encouraging tone.
+* Specific when giving praise.
+* Specific when requesting changes.
+* Appropriate language.
+* Ask for input from a member of the design team.
 
 </details>
 
