@@ -77,9 +77,6 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 [microdoft_developer]: https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/device-mode
 [firefox_developer]: https://developer.mozilla.org/en-US/docs/Tools/Responsive_Design_Mode
 
-<!-- "The Do's and Don'ts when Reviewing Pull Requests" -->
-[10]: TODO
-
 <!-- "Documentation" -->
 [github_review_doc]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests
 
@@ -396,7 +393,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 * Do: Check all files in the changed files tab.
 * Do: Make sure all added/changed files are relevant to the issue.
 * Do: When CSS changes, check a couple of pages rather than just the target page.
-* Do: If changes are not apparent, try clearing the [metadata](link) first.
+* Do: If changes are not apparent, try clearing the metadata first.
 * Do: Leave encouraging, straightforward feedback.
 * Do: Reward yourself! Reviewing code is not the easiest thing, so grab yourself a snack and try your best!
 
