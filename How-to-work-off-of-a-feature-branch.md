@@ -5,7 +5,7 @@ This guide is describing how to set up your local branch while working off of a 
     ```bash
     git fetch upstream
     ```
-- Create the local branch based on the upstream branch
+- Create the local branch off of the upstream remote branch
     ```bash
     # example: git checkout wins-feature-1
     # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
