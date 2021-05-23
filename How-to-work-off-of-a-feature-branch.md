@@ -11,6 +11,10 @@ This guide is describing how to set up your local branch while working off of a 
     # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
     git checkout {FEATURE BRANCH NAME}
     ```
+- Create your new branch!!
+    ```bash
+    git checkout -b {YOUR BRANCH}
+    ```
 ### Step 2: Update your branch with upstream changes
 - Update the branch with the latest changes using the following command
     ```bash
