@@ -1,17 +1,15 @@
 This guide is describing how to set up your local branch while working off of a feature branch.
 
 ### Step 1: Create your branch
-- Find a shared commit between the feature branch on the remote repo and your local main branch (gh-pages)
-- Copy the Sha hash value
-- Run the following command
+- Fetch the most recent changes on the upstream remote
     ```bash
-    # example: git checkout -b wins-comma-fixes 72f2cc4
-    git checkout -b {NEW BRANCH NAME} {DESIRED COMMIT HASH}
+    git fetch upstream
     ```
-- Update the branch with the latest changes using the following command
+- Create the local branch based on the upstream branch
     ```bash
-    # example: git pull upstream wins-feature-1
-    git pull {NAME OF REMOTE} {NAME OF REMOTE BRANCH}
+    # example: git checkout wins-feature-1
+    # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
+    git checkout {FEATURE BRANCH NAME}
     ```
 ### Step 2: Update your branch with upstream changes
 - Update the branch with the latest changes using the following command
