@@ -2,6 +2,10 @@
   <img  width="800px"  src="https://habrastorage.org/webt/iy/ni/bu/iynibudatgqbpfvhv7zeebugv18.png">
 </p>
 
+Being a lead dev on the website team is a great way to improve your web development skills. You will become accustomed to our codebase, decide the future of the website project, mentor others as a senior, and work on large projects. Having a "_lead developer_" on your resume is a great way to attract recruiters.
+
+### STEPS TO LEADERSHIP
+
 * Do more and more complicated PR reviews. (I'm not sure you can put a number on this; you keep doing it until the people "above you" aren't correcting your reviews)
 * Know the code base
 * Mentor other team members
