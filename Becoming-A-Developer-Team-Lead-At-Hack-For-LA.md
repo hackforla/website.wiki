@@ -14,3 +14,8 @@ Being a lead dev on the website team is a great way to improve your web developm
 * Become a resource for people who are stuck, either to help them, or direct them to help.
 * Teach others (code/processes), not in the formal sense, more like share knowledge
 * Learn how to communicate with non-tech
+
+
+
+<sub>A more detailed guide can be found [here](https://docs.google.com/document/d/1fiFSfDClz3156Sp6aFyPcHM8Jq4h9PC7jZXtQhXhwi4/edit)
+</sub>
