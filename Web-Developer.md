@@ -2,7 +2,7 @@
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) and the notes on [security updates](https://github.com/hackforla/website/wiki/Security-Updates)
 
-3. Review the [Coding Project Board good first issues](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+good+first+issue%22) and identify an actionable backlog item.  Please not that all team members start on a front end issue marked good first issue and then graduate to harder issues.
+3. Review the [Coding Project Board good first issues](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+good+first+issue%22) and self assign the topmost issue and move it to In Progress.  Please note that all team members start on a front end issue marked good first issue and then graduate to harder issues.
 
 4. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
