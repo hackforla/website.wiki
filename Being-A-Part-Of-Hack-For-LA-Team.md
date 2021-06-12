@@ -1,88 +1,75 @@
 # Introduction
-Being a developer on the website team is a great way to improve your web development skills. You will become accustomed to our codebase, decide the future of the website project, mentor others , and work on large projects. 
+The goal of this article is to introduce new developers of our team to the process of becoming a) a member of our team and b) a leader of the team. We, the leadership team of the website project, encourage you to take what is written here to heart. Successfully adhering to the outline below, and becoming a leader of our team, will prepare you to become a competent web developer in the working world. This includes the ability to examine massive codebases, decide the future of key projects, act as a mentor to others, and deliver a product with a team of like-minded individuals. 
 
-Becoming a leader at HackForLA prepares you to be a junior developer in the working world. The ability to create projects from scratch is the hallmark of a mid-level developer
-
-The following article is separated into Phase 1 and Phase 2.
+This article is separated into Phase 1 and Phase 2.
 - Phase 1: [How to be a good team member](https://github.com/hackforla/website/wiki/Being-A-Part-Of-Hack-For-LA-Team/_edit#phase-1-how-to-be-a-good-team-member)
 - Phase 2: [How to train yourself to become a leader](https://github.com/hackforla/website/wiki/Being-A-Part-Of-Hack-For-LA-Team/_edit#phase-2-how-to-train-yourself-to-become-a-leader)
 
-This is a self guided process, and is written as an opportunity to guide the learning and growth of the team. It is also a living document and needs to be edited regularly to be relevant. Jump in!
+Just as with learning to code, learning to be part of a team is a self-learning process. It requires an iron grit, the drive to succeed, and the courage to learn from your mistakes. Jump in!
 
 #### Prerequisite:
 
-1. Complete onboarding ([contributing.md](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md))
+1. Complete on-boarding ([contributing.md](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md))
 2. Understand the Website project’s whole code base ([Hack for LA’s Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture))
 3. Familiarize yourself with the [project board](https://github.com/hackforla/website/projects/7])
-    
 4. Complete Good First issue ([Instructions for adding Status Labels to Issues](https://github.com/hackforla/website/wiki/Instructions-for-adding-Status-Labels-to-issues))
-    
 5. Complete Good Second issue
 
 ## Phase 1: How To Be A Good Team Member
- 
 
-1. Review
-
-	-   Master reviewing pull requests(*at least 10 pull requests*): ([How to Review Pull Request](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests)) ([Google’s Practices](https://google.github.io/eng-practices/review/reviewer/comments.html))
+1. Review pull requests
+	- Work on at least 10 pull requests reviews until mastery is achieved
+	- Mastery means leaving thoughtful reviews that leadership agrees with
+	- Helpful documents: [How to Review Pull Request](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests), [Google’s How to write code review comments](https://google.github.io/eng-practices/review/reviewer/comments.html)
     
-
-2. Write Code
-
-	-   Become comfortable with taking and completing Medium issues (try your best!)
-	    
-	-   Complete at least 1 Large issue
-	    
-	-  Appropriately document code changes in exquisite detail both in your code and in the issue and the pull request ([external link about good commented code](https://www.cs.utah.edu/~germain/PPS/Topics/commenting.html))
+2. Adequately complete challenging issues
+	- Self-assign and complete medium and large issues (try your best!)
+	- Document changes to the codebase in your assigned issue and related pull request
+	- Leave appropriate comments to improve the readability of your code
+	- Helpful documents: [Commenting](https://www.cs.utah.edu/~germain/PPS/Topics/commenting.html)
     
+3. Communicate effectively with the team
+	- Collaborate with others as needed to complete projects
+	- Update the status of your assigned issue in a timely manner
+	- Share your progress and celebrate your wins as a developer
 
-3. Communicate
-
-	-  Leave status updates on assigned issues 
-	-  Share your wins/progress  
-
-4. Admin:
-
-	-   Create at least 5 issues
-	    
-	-   Walk at least 3 new members though onboarding process
-	    
-	-   Direct meetings as both driver and navigator/observer
+4. Perform administrative duties
+	- Create issues as they come up
+	- Walk new members through our on-boarding process
+	- Direct meetings as both driver and navigator/observer
     
-    
-5. Mentorship:
-
-	-   Ask current leads for opportunities to mentor
-	    
-	-   Reach out to folks who could use your guidance but might be too shy to say anything
-	    
-	-   Create solutions together
-    
-
+5. Mentor others:
+	- Ask current leads for mentorship opportunities
+	- Reach out to others who need guidance but might be too shy to speak up
+	- Work together with your mentee to create solutions 
+	- Take a part in reviewing your mentee's issues
 
 ## Phase 2: How to train yourself to become a leader
 <p align="center">
-  <img  width="700px"  src="https://habrastorage.org/webt/iy/ni/bu/iynibudatgqbpfvhv7zeebugv18.png">
+  <img width="700px"  src="https://habrastorage.org/webt/iy/ni/bu/iynibudatgqbpfvhv7zeebugv18.png">
 </p>
 
 <p align="center">
-<b>Please share your intention for becoming a lead with the team</b>
+<sub><b>Please share your intention of becoming a lead with the team!</b></sub>
 </p>
 
-The leadership pipeline are steps to build one-self into a competent developer. A junior's PR reviews need to be consistently flawless (ie, seniors agree with your assessment) before becoming a leader. Becoming a leader requires drive and grit. Becoming adept at writing competent code requires competency in reviewing the code of others. A good coder must go through several checks when examining their own code: correctness in design and code, follows standards, and is readable and appropriately commented. Mentors should take a part in reviewing their mentee's first and second PR review.
-
-### STEPS TO LEADERSHIP
-
-- Do more and more complicated PR reviews. (I'm not sure you can put a number on this; you keep doing it until the people "above you" aren't correcting your reviews)
-- Know the code base
-- Mentor other team members
-- Have a knowledge of where the major issues stand, who is working on them, and how to help move them forward.
-- Become a resource for people who are stuck, either to help them, or direct them to help.
-- Teach others (code/processes), not in the formal sense, more like share knowledge
-- Learn how to communicate with non-tech
-- Follow-up on In-Progress issues of other people (even the current leadership needs a nudge sometimes! 😄 
-- [Lead Team Meetings](https://github.com/hackforla/website/wiki/How-To-Lead-Team-Meetings)
-
-
-
+1. Produce flawless code reviews
+	- Seniors must consistently agree with your assessments of other's code
+	- Reviews must be for highly difficult issues 
     
+
+2. Complete large issues from scratch
+	- Create the issue, self-assign, then complete
+	- Require no supervision from other members of the team
+	- Complete the issue without request for changes
+
+3. Manage the team
+	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄 
+	- Lead Team Meetings
+	- Effectively communicate with members of the website team not involved with development
+	- Helpful documentation: [How To Lead Team Meetings](https://github.com/hackforla/website/wiki/How-To-Lead-Team-Meetings)
+   
+4. Become a leader in the eyes of others:
+	- Know where major projects stand, who is working on them, and how to help move them forward
+	- Become a resource for people who are stuck, either to help them, or direct them to help
+	- Share your knowledge with others and start their path to becoming a competent member of the team and a leader
