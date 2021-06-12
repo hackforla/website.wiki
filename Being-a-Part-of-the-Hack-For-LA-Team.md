@@ -5,15 +5,17 @@ This article is separated into Phase 1 and Phase 2.
 - Phase 1: [How to be a good team member](https://github.com/hackforla/website/wiki/Being-A-Part-Of-Hack-For-LA-Team/_edit#phase-1-how-to-be-a-good-team-member)
 - Phase 2: [How to train yourself to become a leader](https://github.com/hackforla/website/wiki/Being-A-Part-Of-Hack-For-LA-Team/_edit#phase-2-how-to-train-yourself-to-become-a-leader)
 
-Just as with learning to code, learning to be part of a team is a self-learning process. It requires an iron grit, the drive to succeed, and the courage to learn from your mistakes. Jump in!
+Just as with learning to code, learning to be part of a team is a self-learning process. You can take as long as you need based on your capabilities. The only wrong way to do it is to not try at all. Jump in!
 
 #### Prerequisite:
 
 1. Complete on-boarding ([contributing.md](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md))
 2. Understand the Website project’s whole code base ([Hack for LA’s Site Architecture](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture))
 3. Familiarize yourself with the [project board](https://github.com/hackforla/website/projects/7])
-4. Complete Good First issue ([Instructions for adding Status Labels to Issues](https://github.com/hackforla/website/wiki/Instructions-for-adding-Status-Labels-to-issues))
-5. Complete Good Second issue
+4. Complete a Good First issue ([Instructions for adding Status Labels to Issues](https://github.com/hackforla/website/wiki/Instructions-for-adding-Status-Labels-to-issues))
+5. Complete a Good Second issue
+6. And finally...have an iron grit, the drive to succeed, and the courage to learn from your mistakes.
+
 
 ## Phase 1: How To Be A Good Team Member
 
@@ -38,7 +40,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 	- Walk new members through our on-boarding process
 	- Direct meetings as both driver and navigator/observer
     
-5. Mentor others:
+5. Mentor others
 	- Ask current leads for mentorship opportunities
 	- Reach out to others who need guidance but might be too shy to speak up
 	- Work together with your mentee to create solutions 
@@ -50,26 +52,26 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 </p>
 
 <p align="center">
-<sub><b>Please share your intention of becoming a lead with the team!</b></sub>
 </p>
+
+The first step to becoming a leader is to: **share your intention of becoming a lead with the team**! Although the leads are very perceptive individuals, declaring your intent allows us to note your progress and assign you ever more difficult tasks—tasks that will build your character as a leader. There are many qualities to a team lead, but outline below are what we see as the **essential skills**. Training yourself to do the below goes a long way in shaping your leadership qualities.
 
 1. Produce flawless code reviews
 	- Seniors must consistently agree with your assessments of other's code
 	- Reviews must be for highly difficult issues 
     
-
 2. Complete large issues from scratch
 	- Create the issue, self-assign, then complete
 	- Require no supervision from other members of the team
 	- Complete the issue without request for changes
 
 3. Manage the team
-	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄 
+	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄)
 	- Lead team meetings with a prepared agenda
 	- Effectively communicate with members of the website team not involved with development
 	- Helpful documents: [How To Lead Team Meetings](https://github.com/hackforla/website/wiki/How-To-Lead-Team-Meetings)
    
-4. Become a leader in the eyes of others:
+4. Become a leader in the eyes of others
 	- Know where major projects stand, who is working on them, and how to help move them forward
 	- Become a resource for people who are stuck, either to help them, or direct them to help
 	- Share your knowledge with others and start their path to becoming a competent member of the team and a leader
