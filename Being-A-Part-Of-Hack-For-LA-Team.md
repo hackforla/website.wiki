@@ -67,7 +67,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄 
 	- Lead team meetings with a prepared agenda
 	- Effectively communicate with members of the website team not involved with development
-	- Helpful documentation: [How To Lead Team Meetings](https://github.com/hackforla/website/wiki/How-To-Lead-Team-Meetings)
+	- Helpful documents: [How To Lead Team Meetings](https://github.com/hackforla/website/wiki/How-To-Lead-Team-Meetings)
    
 4. Become a leader in the eyes of others:
 	- Know where major projects stand, who is working on them, and how to help move them forward
