@@ -79,6 +79,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 <!-- "Documentation" -->
 [github_review_doc]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests
+[h4la_figma]: https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=2009%3A26149
 
 <a name="Top"/>
 
@@ -101,7 +102,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 | [Checklist](#Checklist) |
 | [Sample Feedback](#Example) |
 | [Flowchart*](#Brief) |
-| [Documentation](#End)|
+| [Documentation/Useful Links](#End)|
 ###### *For when you are familiar with the steps and only need a refresher!
 
 ---
@@ -481,5 +482,6 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 ## Documentation
 
 Github: [Reviewing changes in pull requests][github_review_doc]
+HackForLA: [Figma][h4la_figma]
 
 [Return to top](#Top)
