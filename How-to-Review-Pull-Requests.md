@@ -482,6 +482,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 ## Documentation
 
 Github: [Reviewing changes in pull requests][github_review_doc]
+
 HackForLA: [Figma][h4la_figma]
 
 [Return to top](#Top)
