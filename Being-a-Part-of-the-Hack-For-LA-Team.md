@@ -70,7 +70,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 <p align="center">
 </p>
 
-The first step to becoming a leader is to: **share your intention of becoming a lead with the team**! Although the leads are very perceptive individuals, declaring your intent allows us to note your progress and assign you ever more difficult tasks—tasks that will build your character as a leader. There are many qualities to a team lead, but outline below are what we see as the **essential skills**. Training yourself to do the below goes a long way in shaping your leadership qualities.
+The first step to becoming a leader is to: **share your intention of becoming a lead with the team**! Although the leads are very perceptive individuals, declaring your intent allows us to note your progress and assign you ever more difficult tasks—tasks that will build your character as a leader. There are many qualities to a team lead, but outlined below are what we see as the **essential skills**. You might find some of these easy and some difficult, but we are all here to help and guide you! Please, never hesitate to reach out to the team when you need help!
 
 1. Produce flawless code reviews
 	- Seniors must consistently agree with your assessments of other's code
@@ -79,7 +79,7 @@ The first step to becoming a leader is to: **share your intention of becoming a 
 2. Complete large issues from scratch
 	- Create the issue, self-assign, then complete
 	- Require no supervision from other members of the team
-	- Complete the issue without request for changes
+	- Complete the issue without a need for additional changes
 
 3. Manage the team
 	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄)
