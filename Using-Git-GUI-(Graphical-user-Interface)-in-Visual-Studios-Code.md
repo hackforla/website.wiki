@@ -22,7 +22,3 @@ You should never blindly add all files that have been changed using ``git add .`
 ![](https://i.imgur.com/xuGOJYC.png)
 
 6. You can now proceed with the regular process and use the commands``git commit -m "changes made"``, ``git fetch upstream``, and ``git push`` outlined in the [contributing wiki](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md#step-6-work-on-an-issue-using-git)
-
-
-
-
