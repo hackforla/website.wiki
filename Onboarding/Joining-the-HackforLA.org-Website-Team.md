@@ -22,7 +22,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT).
 5. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
 6. Slack the PM a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). To ensure you get added to our Github.                                                     
-7. Read [Introduction to the Project](1.Introduction-to-the-Project.md).  
+7. Read [Introduction to the Project](Introduction-to-the-Project).  
 8. Review [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit).
 9. Add any questions as comments to the guide to improve onboarding experiences. 
 
@@ -33,17 +33,17 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/website/wiki/Roles/Web-Developer)
+[Web Developer](/Roles/Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/website/wiki/Roles/UI-UX-Designer)
+[UI/UX Designer](/Roles/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/website/wiki/Roles/Data-Scientist)
+[Data Scientist](/Roles/Data-Scientist)
 
-[Copywriter](https://github.com/hackforla/website/wiki/Roles/Copywriter)
+[Copywriter](/Roles/Copywriter)
 
-[Product Manager/Owner](https://github.com/hackforla/website/wiki/Roles/Product-Manager-and-Owner)
+[Product Manager/Owner](/Roles/Product-Manager-and-Owner)
 
-[Other Volunteer](https://github.com/hackforla/website/wiki/Onboarding/Other-Volunteer)
+[Other Volunteer](/Roles/Other-Volunteer)
 
 ***
 
@@ -53,4 +53,4 @@ Title III of the Americans with Disabilities Act (ADA) requires that all website
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
 
-List of [WCAG 2.0 Compliance Checkers](../Tools-and-Resources/WCAG-2.0-Compliance.md)
+List of [WCAG 2.0 Compliance Checkers](/Tools-and-Resources/WCAG-2.0-Compliance.md)

@@ -2,7 +2,7 @@
 
 2. Review the [Site Redesign Planning Board](https://github.com/hackforla/website/projects/3).
 
-3. Review the [Project Terminology](.../Onboarding/Project-Terminology).
+3. Review the [Project Terminology](/Onboarding/Project-Terminology).
 
 4. Meet a Hack for LA co-host to discuss your interest and background.
 

@@ -11,13 +11,12 @@ The earliest version of this website had just one page. The site displayed a han
 The new website team formed around a desire to have a more flexible website that would be easier to update and expand. 
 
 <details>
+<summary><b>Rationale for the updates</b></summary>
 
-<summary> 
-#### Rationale
-</summary>
-<br>
+The primary function of the Hack for LA website is to recruit and match prospective volunteers to ongoing technology projects. The website must achieve two key goals:
 
-The primary functions of the Hack for LA website is to recruit and match prospective volunteers to ongoing technology projects. The website must achieve two key goals: (1) present a clear and compelling value proposition for participation; (2) enable interested volunteers to identify and join projects that align with both their areas of interest and skills.  
+1. Present a clear and compelling value proposition for participation;
+1. Enable interested volunteers to identify and join projects that align with their areas of interest and skills.  
 
 Earlier HFLA discovery research found that ~25% of survey respondents felt the website’s UI/UX could be improved. Nearly 1 in 5 respondents could not find all the information they sought. In descending order, the top three categories of information sought are: 
 

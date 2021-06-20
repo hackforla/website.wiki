@@ -1,1 +1,0 @@
-Want to edit this wiki? See some [tips](website.wiki/How-To/Edit-this-wiki).
