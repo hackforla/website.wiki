@@ -1,4 +1,5 @@
-Template of a project.md file
+Use this to document a HfLA project.  
+Entries are placed in the _projects/ folder. Jekyll pulls them into the cards on the [Projects](https://www.hackforla.org/#projects) section of the main page, and generates individual Project pages.
 
 ```yaml
 ---

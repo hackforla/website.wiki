@@ -1,6 +1,6 @@
 Navigate to the below URL and get the first id provided.
 ```
-https://api.github.com/repos/<organiations>/<repository-name>
+https://api.github.com/repos/<organizations>/<repository-name>
 ```
 
 

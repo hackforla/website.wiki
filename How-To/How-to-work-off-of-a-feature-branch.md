@@ -1,4 +1,4 @@
-This guide is describing how to set up your local branch while working off of a feature branch.
+This guide describes how to set up a local branch while working off of a feature branch.
 
 ### Step 1: Create your branch
 - Fetch the most recent changes on the upstream remote
