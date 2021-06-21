@@ -1,6 +1,6 @@
 [Home](Home)
 
-**Click the arrow below each category to access the links** (or view original alphabetical list by clicking "Pages" above) :
+**Click the arrow below each category to view the links** (or view original alphabetical list by clicking "Pages" above) :
 
 ## Onboarding
 <details>
