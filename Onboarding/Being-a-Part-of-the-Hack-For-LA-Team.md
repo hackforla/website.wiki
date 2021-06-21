@@ -1,9 +1,9 @@
 <!-- Markdown Reference-links -->
 <!-- "Introduction" -->
 [contributing_md]: https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md
-[site_architecture]: /Site-Architecture/Hack-for-LA's-Site-Architecture
+[site_architecture]: /hackforla/website/wiki/Site-Architecture/Hack-for-LA's-Site-Architecture
 [project_board]: https://github.com/hackforla/website/projects/7
-[adding_status_labels_to_issues]: https://github.com/hackforla/website/wiki/Instructions-for-adding-Status-Labels-to-issues
+[adding_status_labels_to_issues]: /hackforla/website/wiki/How-To/How-to-add-status-labels-to-issues
 
 <!-- "Phase 1: How To Be A Good Team Member" -->
 [how_to_review_pr]: https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests
@@ -18,8 +18,8 @@
 The goal of this article is to introduce new developers of our team to the process of becoming a) a member of our team and b) a leader of the team. We, the leadership team of the website project, encourage you to take what is written here to heart. Successfully adhering to the outline below, and becoming a leader of our team, will prepare you to become a competent web developer in the working world. This includes the ability to examine massive codebases, decide the future of key projects, act as a mentor to others, and deliver a product with a team of like-minded individuals. 
 
 This article is separated into Phase 1 and Phase 2.
-- Phase 1: [How to be a good team member](/Onboarding/Being-a-Part-of-the-Hack-For-LA-Team.md#phase-1-how-to-be-a-good-team-member)
-- Phase 2: [How to train yourself to become a leader](/Onboarding/Being-A-Part-Of-Hack-For-LA-Team#phase-2-how-to-train-yourself-to-become-a-leader)
+- Phase 1: [How to be a good team member](#phase-1-how-to-be-a-good-team-member)
+- Phase 2: [How to train yourself to become a leader](#phase-2-how-to-train-yourself-to-become-a-leader)
 
 Just as with learning to code, learning to be part of a team is a self-learning process. You can take as long as you need based on your capabilities. The only wrong way to do it is to not try at all. Jump in!
 
