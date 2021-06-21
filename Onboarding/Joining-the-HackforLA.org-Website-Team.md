@@ -22,7 +22,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT).
 5. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
 6. Slack the PM a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). To ensure you get added to our Github.                                                     
-7. Read [Introduction to the Project](1.Introduction-to-the-Project.md).  
+7. Read [Introduction to the Project](Introduction-to-the-Project).  
 8. Review [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit).
 9. Add any questions as comments to the guide to improve onboarding experiences. 
 
@@ -33,6 +33,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
+<<<<<<< HEAD:Onboarding/2.Joining-the-HackforLA.org-Website-Team.md
 [Web Developer](../Roles/Web-Developer)
 
 [UI/UX Designer](../Roles/UI-UX-Designer)
@@ -44,6 +45,19 @@ Click the link that applies to you to find a sequence of immediate action steps:
 [Product Manager/Owner](../Roles/Product-Manager-and-Owner)
 
 [Other Volunteer](../Roles/Other-Volunteer)
+=======
+[Web Developer](/Roles/Web-Developer)
+
+[UI/UX Designer](/Roles/UI-UX-Designer)
+
+[Data Scientist](/Roles/Data-Scientist)
+
+[Copywriter](/Roles/Copywriter)
+
+[Product Manager/Owner](/Roles/Product-Manager-and-Owner)
+
+[Other Volunteer](/Roles/Other-Volunteer)
+>>>>>>> reorg:Onboarding/Joining-the-HackforLA.org-Website-Team.md
 
 ***
 
@@ -53,4 +67,4 @@ Title III of the Americans with Disabilities Act (ADA) requires that all website
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
 
-List of [WCAG 2.0 Compliance Checkers](../Tools-and-Resources/WCAG-2.0-Compliance.md)
+List of [WCAG 2.0 Compliance Checkers](/Tools-and-Resources/WCAG-2.0-Compliance.md)
