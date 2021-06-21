@@ -8,7 +8,7 @@ Click arrow below each category to view links (or view original alphabetical lis
 
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the Team](Joining-the-HackforLA.org-Website-Team)
-+ [Being Part of the Team](Being-a-Part-of-the-Hack-For-LA-Team)
++ [Being Part of the HfLA Team](Being-a-Part-of-the-Hack-For-LA-Team)
 + [Project Terminology](Project-Terminology)
 + [On Github Security Updates](Github-security-updates)
 
