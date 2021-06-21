@@ -46,9 +46,9 @@ Click arrow below each category to view links (or view original alphabetical lis
 <details>
 <summary></summary>
 
-+ [Communities.md File Template](communities.md-file-template)
-+ [Credit.yml File Template](credit.yml-file-template)
-+ [Project.md File Template](project.md-file-template)
++ [Communities.md file template](communities.md-file-template)
++ [Credit.yml file template](credit.yml-file-template)
++ [Project.md file template](project.md-file-template)
 
 </details>
 
