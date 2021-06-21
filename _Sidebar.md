@@ -62,8 +62,8 @@
 <details>
 <summary>File Templates</summary>
 
-+ [Communities](communities-file-template)
++ [Communities](communities.md-file-template)
 + [Credit](credit.yml-file-template)
-+ [Project](project-file-template)
++ [Project](project.md-file-template)
 
 </details>
