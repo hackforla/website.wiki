@@ -7,7 +7,7 @@ Click the arrow below each category to view links (or view original alphabetical
 <summary></summary>
 
 + [Introduction to the Project](Introduction-to-the-Project)
-+ [Joining the Team](Joining-the-HackforLA.org-Website-Team)
++ [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
 + [Being Part of the HfLA Team](Being-a-Part-of-the-Hack-For-LA-Team)
 + [Contributing to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Project Terminology](Project-Terminology)
