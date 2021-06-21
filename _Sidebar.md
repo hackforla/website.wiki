@@ -1,6 +1,6 @@
 [Home](Home)
 
-Click arrow below each section to view links:
+Click arrow below each category to view links:
 
 ## Onboarding
 <details>
