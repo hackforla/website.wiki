@@ -9,6 +9,7 @@ Click arrow below each category to view links (or view original alphabetical lis
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the Team](Joining-the-HackforLA.org-Website-Team)
 + [Being Part of the HfLA Team](Being-a-Part-of-the-Hack-For-LA-Team)
++ [Contributing to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Project Terminology](Project-Terminology)
 + [On Github Security Updates](Github-security-updates)
 
@@ -30,6 +31,7 @@ Click arrow below each category to view links (or view original alphabetical lis
 <details>
 <summary></summary>
 
++ [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
 + [Create a New Website Page](How-to-create-a-page-on-the-HfLA-website)
 + [Add Status Labels to Issues](How-to-add-status-labels-to-issues)
