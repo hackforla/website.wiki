@@ -1,5 +1,7 @@
 [Home](Home)
 
+Click arrow below each section to view links:
+
 ## Onboarding
 <details>
 <summary></summary>
