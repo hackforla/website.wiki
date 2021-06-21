@@ -19,7 +19,7 @@ Click arrow below each category to view links (or view original alphabetical lis
 <details>
 <summary></summary>
 
-+ [Hack for LA Site Architecture Overview](Hack-for-LA's-Site-Architecture)
++ [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 + [Standardized Components](Standardized-Components)
 + [Project File Layout Guide](Guide-to-the-Project-Layout-File)
 
