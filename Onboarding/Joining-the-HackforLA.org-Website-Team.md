@@ -33,19 +33,6 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-<<<<<<< HEAD:Onboarding/2.Joining-the-HackforLA.org-Website-Team.md
-[Web Developer](../Roles/Web-Developer)
-
-[UI/UX Designer](../Roles/UI-UX-Designer)
-
-[Data Scientist](../Roles/Data-Scientist)
-
-[Copywriter](../Roles/Copywriter)
-
-[Product Manager/Owner](../Roles/Product-Manager-and-Owner)
-
-[Other Volunteer](../Roles/Other-Volunteer)
-=======
 [Web Developer](/Roles/Web-Developer)
 
 [UI/UX Designer](/Roles/UI-UX-Designer)
@@ -57,7 +44,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 [Product Manager/Owner](/Roles/Product-Manager-and-Owner)
 
 [Other Volunteer](/Roles/Other-Volunteer)
->>>>>>> reorg:Onboarding/Joining-the-HackforLA.org-Website-Team.md
 
 ***
 

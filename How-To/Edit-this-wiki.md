@@ -8,12 +8,6 @@ Like the HfLA website, this wiki is itself a repo. You can use git and vscode (o
 
 The repo URL is on the bottom or bottom right of every wiki page (depending on your screen size). 
 
-<<<<<<< HEAD
-You can preview the wiki on your local machine by running [gollum](https://github.com/gollum/gollum) on Docker, just like how you run Jekyll to generate the website locally. 
-
-Use the --ref [BRANCH] option with gollum to serve a branch other than master.
-Browse to http://localhost:4567
-=======
 ### Use gollum to serve the wiki on your local machine
 
 You can preview the wiki on your local machine by running [gollum](https://github.com/gollum/gollum) on Docker, just like how you run Jekyll to generate the website locally. 
@@ -22,7 +16,6 @@ You can preview the wiki on your local machine by running [gollum](https://githu
 - Note that changes must be committed to be served, and there is no live-update option
   - Use 'git commit --amend --no-edit` if you're making minor edits and want to stuff them into your last commit
 - The wiki is served at http://localhost:4567/
->>>>>>> reorg
 
 
 ### Use the subdirectories to categorize new articles
