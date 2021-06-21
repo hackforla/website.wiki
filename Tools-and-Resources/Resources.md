@@ -1,6 +1,6 @@
 ### Orientation
 - [Hack for LA Website](http://hackforla.org)  
-- [Project Terminology](Onboarding/Project-Terminology)  
+- [Project Terminology](Project-Terminology)  
 - [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)  
 - [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit)
 
@@ -21,16 +21,16 @@
 - [Create an .md File](https://docs.google.com/document/d/1_IuYQfJmbJPWTCgJcN9_-JOk6T5NGhjRD9EY6O-CZb8/edit)
 
 ### Data Scientist
-- [Success Metrics](Marketing-and-Analytics/Success-Metrics)  
-- [Analytics Tools](Marketing-and-Analytics/Analytics-tools)  
-- [FullStory Overview](Marketing-and-Analytics/A-Quick-Overview-of-FullStory) 
+- [Success Metrics](Success-Metrics)  
+- [Analytics Tools](Analytics-tools)  
+- [FullStory Overview](A-Quick-Overview-of-FullStory) 
 
 ***
 
 ### Role-Specific Guides
 
-[Web Developer](Roles/Web-Developer)  
-[Project Manager](Roles/Project-Manager)  
-[UI/UX Designer](Roles/UI-UX-Designer)  
-[Data Scientist](Roles/Data-Scientist)  
-[Copywriter](Roles/Copywriter)  
+[Web Developer](Web-Developer)  
+[Project Manager](Project-Manager)  
+[UI/UX Designer](UI-UX-Designer)  
+[Data Scientist](Data-Scientist)  
+[Copywriter](Copywriter)  
