@@ -134,7 +134,7 @@ If the changes passes the *ABC's*, the pull request is **approved** for eventual
 
 <br>
 
-> <img src="../images/intro-comment-collab.png" width="" height="" />
+> <img src="images/intro-comment-collab.png" width="" height="" />
 
 <br>
 
@@ -157,7 +157,7 @@ When changes fail at least one of the *ABCs* criteria, the best way to leave fee
 
 <br>
 
-> <img src="../images/intro-inline-review.png" width="" length="" />
+> <img src="images/intro-inline-review.png" width="" length="" />
 
 <br>
 
@@ -191,7 +191,7 @@ When leaving a comment or requesting changes, you also have the option of commen
 
 <br>
 
-> <img src="../images/step0-branches.png" width="" length="" />
+> <img src="images/step0-branches.png" width="" length="" />
 
 <br>
 
@@ -215,7 +215,7 @@ If neither of the two criteria are met, then the collaborator might have made a 
 
 <br>
 
-<img src="../images/step1-linkedissue.png" width="" height="" />
+<img src="images/step1-linkedissue.png" width="" height="" />
 
 <br>
 
@@ -242,7 +242,7 @@ As an aside, we also ask that collaborators include before and after screenshots
 
 <br>
 
-> <img src="../images/step2-issue-comments.png" width="" length="" />
+> <img src="images/step2-issue-comments.png" width="" length="" />
 
 <br>
 
@@ -271,7 +271,7 @@ The easiest way to view the collaborator's changes is to see them for yourself! 
 
 <br>
 
-> <img src="../images/step3-download-branch.png" width="" length="" />
+> <img src="images/step3-download-branch.png" width="" length="" />
 
 <br>
 
@@ -291,7 +291,7 @@ In addition to viewing changes on your desktop browser, you must also assess the
 
 <br>
 
-> <img src="../images/step3-devmode-edge.png" width="" height="" />
+> <img src="images/step3-devmode-edge.png" width="" height="" />
 
 <br>
 
@@ -319,7 +319,7 @@ After viewing these changes in your browser, you might discover that the changes
 
 <br>
 
-> <img src="../images/step4-changes-code.png" width="" height="" />
+> <img src="images/step4-changes-code.png" width="" height="" />
 
 <br>
 
@@ -347,7 +347,7 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 <br>
 
-> <img src="../images/step5-adding-reviewer.png" width="" height="" />
+> <img src="images/step5-adding-reviewer.png" width="" height="" />
 
 <br>
 
@@ -364,7 +364,7 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 <br>
 
-> <img src="../images/step6-comment-approve.png" width="" height="" />
+> <img src="images/step6-comment-approve.png" width="" height="" />
 
 <br>
 
@@ -379,7 +379,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 
 <br>
 
-> <img src="../images/step6-warning.png" width="" height="" />
+> <img src="images/step6-warning.png" width="" height="" />
 
 <br>
 
@@ -430,7 +430,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 
 <br>
 
-> <img src="../images/sample-feedback-1.png" width="" height="" />
+> <img src="images/sample-feedback-1.png" width="" height="" />
 
 ### Why this works:
 
@@ -446,7 +446,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 
 <br>
 
-> <img src="../images/sample-feedback-2.png" width="" height="" />
+> <img src="images/sample-feedback-2.png" width="" height="" />
 
 ### Why this works:
 
@@ -469,7 +469,7 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 
 <br>
 
-> <img src="../images/brief-flowchart.png" width="" length="" />
+> <img src="images/brief-flowchart.png" width="" length="" />
 
 <br>
 
