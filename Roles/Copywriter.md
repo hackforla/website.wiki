@@ -6,4 +6,4 @@
 
 4. Communicate with PM your interest in being assigned a task.
 
-5. Review the [Project Terminology](/hackforla/website/wiki/Onboarding/Project-Terminology).
+5. Review the [Project Terminology](Onboarding/Project-Terminology).

@@ -1,12 +1,12 @@
-[Home](/hackforla/website/wiki/Home)
+[Home](Home)
 <details>
 <summary>Onboarding</summary>
 
-+ [Introduction to the Project](/hackforla/website/wiki/Onboarding/Introduction-to-the-Project)
-+ [Joining the Team](/hackforla/website/wiki/Onboarding/Joining-the-HackforLA.org-Website-Team)
-+ [Being Part of the Team](/hackforla/website/wiki/Onboarding/Being-a-Part-of-the-Hack-For-LA-Team)
-+ [Project Terminology](/hackforla/website/wiki/Onboarding/Project-Terminology)
-+ [On Github Security Updates](/hackforla/website/wiki/Onboarding/Github-security-updates)
++ [Introduction to the Project](Introduction-to-the-Project)
++ [Joining the Team](Joining-the-HackforLA.org-Website-Team)
++ [Being Part of the Team](Being-a-Part-of-the-Hack-For-LA-Team)
++ [Project Terminology](Project-Terminology)
++ [On Github Security Updates](Github-security-updates)
 
 </details>
 

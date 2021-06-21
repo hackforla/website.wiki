@@ -1,12 +1,12 @@
 <!-- Markdown Reference-links -->
 <!-- "Introduction" -->
 [contributing_md]: https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md
-[site_architecture]: /hackforla/website/wiki/Site-Architecture/Hack-for-LA's-Site-Architecture
+[site_architecture]: Hack-for-LA's-Site-Architecture
 [project_board]: https://github.com/hackforla/website/projects/7
-[adding_status_labels_to_issues]: /hackforla/website/wiki/How-To/How-to-add-status-labels-to-issues
+[adding_status_labels_to_issues]: How-to-add-status-labels-to-issues
 
 <!-- "Phase 1: How To Be A Good Team Member" -->
-[how_to_review_pr]: https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests
+[how_to_review_pr]: How-to-review-Pull-Requests
 [google_s_review_practices]: https://google.github.io/eng-practices/review/reviewer/comments.html
 [commenting_in_code]: https://www.cs.utah.edu/~germain/PPS/Topics/commenting.html
 

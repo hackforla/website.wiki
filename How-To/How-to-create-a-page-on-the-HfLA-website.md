@@ -15,8 +15,8 @@ Starting Instructions:
 > ``assets/images/yourPageName``
 
 Helpful links:
-* [Standardized-Components](/hackforla/website/wiki/Site-Architecture/Standardized-Components)
-* [Hack for LA's Site Architecture](/hackforla/website/wiki/Site-Architecture/Hack-for-LA's-Site-Architecture)
+* [Standardized-Components](Site-Architecture/Standardized-Components)
+* [Hack for LA's Site Architecture](Site-Architecture/Hack-for-LA's-Site-Architecture)
 ```js
 <!-- Make sure to include the Jekyll Front Matter as the first thing in the file. Following the format below. -->
 <!-- Any file that contains a YAML front matter block will be processed by Jekyll as a special file.-->

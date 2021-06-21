@@ -33,17 +33,17 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](/hackforla/website/wiki/Roles/Web-Developer)
+[Web Developer](Roles/Web-Developer)
 
-[UI/UX Designer](/hackforla/website/wiki/Roles/UI-UX-Designer)
+[UI/UX Designer](Roles/UI-UX-Designer)
 
-[Data Scientist](/hackforla/website/wiki/Roles/Data-Scientist)
+[Data Scientist](Roles/Data-Scientist)
 
-[Copywriter](/hackforla/website/wiki/Roles/Copywriter)
+[Copywriter](Roles/Copywriter)
 
-[Product Manager/Owner](/hackforla/website/wiki/Roles/Product-Manager-and-Owner)
+[Product Manager/Owner](Roles/Product-Manager-and-Owner)
 
-[Other Volunteer](/hackforla/website/wiki/Roles/Other-Volunteer)
+[Other Volunteer](Roles/Other-Volunteer)
 
 ***
 
@@ -53,4 +53,4 @@ Title III of the Americans with Disabilities Act (ADA) requires that all website
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
 
-List of [WCAG 2.0 Compliance Checkers](/hackforla/website/wiki/Tools-and-Resources/WCAG-2.0-Compliance.md)
+List of [WCAG 2.0 Compliance Checkers](Tools-and-Resources/WCAG-2.0-Compliance.md)
