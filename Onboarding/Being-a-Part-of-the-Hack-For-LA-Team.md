@@ -1,3 +1,19 @@
+<!-- Markdown Reference-links -->
+<!-- "Introduction" -->
+[contributing_md]: https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md
+[site_architecture]: /Site-Architecture/Hack-for-LA's-Site-Architecture
+[project_board]: https://github.com/hackforla/website/projects/7
+[adding_status_labels_to_issues]: https://github.com/hackforla/website/wiki/Instructions-for-adding-Status-Labels-to-issues
+
+<!-- "Phase 1: How To Be A Good Team Member" -->
+[how_to_review_pr]: https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests
+[google_s_review_practices]: https://google.github.io/eng-practices/review/reviewer/comments.html
+[commenting_in_code]: https://www.cs.utah.edu/~germain/PPS/Topics/commenting.html
+
+<!-- "Phase 2: How to train yourself to become a leader" -->
+[none]: placeholderlink
+
+
 # Introduction
 The goal of this article is to introduce new developers of our team to the process of becoming a) a member of our team and b) a leader of the team. We, the leadership team of the website project, encourage you to take what is written here to heart. Successfully adhering to the outline below, and becoming a leader of our team, will prepare you to become a competent web developer in the working world. This includes the ability to examine massive codebases, decide the future of key projects, act as a mentor to others, and deliver a product with a team of like-minded individuals. 
 
@@ -9,10 +25,10 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 
 #### Prerequisite:
 
-1. Complete on-boarding ([contributing.md](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md))
-2. Understand the structure of the Website project’s code base ([Hack for LA’s Site Architecture](/Site-Architecture/Hack-for-LA's-Site-Architecture))
-3. Familiarize yourself with the [project board](https://github.com/hackforla/website/projects/7])
-4. Complete a Good First issue ([Instructions for adding Status Labels to Issues](/How-To/How-to-add-status-labels-to-issues))
+1. Complete on-boarding ([contributing.md][contributing_md])
+2. Understand the Website project’s whole code base ([Hack for LA’s Site Architecture][site_architecture])
+3. Familiarize yourself with the [project board][project_board]
+4. Complete a Good First issue ([Instructions for adding Status Labels to Issues][adding_status_labels_to_issues])
 5. Complete a Good Second issue
 6. And finally...have an iron grit, the drive to succeed, and the courage to learn from your mistakes.
 
@@ -22,13 +38,13 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 1. Review pull requests
 	- Work on at least 10 pull requests reviews until mastery is achieved
 	- Mastery means leaving thoughtful reviews that leadership agrees with
-	- Helpful documents: [How to Review Pull Request](/How-To/How-to-review-pull-requests.md), [Google’s How to write code review comments](https://google.github.io/eng-practices/review/reviewer/comments.html)
+	- Helpful documents: [How to Review Pull Request][how_to_review_pr], [Google’s How to write code review comments][google_s_review_practices]
     
 2. Adequately complete challenging issues
 	- Self-assign and complete medium and large issues (try your best!)
 	- Document changes to the codebase in your assigned issue and related pull request
 	- Leave appropriate comments to improve the readability of your code
-	- Helpful documents: [Commenting](https://www.cs.utah.edu/~germain/PPS/Topics/commenting.html)
+	- Helpful documents: [Commenting][commenting_in_code]
     
 3. Communicate effectively with the team
 	- Collaborate with others as needed to complete projects
@@ -54,7 +70,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 <p align="center">
 </p>
 
-The first step to becoming a leader is to: **share your intention of becoming a lead with the team**! Although the leads are very perceptive individuals, declaring your intent allows us to note your progress and assign you ever more difficult tasks—tasks that will build your character as a leader. There are many qualities to a team lead, but outline below are what we see as the **essential skills**. Training yourself to do the below goes a long way in shaping your leadership qualities.
+The first step to becoming a leader is to: **share your intention of becoming a lead with the team**! Although the leads are very perceptive individuals, declaring your intent allows us to note your progress and assign you ever more difficult tasks—tasks that will build your character as a leader. There are many qualities to a team lead, but outlined below are what we see as the **essential skills**. You might find some of these easy and some difficult, but we are all here to help and guide you! Please, never hesitate to reach out to the team when you need help!
 
 1. Produce flawless code reviews
 	- Seniors must consistently agree with your assessments of other's code
@@ -63,13 +79,12 @@ The first step to becoming a leader is to: **share your intention of becoming a 
 2. Complete large issues from scratch
 	- Create the issue, self-assign, then complete
 	- Require no supervision from other members of the team
-	- Complete the issue without request for changes
+	- Complete the issue without a need for additional changes
 
 3. Manage the team
 	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄)
 	- Lead team meetings with a prepared agenda
 	- Effectively communicate with members of the website team not involved with development
-	- Helpful documents: [How To Lead Team Meetings](/How-To/How-To-Lead-Team-Meetings)
    
 4. Become a leader in the eyes of others
 	- Know where major projects stand, who is working on them, and how to help move them forward
