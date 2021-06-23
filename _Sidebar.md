@@ -22,6 +22,8 @@
 <details>
 <summary>View Site Architecture Articles</summary>
 
+<br>
+
 + [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 + [Standardized Components](Standardized-Components)
 + [Project File Layout Guide](Guide-to-the-Project-Layout-File)
@@ -31,7 +33,9 @@
 ## How To:
 
 <details>
-<summary></summary>
+<summary>View How To Articles</summary>
+
+<br>
 
 + [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
@@ -48,7 +52,9 @@
 ## File Templates
 
 <details>
-<summary></summary>
+<summary>View File Templates</summary>
+
+<br>
 
 + [Communities.md file template](communities.md-file-template)
 + [Credit.yml file template](credit.yml-file-template)
@@ -59,7 +65,9 @@
 ## Roles
 
 <details>
-<summary></summary>
+<summary>View Roles</summary>
+
+<br>
 
 + [Copywriter](Copywriter)
 + [Data Scientist](Data-Scientist)
@@ -73,7 +81,9 @@
 ## Tools and Resources
 
 <details>
-<summary></summary>
+<summary>View Tools and Resources</summary>
+
+<br>
 
 + [Resource List](Resources)
 + [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)
@@ -83,7 +93,9 @@
 ## Marketing and Analytics
 
 <details>
-<summary></summary>
+<summary>View Marketing and Analytics</summary>
+
+<br>
 
 + [FullStory Overview](A-Quick-Overview-of-FullStory)
 + [Analytics Tools](Analytics-tools)
