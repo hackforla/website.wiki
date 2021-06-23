@@ -33,7 +33,7 @@
 ## How To:
 
 <details>
-<summary>View How To Links</summary>
+<summary>View 'How To' Articles</summary>
 
 <br>
 
