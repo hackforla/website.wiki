@@ -5,7 +5,7 @@
 ## Onboarding
 <details>
 <summary>View Onboarding Links:</summary>
-<br>
+
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
 + [Being Part of the HfLA Team](Being-a-Part-of-the-Hack-For-LA-Team)
