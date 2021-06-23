@@ -4,7 +4,7 @@
 
 ## Onboarding
 <details>
-<summary>See More</summary>
+<summary>View Onboarding Articles</summary>
 
 <br>
 
@@ -20,7 +20,7 @@
 ## Site Architecture
 
 <details>
-<summary></summary>
+<summary>View Site Architecture Articles</summary>
 
 + [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 + [Standardized Components](Standardized-Components)
