@@ -6,8 +6,8 @@
 The purpose of the website is to showcase HfLA's many projects, in order to attract volunteers, partners, and financial sponsors.  
 
 ### New here? Start with Onboarding:
-- [Introduction to the Project](Introduction-to-the-Project)
 - [Joining the HackforLA.org Website Team](Joining-the-HackforLA.org-Website-Team)
+- [Introduction to the Project](Introduction-to-the-Project)
 - [How To Contribute](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 
 ### Quick refs for developers:
