@@ -4,7 +4,7 @@
 
 ## Onboarding
 <details>
-<summary>View Onboarding Articles</summary>
+<summary>View Onboarding Links</summary>
 
 <br>
 
@@ -20,7 +20,7 @@
 ## Site Architecture
 
 <details>
-<summary>View Site Architecture Articles</summary>
+<summary>View Site Architecture Links</summary>
 
 <br>
 
@@ -33,7 +33,7 @@
 ## How To:
 
 <details>
-<summary>View How To Articles</summary>
+<summary>View How To Links</summary>
 
 <br>
 
