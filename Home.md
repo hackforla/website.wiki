@@ -11,7 +11,7 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 - [How To Contribute](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 
 ### Quick refs for developers:
-- [Site architecture](Hack-for-LA's-Site-Architecture)
+- [Site Architecture](Hack-for-LA's-Site-Architecture)
 - [Developers' Guide to Using Figma](https://docs.google.com/document/d/1Is5Ah0tUH07kWYG_J6HTo0RF8Z9Foi2l) 
 - [How to create a page on the website](How-to-create-a-page-on-the-HfLA-website)
 - [Styling with reusable components](Standardized-Components) 
