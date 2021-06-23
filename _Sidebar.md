@@ -37,7 +37,7 @@
 
 <br>
 
-+ [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
++ [Contribute to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
 + [Create a New Website Page](How-to-create-a-page-on-the-HfLA-website)
 + [Add Status Labels to Issues](How-to-add-status-labels-to-issues)
@@ -45,7 +45,7 @@
 + [Review Pull Requests](How-to-review-pull-requests)
 + [Get a Repo ID for a New Project](How-to-get-repository-ID-for-a-new-project-card)
 + [Add Local User Accounts to Docker on Win10](Add-local-user-accounts-to-the-docker-users-group-on-Windows-10)
-+ [Use Git GUI in vscode](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)
++ [Use Git GUI in VS Code](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)
 
 </details>
 
