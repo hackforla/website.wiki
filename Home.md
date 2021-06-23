@@ -8,7 +8,7 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 ### New here? Start with Onboarding:
 - [Joining the HackforLA.org Website Team](Joining-the-HackforLA.org-Website-Team)
 - [Introduction to the Project](Introduction-to-the-Project)
-- [How To Contribute](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
+- [How to Contribute](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 
 ### Quick refs for developers:
 - [Site Architecture](Hack-for-LA's-Site-Architecture)
