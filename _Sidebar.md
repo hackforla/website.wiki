@@ -4,7 +4,7 @@
 
 ## Onboarding
 <details>
-<summary>View Onboarding Links:</summary>
+<summary>See More</summary>
 
 <br>
 
