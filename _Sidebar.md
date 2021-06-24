@@ -4,7 +4,7 @@
 
 ## Onboarding
 <details>
-<summary>View Onboarding Links</summary>
+<summary>Onboarding Links</summary>
 
 <br>
 
@@ -20,7 +20,7 @@
 ## Site Architecture
 
 <details>
-<summary>View Site Architecture Links</summary>
+<summary>Site Architecture Links</summary>
 
 <br>
 
@@ -33,7 +33,7 @@
 ## How To:
 
 <details>
-<summary>View 'How To' Articles</summary>
+<summary>'How To' Article Links</summary>
 
 <br>
 
@@ -52,7 +52,7 @@
 ## File Templates
 
 <details>
-<summary>View File Templates</summary>
+<summary>File Template Links</summary>
 
 <br>
 
@@ -65,7 +65,7 @@
 ## Roles
 
 <details>
-<summary>View Roles</summary>
+<summary>Roles Links</summary>
 
 <br>
 
@@ -81,7 +81,7 @@
 ## Tools and Resources
 
 <details>
-<summary>View Tools and Resources</summary>
+<summary>Tools and Resources Links</summary>
 
 <br>
 
@@ -93,7 +93,7 @@
 ## Marketing and Analytics
 
 <details>
-<summary>View Marketing and Analytics</summary>
+<summary>Marketing and Analytics Links</summary>
 
 <br>
 
