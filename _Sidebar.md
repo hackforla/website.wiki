@@ -24,9 +24,9 @@
 
 <br>
 
-+ [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
-+ [Standardized Components](Standardized-Components)
-+ [Project File Layout Guide](Guide-to-the-Project-Layout-File)
++ **[Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)**
++ **[Standardized Components](Standardized-Components)**
++ **[Project File Layout Guide](Guide-to-the-Project-Layout-File)**
 
 </details>
 
@@ -37,15 +37,15 @@
 
 <br>
 
-+ [Contribute to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
-+ [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
-+ [Create a New Website Page](How-to-create-a-page-on-the-HfLA-website)
-+ [Add Status Labels to Issues](How-to-add-status-labels-to-issues)
-+ [Remove Files from a Pull Request](Remove-files-from-your-Pull-Request)
-+ [Review Pull Requests](How-to-review-pull-requests)
-+ [Get a Repo ID for a New Project](How-to-get-repository-ID-for-a-new-project-card)
-+ [Add Local User Accounts to Docker on Win10](Add-local-user-accounts-to-the-docker-users-group-on-Windows-10)
-+ [Use Git GUI in VS Code](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)
++ **[Contribute to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)**
++ **[Work off a Feature Branch](How-to-work-off-of-a-feature-branch)**
++ **[Create a New Website Page](How-to-create-a-page-on-the-HfLA-website)**
++ **[Add Status Labels to Issues](How-to-add-status-labels-to-issues)**
++ **[Remove Files from a Pull Request](Remove-files-from-your-Pull-Request)**
++ **[Review Pull Requests](How-to-review-pull-requests)**
++ **[Get a Repo ID for a New Project](How-to-get-repository-ID-for-a-new-project-card)**
++ **[Add Local User Accounts to Docker on Win10](Add-local-user-accounts-to-the-docker-users-group-on-Windows-10)**
++ **[Use Git GUI in VS Code](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)**
 
 </details>
 
@@ -56,9 +56,9 @@
 
 <br>
 
-+ [Communities.md file template](communities.md-file-template)
-+ [Credit.yml file template](credit.yml-file-template)
-+ [Project.md file template](project.md-file-template)
++ **[Communities.md file template](communities.md-file-template)**
++ **[Credit.yml file template](credit.yml-file-template)**
++ **[Project.md file template](project.md-file-template)**
 
 </details>
 
@@ -69,12 +69,12 @@
 
 <br>
 
-+ [Copywriter](Copywriter)
-+ [Data Scientist](Data-Scientist)
-+ [Product Manager/Owner](Product-Manager-and-Owner)
-+ [UI/UX Designer](UI-UX-Designer)
-+ [Web Developer](Web-Developer)
-+ [Other Volunteers](Other-Volunteer)
++ **[Copywriter](Copywriter)**
++ **[Data Scientist](Data-Scientist)**
++ **[Product Manager/Owner](Product-Manager-and-Owner)**
++ **[UI/UX Designer](UI-UX-Designer)**
++ **[Web Developer](Web-Developer)**
++ **[Other Volunteers](Other-Volunteer)**
 
 </details>
 
@@ -85,8 +85,8 @@
 
 <br>
 
-+ [Resource List](Resources)
-+ [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)
++ **[Resource List](Resources)**
++ **[WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)**
 
 </details>
 
@@ -97,9 +97,9 @@
 
 <br>
 
-+ [FullStory Overview](A-Quick-Overview-of-FullStory)
-+ [Analytics Tools](Analytics-tools)
-+ [Digital Marketing Overview](Digital-Marketing-Overview)
-+ [Success Metrics](Success-Metrics)
++ **[FullStory Overview](A-Quick-Overview-of-FullStory)**
++ **[Analytics Tools](Analytics-tools)**
++ **[Digital Marketing Overview](Digital-Marketing-Overview)**
++ **[Success Metrics](Success-Metrics)**
 
 </details>
