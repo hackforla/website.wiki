@@ -7,14 +7,39 @@ This guide goes over the steps that needs to be taken to successfully test out a
 A lot of automations often times revolves around managing issues and pull request. To be able to successfully test these actions you will need to enable the issues in your fork of the website repository _(by default this is turned off)_ .
 
 You can do this by,
-1. Navigate to `https://github.com/<your_username>/website/settings`
+1. Navigate to ` https://github.com/<your_username>/website/settings `
 2. Scroll down to '**Features**' section
 3. Toggle the issues  box On
+    <details>
+    <summary>Image Of Toggling On Issues</summary>
+    
+    [[images/toggle_issues.png]]
+
+    </details>
+
+4. Lastly, you are going to need to change the default branch of your repository to whatever the branch name of the pull-request is going to be. You can do this by navigating to ` https://github.com/<your_username>/website/settings/branches ` . You need to do this because github actions generally run in the context of the default branch . We are going to come to this step further down
+
+### Step 2: Checkout, Pull, Rebase, Push 
+In this step you are going to checking out a new branch, then you are going to pull the changes made in your pull request to your local machine followed by pushing the newly created branch to YOUR remote fork.
 
 <details>
-<summary>Image Of Toggling On Issues</summary>
+<summary>A short summary of what rebasing does</summary>
 
+[[images/rebase.svg]]
+
+- It moves the entire feature branch to begin on the tip of the main branch.
+- The major benefit of rebasing is that you get a much cleaner project history. First, it eliminates the unnecessary merge commits required by git merge. Second, as you can see in the above diagram, rebasing also results in a perfectly linear project history—you can follow the tip of feature all the way to the beginning of the project without any forks. 
+PASTE_YOUR_IMAGE_HERE
 
 </details>
 
-[[images/toggle_issues.png]]
+In the next following steps, [**this**](https://github.com/hackforla/website/pull/1834) pull request is being used as an example
+
+1.  **Checkout** : `git checkout -b Aveline-art-add-labels-to-pr-update upstream-gh-pages`
+2.  **Pull** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: `git pull https://github.com/Aveline-art/website.git add-labels-to-pr-update`
+3.  **Rebase** &nbsp;&nbsp; : `git rebase upstream-gh-pages`
+4.  **Push** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: `git push --set-upstream origin Aveline-art-add-labels-to-pr-update`
+
+After doing the above steps, your remote repository is now goin
+
+
