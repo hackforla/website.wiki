@@ -50,3 +50,9 @@ After doing the above steps, YOUR remote repository is now going to have a branc
 
 ### Step 3: Understanding the trigger
 
+
+### Step 4: Mocking the trigger
+
+### Step 5: Documenting your review findings
+
+### Step 6: Approving or Requesting Changes 
