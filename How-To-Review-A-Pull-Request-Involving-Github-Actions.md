@@ -3,6 +3,15 @@ GitHub Actions makes it easy to automate all your software workflows. It provide
 
 This guide goes over the steps that needs to be taken to successfully test out a new github action.
 
+| Table Of Contents                                                      	|
+|------------------------------------------------------------------------	|
+| [Step 1: Preparing Your Repository](#step-1-preparing-your-repository) 	|
+| [Step 2: Checkout, Pull, Rebase, Push](#step-2-checkout-pull-rebase-push)                                                                      	|
+| [Step 3: Understanding the trigger](#step-3-understanding-the-trigger)                                                                      	|
+| [Step 4: Mocking the trigger](#step-1-preparing-your-repository)                                                                     	|
+| [Step 5: Preparing Your Repository](#step-1-preparing-your-repository)                                                                     	|
+| [Step 6: Preparing Your Repository](#step-1-preparing-your-repository)                                                                      	|
+
 ### Step 1: Preparing Your Repository
 A lot of automations often times revolves around managing issues and pull request. To be able to successfully test these actions you will need to enable the issues in your fork of the website repository _(by default this is turned off)_ .
 
