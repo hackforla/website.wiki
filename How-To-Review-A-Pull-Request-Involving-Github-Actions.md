@@ -13,11 +13,13 @@ You can do this by,
     <details>
     <summary>Image Of Toggling On Issues</summary>
     
-    [[images/toggle_issues.png]]
+    <p align="center" >
+    <img width="auto" height="500px" src="https://raw.githubusercontent.com/wiki/hackforla/website/images/toggle_issues.png">
+    </p>
 
     </details>
 
-4. Lastly, you are going to need to change the default branch of your repository to whatever the branch name of the pull-request is going to be. You can do this by navigating to ` https://github.com/<your_username>/website/settings/branches ` . You need to do this because github actions generally run in the context of the default branch . We are going to come to this step further down
+4. Lastly, you are going to need to change the default branch of your repository to whatever the branch name of the pull-request is going to be. You can do this by navigating to ` https://github.com/<your_username>/website/settings/branches ` . You need to do this because github actions generally run from the default branch . We are going to come to this step further down
 
 ### Step 2: Checkout, Pull, Rebase, Push 
 In this step you are going to checking out a new branch, then you are going to pull the changes made in your pull request to your local machine followed by pushing the newly created branch to YOUR remote fork.
@@ -25,12 +27,16 @@ In this step you are going to checking out a new branch, then you are going to p
 <details>
 <summary>A short summary of what rebasing does</summary>
 
-[[images/rebase.svg]]
+<p align="center" >
+<img width="auto" height="500px" src="https://raw.githubusercontent.com/wiki/hackforla/website/images/rebase.svg">
+</p>
 
 - It moves the entire feature branch to begin on the tip of the main branch.
 - The major benefit of rebasing is that you get a much cleaner project history. First, it eliminates the unnecessary merge commits required by git merge. Second, as you can see in the above diagram, rebasing also results in a perfectly linear project history—you can follow the tip of feature all the way to the beginning of the project without any forks. 
-PASTE_YOUR_IMAGE_HERE
 
+Source:
+- https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase
+- https://www.atlassian.com/git/tutorials/merging-vs-rebasing
 </details>
 
 In the next following steps, [**this**](https://github.com/hackforla/website/pull/1834) pull request is being used as an example
@@ -40,6 +46,7 @@ In the next following steps, [**this**](https://github.com/hackforla/website/pul
 3.  **Rebase** &nbsp;&nbsp; : `git rebase upstream-gh-pages`
 4.  **Push** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: `git push --set-upstream origin Aveline-art-add-labels-to-pr-update`
 
-After doing the above steps, your remote repository is now goin
+After doing the above steps, YOUR remote repository is now going to have a branch called `Aveline-art-add-labels-to-pr-update` and this is when you change the default branch of your repository from `gh-pages` -> `Aveline-art-add-labels-to-pr-update` . _**(Refer to Step 1.4 above)**_
 
+### Step 3: Understanding the trigger
 
