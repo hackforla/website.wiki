@@ -17,4 +17,4 @@ You can do this by,
 
 </details>
 
-![](https://imgur.com/gallery/cpfxgSJ)
+[[images/toggle_issues.png]]
