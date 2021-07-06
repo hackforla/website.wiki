@@ -35,7 +35,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Web Developer](Web-Developer)
 
-[UI/UX Designer](UI-UX-Designer)
+[UI/UX Designer](UI-UX-Designer/Researcher)
 
 [Data Scientist](Data-Scientist)
 
