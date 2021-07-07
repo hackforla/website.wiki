@@ -289,9 +289,11 @@ git checkout -b [nameOfCollaborator]-[nameOfFromBranch] [nameOfIntoBranch]
 git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
 ```
 
-nameOfCollaborator: the GitHub handle of the person doing the pull request
-nameOfFromBranch: name of the branch that that belongs to the collaborator
-nameOfIntoBranch: name of the branch from the website's repository
+> <img src="images/step3-alternate-download-branch.png" width="" length="" />
+
+nameOfIntoBranch: name of the branch from the website's repository (above sample is gh-pages)
+nameOfCollaborator: the GitHub handle of the person doing the pull request (above sample is marcobarrera)
+nameOfFromBranch: name of the branch that that belongs to the collaborator (above sample is update-footer-include-credits-page)
 
 <br>
 
