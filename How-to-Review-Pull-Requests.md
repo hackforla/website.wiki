@@ -277,6 +277,26 @@ The easiest way to view the collaborator's changes is to see them for yourself! 
 
 </details>
 
+<details>
+<summary>Alternate steps to downloading the collaborator's branch</summary>
+
+<br>
+
+Type in these two commands into the repository, filling in for the variables inside of square brackets([ ]).
+
+```
+git checkout -b [nameOfCollaborator]-[nameOfFromBranch] [nameOfIntoBranch]
+git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
+```
+
+nameOfCollaborator: the GitHub handle of the person doing the pull request
+nameOfFromBranch: name of the branch that that belongs to the collaborator
+nameOfIntoBranch: name of the branch from the website's repository
+
+<br>
+
+</details>
+
 Once the branch is installed, run the website and [view it in the browser][localhost_4000]. You will also want to open [our website][hackforla_homepage] in a new tab. Locate the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
 
 1. Are the changes applicable to the issue?
