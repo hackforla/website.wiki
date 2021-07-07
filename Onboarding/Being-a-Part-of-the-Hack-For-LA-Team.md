@@ -57,7 +57,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 	- Direct meetings as both driver and navigator/observer
     
 5. Mentor others
-	- Ask current leads for mentorship opportunities
+	- **Ask current leads for mentorship opportunities**
 	- Reach out to others who need guidance but might be too shy to speak up
 	- Work together with your mentee to create solutions 
 	- Take a part in reviewing your mentee's issues
@@ -77,12 +77,12 @@ The first step to becoming a leader is to: **share your intention of becoming a 
 	- Reviews must be for highly difficult issues 
     
 2. Complete large issues from scratch
-	- Create the issue, self-assign, then complete
+	- Create the issue, self-assign, then complete it on your own
 	- Require no supervision from other members of the team
 	- Complete the issue without a need for additional changes
 
 3. Manage the team
-	- Follow-up on the In-Progress issues of others (even the current leadership needs a nudge sometimes! 😄)
+	- Follow-up on the In Progress issues of others (even the current leadership needs a nudge sometimes! 😄)
 	- Lead team meetings with a prepared agenda
 	- Effectively communicate with members of the website team not involved with development
    
