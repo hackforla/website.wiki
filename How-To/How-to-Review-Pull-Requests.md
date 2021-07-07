@@ -291,11 +291,11 @@ git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
 
 > <img src="images/step3-alternate-download-branch.png" width="" length="" />
 
-nameOfIntoBranch: name of the branch from the website's repository (above sample is gh-pages)
+<strong>nameOfIntoBranch</strong>: name of the branch from the website's repository (above sample is gh-pages)
 <br>
-nameOfCollaborator: the GitHub handle of the person doing the pull request (above sample is marcobarrera)
+<strong>nameOfCollaborator</strong>: the GitHub handle of the person doing the pull request (above sample is marcobarrera)
 <br>
-nameOfFromBranch: name of the branch that that belongs to the collaborator (above sample is update-footer-include-credits-page)
+<strong>nameOfFromBranch</strong>: name of the branch that that belongs to the collaborator (above sample is update-footer-include-credits-page)
 <hr>
 
 </details>
