@@ -20,7 +20,7 @@ This guide describes how to set up a local branch while working off of a feature
 
 </details>
 
-- Create your new branch!!
+- Create your new branch off of the new feature branch that you just created!!
     ```bash
     git checkout -b {YOUR BRANCH}
     ```
