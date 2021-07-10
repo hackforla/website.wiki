@@ -11,6 +11,15 @@ This guide describes how to set up a local branch while working off of a feature
     # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
     git checkout {FEATURE BRANCH NAME}
     ```
+<details>
+    <summary>If that above command does not work...Try this instead.</summary>
+    
+    # example: git checkout wins-feature-1 upsream/wins-feature-1
+    # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
+    git checkout {FEATURE BRANCH NAME} upstream/{FEATURE BRANCH NAME}
+
+</details>
+
 - Create your new branch!!
     ```bash
     git checkout -b {YOUR BRANCH}
