@@ -31,6 +31,6 @@ This guide describes how to set up a local branch while working off of a feature
 - Push changes to your remote
     ```bash
     # this is the same as always
-    git push origin {NAME OF YOUR LOCAL BRANCH}
+    git push origin {FEATURE BRANCH NAME}
     ```
 - Create a pull request that is comparing across forks, from your branch to the feature branch
