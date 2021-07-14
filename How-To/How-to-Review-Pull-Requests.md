@@ -267,18 +267,7 @@ If after reading the linked issue, you find yourself confused, do not panic! Thi
 The easiest way to view the collaborator's changes is to see them for yourself! Outlined below are steps to download the collaborator's branch into your own version of the website.
 
 <details>
-<summary>Steps to downloading the collaborator's branch</summary>
-
-<br>
-
-> <img src="images/step3-download-branch.png" width="" length="" />
-
-<br>
-
-</details>
-
-<details>
-<summary>Alternate steps to downloading the collaborator's branch</summary>
+<summary>Commandline instructions for Development Team</summary>
 
 <br>
 
@@ -297,6 +286,17 @@ git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
 <br>
 <strong>nameOfFromBranch</strong>: name of the branch that that belongs to the collaborator (above sample is <strong><i>update-footer-include-credits-page</i></strong>)
 <hr>
+
+</details>
+
+<details>
+<summary>Commandline instructions for Merge Team</summary>
+
+<br>
+
+> <img src="images/step3-download-branch.png" width="" length="" />
+
+<br>
 
 </details>
 
