@@ -1,5 +1,7 @@
 This guide describes how to set up a local branch while working off of a feature branch.
 
+
+
 ### Step 1: Create your branch
 - Fetch the most recent changes on the upstream remote
     ```bash
@@ -7,7 +9,7 @@ This guide describes how to set up a local branch while working off of a feature
     ```
 - Create the local branch off of the upstream remote branch
     ```bash
-    # example: git checkout -b wins-feature-1 upsream/wins-feature-1
+    # example: git checkout -b wins-feature-1 upstream/wins-feature-1
     # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
     git checkout -b {FEATURE BRANCH NAME} upstream/{FEATURE BRANCH NAME}
     ```
@@ -31,6 +33,8 @@ This guide describes how to set up a local branch while working off of a feature
 - Push changes to your remote
     ```bash
     # this is the same as always
-    git push origin {FEATURE BRANCH NAME}
+    git push origin {YOUR BRANCH}
     ```
 - Create a pull request that is comparing across forks, from your branch to the feature branch
+
+
