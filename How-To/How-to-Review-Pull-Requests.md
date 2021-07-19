@@ -446,7 +446,7 @@ If after going through all the steps, and you find all the changes passes the AB
 <summary>3. Are there any limits to what pull requests I can review? </summary>
 <br>
 
->Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests. Pull requests are usually done between issues, so it is better to let someone who had just finished an issue do a review as a break between issues. Other than that, we recommend reviewing pull requests that comes from <code>Good: First Issue</code> to start, before moving into <code>Good: Second Issue</code>, <code>Size: Small or Size: Medium</code> issues, and finally, <code>Size: Large</code> issues.
+>Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests. Pull requests are usually done between issues, so it is better to let someone who had just finished an issue do a review as a break between issues. Other than that, we recommend reviewing pull requests that comes from <code>Good: First Issue</code> to start, before moving into <code>Good: Second Issue</code>, <code>Size: Small</code> or <code>Size: Medium</code> issues, and finally, <code>Size: Large</code> issues.
 
 <br>
 </details>
