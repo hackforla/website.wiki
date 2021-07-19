@@ -426,7 +426,7 @@ If after going through all the steps, and you find all the changes passes the AB
 <summary>1. Do I review a pull request if someone has already made a review? </summary>
 <br>
 
-Yes! In fact, all pull requests require review by either 1 senior developer or 2 junior developers to merge. When reviewing a pull request with an existing review, be sure to check the previous review, so that you do not end up asking for the same changes.
+>Yes! In fact, all pull requests require review by either 1 senior developer or 2 junior developers to merge. When reviewing a pull request with an existing review, be sure to check the previous review, so that you do not end up asking for the same changes.
 
 <br>
 </details>
@@ -435,7 +435,9 @@ Yes! In fact, all pull requests require review by either 1 senior developer or 2
 <summary>2. After I request changes, do I need to review the pull request again after changes are made? </summary>
 <br>
 
-As people lead busy lives, it can be difficult to keep track of and re-review a pull request, although we recommend you do so. It helps with our workflow, since, as the person who requested changes, you understand, more than others, the changes needed to be made.
+
+>As people lead busy lives, it can be difficult to keep track of and re-review a pull request, although we recommend you do so. It helps with our workflow, since, as the person who requested changes, you understand, more than others, the changes needed to be made.
+
 
 <br>
 </details>
@@ -444,7 +446,7 @@ As people lead busy lives, it can be difficult to keep track of and re-review a 
 <summary>3. Are there any limits to what pull requests I can review? </summary>
 <br>
 
-Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests. Pull requests are usually done between issues, so it is better to let someone who had just finished an issue do a review as a break between issues. Other than that, we recommend reviewing pull requests that comes from <code>Good: First Issue</code> to start, before moving into <code>Good: Second Issue</code>, <code>Small/Medium</code>, and finally <code>Large</code>
+>Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests. Pull requests are usually done between issues, so it is better to let someone who had just finished an issue do a review as a break between issues. Other than that, we recommend reviewing pull requests that comes from <code>Good: First Issue</code> to start, before moving into <code>Good: Second Issue</code>, <code>Small/Medium</code>, and finally <code>Large</code>
 
 <br>
 </details>
