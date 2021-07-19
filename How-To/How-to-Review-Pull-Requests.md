@@ -99,6 +99,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 | Supplementary Materials | 
 | ------------- |
 | [The Do's and Don't's when Reviewing Pull Requests](#Reminders) |
+| [Frequently Asked Questions](#Questions) |
 | [Checklist](#Checklist) |
 | [Sample Feedback](#Example) |
 | [Flowchart*](#Brief) |
@@ -395,19 +396,6 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 If after going through all the steps, and you find all the changes passes the ABC's, then congratulations! We are ready to approve of these changes. To approve, visit the **Files changed** tab and click the green "Review changes" button on the top right. Select "Approve" and leave something nice for the collaborator. Something as simple as a, "Great job! I love what you have done, *insert name*!", will really make someone's day.
 
-WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors on the team. If you have accidentally merged the changes with the site, alert a senior immediately so the site can revert to a previous version immediately.
-
-<details>
-<summary>DO NOT PRESS THIS BUTTON!</summary>
-
-<br>
-
-> <img src="images/step6-warning.png" width="" height="" />
-
-<br>
-
-</details>
-
 [Return to top](#Top)
 
 <a name="Reminders"/>
@@ -427,6 +415,39 @@ WARNING: DO NOT MERGE THE PULL REQUEST. This responsibility is for the seniors o
 * Don't: Be afraid to ask questions.
 * Don't: Miss a step in this guide They are there for a reason!
 * Don't: Merge the pull request, whether by accident (or malice, for that matter).
+
+[Return to top](#Top)
+
+<a name="Questions"/>
+
+## Questions
+
+<details>
+<summary>1. Do I review a pull request if someone has already made a review? </summary>
+<br>
+
+Yes! In fact, all pull requests require review by either 1 senior developer or 2 junior developers to merge. When reviewing a pull request with an existing review, be sure to check the previous review, so that you do not end up asking for the same changes.
+
+<br>
+</details>
+
+<details>
+<summary>2. After I request changes, do I need to review the pull request again after changes are made? </summary>
+<br>
+
+As people lead busy lives, it can be difficult to keep track of and re-review a pull request, although we recommend you do so. It helps with our workflow, since, as the person who requested changes, you understand, more than others, the changes needed to be made.
+
+<br>
+</details>
+
+<details>
+<summary>3. Are there any limits to what pull requests I can review? </summary>
+<br>
+
+Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests. Pull requests are usually done between issues, so it is better to let someone who had just finished an issue do a review as a break between issues. Other than that, we recommend reviewing pull requests that comes from <code>Good: First Issue</code> to start, before moving into <code>Good: Second Issue</code>, <code>Small/Medium</code>, and finally <code>Large</code>
+
+<br>
+</details>
 
 [Return to top](#Top)
 
