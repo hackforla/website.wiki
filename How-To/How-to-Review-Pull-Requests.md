@@ -88,6 +88,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 | [Introduction](#Intro) |
 | [Different Ways of Leaving Feedback for a Collaborator](#Feedback) |
 | [How to Use Effective Communication in Your Feedback](#Comm) |
+| [Step -1: Where do I find these Pull Requests You Speak of?](#Step-1)
 | [Step 0: Is the pull request done with the correct branch?](#Step0) |
 | [Step 1: Is there a linked issue?](#Step1) |
 | [Step 2: Understand the linked issue.](#Step2) |
@@ -182,6 +183,12 @@ When leaving a comment or requesting changes, you also have the option of commen
 * Don't: Do the collaborator's work for them. Everyone is here to learn!
 
 [Return to top](#Top)
+
+<a name="Step-1"/>
+
+## Step -1: Where do I find these Pull Requests You Speak of?
+
+Pull requests for the website project can be found here: https://github.com/hackforla/website/pulls! When you are picking a pull request, the labels can help you decide which request to review. If this is your first review, pick a <code>Good: First Issue</code> before moving into <code>Good: Second Issue</code>, <code>Medium</code>, and <code>Large</code>. That said, there is no wrong way to pick a pull request to review. The most important thing is to try your best!
 
 <a name="Step0"/>
 
