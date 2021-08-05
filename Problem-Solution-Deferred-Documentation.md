@@ -1,8 +1,13 @@
 ## Template:
 ### #Issue Number
+
 ### Problem Statemnet:
+
 ### Potential Solution:
+
 ### Feasibility Determination:
+
+## Problems
 
 #1445
 
