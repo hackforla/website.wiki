@@ -1,4 +1,6 @@
-# Template:
+# Decision Records on Solutions Not Implemented
+
+## Template:
 ```
 #### Issue 
 #### Problem Statement
@@ -6,11 +8,7 @@
 #### Feasibility Determination
 ```
 
-
- 
-
-
-# Problems
+## Records
 
 ### Implement a logging system for all HfLA GitHub actions
 
