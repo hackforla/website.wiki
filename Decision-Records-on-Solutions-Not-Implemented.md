@@ -2,6 +2,7 @@
 
 ## Template:
 ```
+### [Replace with Name of the Issue]
 #### Issue 
 #### Problem Statement
 #### Potential Solution
