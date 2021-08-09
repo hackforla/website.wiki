@@ -1,7 +1,7 @@
 # Template:
  #Issue Number
 
- Problem Statemnet:
+ Problem Statement:
 
  Potential Solution:
 
@@ -9,7 +9,7 @@
 
 # Problems
 
-#1445
+Issue #1445
 
 Creating a Github action to print out certain parts of the Github action logs(Name of action, date run, Name of jobs and the job logs except for the run code) in a text document to maintain a permanent record of the Github action logs.
 
