@@ -24,20 +24,16 @@ Helpful links:
 layout: default 
 title: Your Page Name 
 ---
-
 <!-- Header banner -->
-<div class="header-container--yourPageName">
-  <div>
-    <h1>Title</h1>
-    <p>Description of page</p>
+<div class="header-container flex-container">
+  <div class="header-text">
+    <h1 class="title1">Title</h1>
+    <p>Description of page (1st paragraph)</p>
+    <p class="sub-p">Description of page (2nd paragraph - optional)</p>
   </div>
-  <img
-    src="./assets/images/yourPageName/yourPageName-icon.svg"
-    alt="image of a person using a computer"
-  />
+  <img class="header-hero-image" src="assets/images/yourPageName/yourPageName-icon.svg" alt="description of the image goes here" />
 </div>
 <!-- Header banner -->
-
 
 <!-- Page body -->
 <div class="content-section">
