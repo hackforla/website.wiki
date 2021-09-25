@@ -1,5 +1,5 @@
 Use this to describe a Community of Practice.  
-Entries are placed in the _data/internal/communities directory. Jekyll pulls them into the cards on the [Communities of Practice](https://www.hackforla.org/communities-of-practice) page.
+Entries are placed in the [_data/internal/communities directory](https://github.com/hackforla/website/tree/gh-pages/_data/internal/communities). Jekyll pulls them into the cards on the [Communities of Practice](https://www.hackforla.org/communities-of-practice) page.
 
 ```yaml
 ---
