@@ -11,7 +11,7 @@ The earliest version of this website had just one page. The site displayed a han
 The new website team formed around a desire to have a more flexible website that would be easier to update and expand. 
 
 <details>
-<summary><b>Rationale for the updates</b></summary>
+<summary><b>Click here for the rationale for the updates</b></summary>
 
 The primary function of the Hack for LA website is to recruit and match prospective volunteers to ongoing technology projects. The website must achieve two key goals:
 
