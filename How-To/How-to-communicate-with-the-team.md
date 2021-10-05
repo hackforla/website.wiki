@@ -15,6 +15,9 @@
   [#q8]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#8-my-pull-request-has-done-what-do-i-do-now
   [#q9]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#9-my-pull-request-has-been-sitting-without-a-review-for-a-couple-of-days-what-do-i-do
 
+<!-- Reference Links Other -->
+[#pairprogram]: https://en.wikipedia.org/wiki/Pair_programming
+
 # Introduction
 
 Salutations! This wiki is all about being an effective communicator with the team. As volunteers, we all lead busy lives and cannot always dedicate time to this project. Communicating effectively, allows us to keep our team updated on our work without interrupting our busy schedules.
@@ -56,6 +59,21 @@ Note: If an update is not made over a period of 2 weeks, the issue becomes label
 [Return to top][#toc]
 
 # How to Help a Team Member with their Problems
+
+At HackForLA, we encourage team members to help one another with blockers on their issues. There are several ways someone might ask for help:
+
+1. Through a Slack channel message
+2. During one of our scheduled meetings
+3. Adding the `Status: Help Wanted` label to an issue
+
+Regardless of how you noticed someone asking for help, this is a good chance for you to nurture your ability to mentor others! If you have never mentored someone before, here are a few guidelines that can help:
+
+* The very first step is to LISTEN. Make sure to understand their blockers before giving a response, or assuming what the issue is about.
+* Ask lots of questions! Sometimes blockers are not really blockers at all. Someone might not be asking themselves the right questions. Asking questions is how you can guide someone towards the right answer.
+* Give links to documentation. Documentation is helpful, since it can be bookmarked, and referenced later.
+* Offer to figure it out together. Often, we do not know how to solve a blocker ourselves, but by working on it together with someone, the task becomes much easier. Two heads are better than one!
+* Schedule a time to [pair program][#pairprogram]. Pair programming is a good way to provide hands-on help.
+* Ask for help when needed. If an issue is way over your head, but you want to help, sometimes asking a third or fourth person, perhaps during a meeting, can get you the feedback you need.
 
 [Return to top][#toc]
 
