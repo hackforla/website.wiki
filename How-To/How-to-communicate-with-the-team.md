@@ -17,6 +17,7 @@
 
 <!-- Reference Links Other -->
 [#pairprogram]: https://en.wikipedia.org/wiki/Pair_programming
+[#howtoreviewPR]: https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests
 
 # Introduction
 
@@ -52,7 +53,7 @@ A progress update is brief update on the progress of an issue. This update motiv
 
 The ideal time to give a progress update would be on Friday or Saturday, ahead of the Sunday meeting. This gives you a chance to ask for help on the Sunday meeting should you realize that you need more information to complete your issue. Optionally, you can also put the the `Status: Help Wanted` label on your issue. This signals to the team that you need help, and anyone from the team can come and assist you with your blockers.
 
-To effectively communicate your blockers, be sure to supply as much information as possible when writing the progress update, such as pictures, and very specific questions. This way a team member would not need to guess what you blockers are and can provied specific help and feedback for your issue.
+To effectively communicate your blockers, be sure to supply as much information as possible when writing the progress update, such as pictures, and very specific questions. This way a team member would not need to guess what your blockers are and can provide specific help and feedback for your issue.
 
 Note: If an update is not made over a period of 2 weeks, the issue becomes labeled `2 weeks inactive`, meaning that it has a chance of being unassigned. To prevent this, make sure to update regularly, even if a pull request is made. 
 
@@ -130,7 +131,7 @@ The best way to set up a meeting with a team lead is thorough private messaging.
 
 By specifying these three things, we skip a lot of the back and forth and go straight to setting up a solid meeting time.
 
-Also, before setting up a meeting, consider whether you need to speak to a lead at all. If the nature of the inquery is about GitHub, or your issue, searching for resources online might be more helpful. Also, asking the Slack channel might also give you a faster response. 
+Also, before setting up a meeting, consider whether you need to speak to a lead at all. If the nature of the inquiry is about GitHub, or your issue, searching for resources online might be more helpful. Also, asking the Slack channel might also give you a faster response. 
 
 [Return to top][#toc]
 
@@ -148,13 +149,13 @@ Contact a team lead and let them know about your departure. They can sort out th
 
 ## 8. My pull request has done. What do I do now?
 
-When a pull request is made, the next step is to wait for another team member to review your work. This team member can be anyone, except you (unless you are an admin lead). In the mean time, you can review other pull requests in the queue that you feel comfortable reviewing. For more about reviewing pull requests take a look at this wiki [TODO].
+When a pull request is made, the next step is to wait for another team member to review your work. This team member can be anyone, except you (unless you are an admin lead). In the mean time, you can review other pull requests in the queue that you feel comfortable reviewing. For more about reviewing pull requests take a look at this [wiki][#howtoreviewPR].
 
 [Return to top][#toc]
 
 ## 9. My pull request has been sitting without a review for a couple of days. What do I do?
 
-A pull request should not sit without a review for more than 3 days. If you are the assignee, you need to make inqueries and unblock the pull request. In this scenario, you have several options:
+A pull request should not sit without a review for more than 3 days. If you are the assignee, you need to make inquiries and unblock the pull request. In this scenario, you have several options:
 
 1. Send a Slack message in the channel and request a review.
 2. Request a team member to review the pull request during the next meeting.
