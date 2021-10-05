@@ -53,6 +53,10 @@ Note: If an update is not made over a period of 2 weeks, the issue becomes label
 
 [Return to top][#toc]
 
+# How to Help a Team Member with their Problems
+
+[Return to top][#toc]
+
 # Frequently Asked Questions
 
 ## 1. Who do I contact if I cannot make a meeting?
