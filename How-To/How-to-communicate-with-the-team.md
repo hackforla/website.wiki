@@ -69,7 +69,7 @@ At HackForLA, we encourage team members to help one another with blockers on the
 
 Regardless of how you noticed someone asking for help, this is a good chance for you to nurture your ability to mentor others! If you have never mentored someone before, here are a few guidelines that can help:
 
-* The very first step is to LISTEN. Make sure to understand their blockers before giving a response, or assuming what the issue is about.
+* The very first step is to **listen**. Make sure to understand their blockers before giving a response, or assuming what the issue is about.
 * Ask lots of questions! Sometimes blockers are not really blockers at all. Someone might not be asking themselves the right questions. Asking questions is how you can guide someone towards the right answer.
 * Give links to documentation. Documentation is helpful, since it can be bookmarked, and referenced later.
 * Offer to figure it out together. Often, we do not know how to solve a blocker ourselves, but by working on it together with someone, the task becomes much easier. Two heads are better than one!
