@@ -1,34 +1,25 @@
 <!-- Reference Links ToC -->
 
-[#intro]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#introduction
-  [#toc]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#table-of-contents
-[#steps]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#steps-to-making-your-first-issue
-  [#s1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-1-find-the-issue-creation-button
-  [#s2]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-2-choose-the-right-template
-  [#s3]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-3-give-a-good-overview
-  [#s4]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-4-write-good-action-items
-  [#s5]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
-  [#s6]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
-  [#s7]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
-  [#sample]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#sample-issues
-[#faq]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#frequently-asked-questions
-  [#q1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-are-dependencies-and-what-are-they-about
-  [#q2]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
-  [#q3]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-does-it-mean-to-release-a-dependency
+[#intro]: https://github.com/hackforla/website/wiki/How-to-create-issues#introduction
+  [#toc]: https://github.com/hackforla/website/wiki/How-to-create-issues#table-of-contents
+[#steps]: https://github.com/hackforla/website/wiki/How-to-create-issues#steps-to-making-your-first-issue
+  [#s1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-1-find-the-issue-creation-button
+  [#s2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-2-choose-the-right-template
+  [#s3]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-3-give-a-good-overview
+  [#s4]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-write-good-action-items
+  [#s5]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
+  [#s6]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
+  [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
+  [#s8-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-no-dependency
+  [#s8-2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-dependency
+  [#s9]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-9-add-the-ready-for-milestone-label-team-leads-only
+  [#sample]: https://github.com/hackforla/website/wiki/How-to-create-issues#sample-issues
+[#faq]: https://github.com/hackforla/website/wiki/How-to-create-issues#frequently-asked-questions
+  [#q1]: https://github.com/hackforla/website/wiki/How-to-create-issues#when-do-issues-with-dependencies-get-approved
+  [#q2]: https://github.com/hackforla/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
+  [#q3]: https://github.com/hackforla/website/wiki/How-to-create-issues#what-does-it-mean-to-release-a-dependency
 
-<!-- -->
-<!-- 
-<details>
-<summary>Title</summary>
-
-<br>
-
-> <img src="images/title-detail.png" width="" height="" />
-
-<br>
-
-</details>
--->
+<!-- Reference Links ToC Other -->
 
 # Introduction
 
@@ -53,8 +44,6 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
 
 
 # Steps to making your first issue
-
-[TODO, put a curated list of good issues to look at, organized by size]
 
 ## Step 1: Find the issue creation button
 
@@ -204,6 +193,9 @@ Issues with a dependency typically goes into the "icebox" rather than "New Issue
 [Return to top][#toc]
 
 ## Sample Issues
+
+
+[TODO, put a curated list of good issues to look at, organized by size]
 
 [Return to top][#toc]
 
