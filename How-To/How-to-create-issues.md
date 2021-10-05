@@ -20,6 +20,12 @@
   [#q3]: https://github.com/hackforla/website/wiki/How-to-create-issues#what-does-it-mean-to-release-a-dependency
 
 <!-- Reference Links ToC Other -->
+[#howtocommunicate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team
+[#roleseries]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-role-series
+[#sizeseries]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-size-series
+[#featureseries]:https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#feature-series
+[#pfeatureseries]:https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#p-feature-series
+[#icebox]: https://github.com/hackforla/website/projects/7#column-7198227
 
 # Introduction
 
