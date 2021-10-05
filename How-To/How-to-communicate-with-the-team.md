@@ -11,7 +11,7 @@
   [#q4]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#4-do-i-need-to-update-my-issue-weekly-by-sunday
   [#q5]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#5-how-do-i-set-up-a-private-meeting-with-a-team-lead
   [#q6]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#6-how-do-i-let-the-team-know-i-will-be-gone-for-the-next-x-days
-  [#q7]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#6-how-do-i-let-the-team-know-i-will-be-gone-for-the-next-x-days
+  [#q7]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#7-i-want-to-leave-the-team-what-do-i-need-to-do
   [#q8]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#8-my-pull-request-has-done-what-do-i-do-now
   [#q9]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#9-my-pull-request-has-been-sitting-without-a-review-for-a-couple-of-days-what-do-i-do
 
