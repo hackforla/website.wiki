@@ -112,7 +112,7 @@ Action items can be thought of as a checklist of items. This checklist is occasi
 
 The trend for action items are to write them specific to the size of the issue. Issues of a smaller size tend to have clearer items, such as, "locate the line that says, 'font-size: 16px', and change it to, 'font-size: 12px'. However, as issues grow larger, the item might be less clear, such as, "change the font size for all titles to 12px", or "look at the Figma file for the font size, and change the font to match". When writing these action items, it is helpful to think of the size so that it guides your writing.
 
-What do you do when you are unsure about what to write when the steps are unclear? For example, feasibility issues have a clear end product in mind, but no real action items. In cases like this, we encourage you to try your best, and to look up some of [our past issues][#sample] to see how the were written. If all else fails, consulting the senior members of the team is always an option. Just like when asking for help with blockers on your issue, be sure to ask specific questions, and communite effectively [TODO link to effective communication].
+What do you do when you are unsure about what to write when the steps are unclear? For example, feasibility issues have a clear end product in mind, but no real action items. In cases like this, we encourage you to try your best, and to look up some of [our past issues][#sample] to see how the were written. If all else fails, consulting the senior members of the team is always an option. Just like when asking for help with blockers on your issue, be sure to ask specific questions, and [communicate effectively][#howtocommunicate].
 
 Lastly, when writing action items, it is also perfectly fine to just write down whatever comes to mind, and edit it later. Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you.
 
@@ -130,9 +130,9 @@ Just like with the action items, the amount of information provided in the Resou
 
 When making issues, there always need to be at minimum, 3 labels. These labels are:
 
-* 1 from the `size` series [TODO link]
-* 1 from the `role` series [TODO link]
-* 1 from the `Feature` series **or** `P-Feature` series [TODO link]
+* 1 from the [`role` series][#roleseries]
+* 1 from the [`size` series][#sizeseries]
+* 1 from the [`Feature` series][#featureseries] **or** [`P-Feature` series][#pfeatureseries]
 
 More information about what each of these labels mean can be found in our wiki on labels. 
 
@@ -191,7 +191,7 @@ If the issue is not already in the Project Board, then click the gear symbol, an
 
 ## Step 8: Move the issue into the project board (dependency)
 
-Issues with a dependency typically goes into the "icebox" rather than "New Issue Approval". To do that, follow the Step 8 from above [TODO step 8], and rather than place the issue into "New Issue Approval", click the dropdown and pick "icebox" instead.
+Issues with a dependency typically goes into the "Ice Box" column rather than "New Issue Approval" column. To do that, follow the [Step 8 from above][#s8-1], and rather than place the issue into "New Issue Approval", click the dropdown and pick "Ice Box" instead.
 
 ## Step 9: Add the `Ready for Milestone` label (team leads only)
 
@@ -209,9 +209,9 @@ Issues with a dependency typically goes into the "icebox" rather than "New Issue
 
 ## When do issues with dependencies get approved?
 
-When the dependency is met, the issue will then go into "New Issue Approval". For example, if an issue has #23 as a dependency, then once #23 is completed, the issue can move into the "New Issue Approval" column.
+When the dependency is met, the issue will then go into the "New Issue Approval" column. For example, if an issue has #23 as a dependency, then once #23 is completed, the issue can move into the "New Issue Approval" column.
 
-Why do we not preapprove it first? Issues with dependencies are liable to change over time. For example, while the issue sits in the ice box, the action items might change due to changes to site architecture. Therefore, when it moves out of the "icebox" we need to reexamine the issue and ensure that the text is still accurate and applicable to the project.
+Why do we not pre-approve it first? Issues with dependencies are liable to change over time. For example, while the issue sits in the "Ice Box" column, the action items might change due to changes to site architecture. Therefore, when it moves out of the "Ice Box" we need to reexamine the issue and ensure that the text is still accurate and applicable to the project.
 
 [Return to top][#toc]
 
@@ -223,7 +223,7 @@ Yes! An issue that is not ready to be worked is referred to as, "having a depend
 
 ## What does it mean to "release a dependency"?
 
-To release a dependency means to move an issue with a dependency back into the new issue approval from the [ice box][TODO icebox link]. The `dependency` label should also be removed from the issue.
+To release a dependency means to move an issue with a dependency back into the new issue approval from the ["Ice Box" column][#icebox]. The `dependency` label should also be removed from the issue.
 
 [Return to top][#toc]
 
