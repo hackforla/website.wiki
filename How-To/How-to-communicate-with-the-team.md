@@ -3,7 +3,7 @@
 [#intro]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#introduction
   [#toc]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#table-of-contents
 [#progress]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
-[#help]: https://github.com/Aveline-art/website/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
+[#help]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-help-a-team-member-with-their-problems
 [#faq]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#frequently-asked-questions
   [#q1]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#1-who-do-i-contact-if-i-cannot-make-a-meeting
   [#q2]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#2-i-want-to-chime-in-with-something-over-zoom-but-i-am-being-talked-over-what-can-i-do
