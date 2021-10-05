@@ -3,7 +3,7 @@
 [#intro]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#introduction
   [#toc]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#table-of-contents
 [#progress]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
-[#help]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-help-a-team-member-with-their-problems
+[#help]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-help-a-team-member-with-their-blockers
 [#faq]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#frequently-asked-questions
   [#q1]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#1-who-do-i-contact-if-i-cannot-make-a-meeting
   [#q2]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#2-i-want-to-chime-in-with-something-over-zoom-but-i-am-being-talked-over-what-can-i-do
@@ -28,7 +28,7 @@ In this wiki you will find a section about writing good weekly progress updates 
 * [Introduction][#intro]
   * [Table of Contents][#toc]
 * [How to Give Weekly Progress Updates][#progress]
-* [How to Help a Team Member with their Problems][#help]
+* [How to Help a Team Member with their blockers][#help]
 * [Frequently Asked Questions][#faq]
   * [1. Who do I contact if I cannot make a meeting?][#q1]
   * [2. I want to chime in with something over Zoom but I am being talked over. What can I do?][#q2]
@@ -42,7 +42,7 @@ In this wiki you will find a section about writing good weekly progress updates 
 
 # How to Give Weekly Progress Updates
 
-A progress update is brief update on the progress of an issue. This progress motiviates a team member to reflect on their work on an issue for the past week, the work still remaining, and the blockers to completing the issue. It also communicate to other team members that you are actively contributing to the team even when you cannot make meetings or respond to messages. A progress report has 5 parts:
+A progress update is brief update on the progress of an issue. This update motivates a team member to reflect on their work on an issue for the past week, the work still remaining, and the blockers to completing the issue. It also communicate to other team members that you are actively contributing to the team even when you cannot make meetings or respond to messages. A progress report has 5 parts:
 
 * Progress: "What is the current status of your project? What have you completed and what is left to do?"
 * Blockers: "Difficulties or errors encountered."
@@ -58,7 +58,7 @@ Note: If an update is not made over a period of 2 weeks, the issue becomes label
 
 [Return to top][#toc]
 
-# How to Help a Team Member with their Problems
+# How to Help a Team Member with their Blockers
 
 At HackForLA, we encourage team members to help one another with blockers on their issues. There are several ways someone might ask for help:
 
