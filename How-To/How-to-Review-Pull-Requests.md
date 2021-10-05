@@ -136,7 +136,7 @@ If the changes passes the *ABC's*, the pull request is **approved** for eventual
 
 <br>
 
-> <img src="images/intro-comment-collab.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/intro-comment-collab.png" width="" height="" />
 
 <br>
 
@@ -159,7 +159,7 @@ When changes fail at least one of the *ABCs* criteria, the best way to leave fee
 
 <br>
 
-> <img src="images/intro-inline-review.png" width="" length="" />
+> <img src="images/how-to-review-pull-requests/intro-inline-review.png" width="" length="" />
 
 <br>
 
@@ -199,7 +199,7 @@ Pull requests for the website project can be found here: https://github.com/hack
 
 <br>
 
-> <img src="images/step0-branches.png" width="" length="" />
+> <img src="images/how-to-review-pull-requests/step0-branches.png" width="" length="" />
 
 <br>
 
@@ -223,7 +223,7 @@ If neither of the two criteria are met, then the collaborator might have made a 
 
 <br>
 
-<img src="images/step1-linkedissue.png" width="" height="" />
+<img src="images/how-to-review-pull-requests/step1-linkedissue.png" width="" height="" />
 
 <br>
 
@@ -250,7 +250,7 @@ As an aside, we also ask that collaborators include before and after screenshots
 
 <br>
 
-> <img src="images/step2-issue-comments.png" width="" length="" />
+> <img src="images/how-to-review-pull-requests/step2-issue-comments.png" width="" length="" />
 
 <br>
 
@@ -286,7 +286,7 @@ git checkout -b [nameOfCollaborator]-[nameOfFromBranch] [nameOfIntoBranch]
 git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
 ```
 
-> <img src="images/step3-alternate-download-branch.png" width="" length="" />
+> <img src="images/how-to-review-pull-requests/step3-alternate-download-branch.png" width="" length="" />
 
 <strong>nameOfIntoBranch</strong>: name of the branch from the website's repository (above sample is <strong><i>gh-pages</i></strong>)
 <br>
@@ -302,7 +302,7 @@ git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
 
 <br>
 
-> <img src="images/step3-download-branch.png" width="" length="" />
+> <img src="images/how-to-review-pull-requests/step3-download-branch.png" width="" length="" />
 
 <br>
 
@@ -322,7 +322,7 @@ In addition to viewing changes on your desktop browser, you must also assess the
 
 <br>
 
-> <img src="images/step3-devmode-edge.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/step3-devmode-edge.png" width="" height="" />
 
 <br>
 
@@ -350,7 +350,7 @@ After viewing these changes in your browser, you might discover that the changes
 
 <br>
 
-> <img src="images/step4-changes-code.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/step4-changes-code.png" width="" height="" />
 
 <br>
 
@@ -378,7 +378,7 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 <br>
 
-> <img src="images/step5-adding-reviewer.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/step5-adding-reviewer.png" width="" height="" />
 
 <br>
 
@@ -395,7 +395,7 @@ After viewing the changes in your browser and in the source code, the changes mi
 
 <br>
 
-> <img src="images/step6-comment-approve.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/step6-comment-approve.png" width="" height="" />
 
 <br>
 
@@ -483,7 +483,7 @@ If after going through all the steps, and you find all the changes passes the AB
 
 <br>
 
-> <img src="images/sample-feedback-1.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/sample-feedback-1.png" width="" height="" />
 
 ### Why this works:
 
@@ -499,7 +499,7 @@ If after going through all the steps, and you find all the changes passes the AB
 
 <br>
 
-> <img src="images/sample-feedback-2.png" width="" height="" />
+> <img src="images/how-to-review-pull-requests/sample-feedback-2.png" width="" height="" />
 
 ### Why this works:
 
@@ -522,7 +522,7 @@ If after going through all the steps, and you find all the changes passes the AB
 
 <br>
 
-> <img src="images/brief-flowchart.png" width="" length="" />
+> <img src="images/how-to-review-pull-requests/brief-flowchart.png" width="" length="" />
 
 <br>
 

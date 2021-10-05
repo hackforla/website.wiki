@@ -4,6 +4,8 @@ Entries are placed in the _projects/ folder. Jekyll pulls them into the cards on
 ```yaml
 ---
 # 'identification' is the 9 digit ID for your repo in the GitHub API.
+# To find it, go to https://api.github.com/repos/<organizations>/<repository-name>
+# For example, https://api.github.com/repos/hackforla/website
 identification: ''
 title:
 description:

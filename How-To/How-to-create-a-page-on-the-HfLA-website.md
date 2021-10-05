@@ -1,5 +1,3 @@
-
-
 Starting Instructions:
 
 1. Create HTML file in root folder with the name of your page 
