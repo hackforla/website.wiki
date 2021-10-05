@@ -34,6 +34,8 @@ In this wiki you will find a section about writing good weekly progress updates 
   * [5. How do I set up a private meeting with a team lead?][#q5]
   * [6. How do I let the team know I will be gone for the next X days?][#q6]
   * [7. I want to leave the team. What do I need to do?][#q7]
+  * [8. My pull request has done. What do I do now?][#q8]
+  * [9. My pull request has been sitting without a review for a couple of days. What do I do?][#q9]
 
 # How to Give Weekly Progress Updates
 
@@ -132,7 +134,7 @@ When a pull request is made, the next step is to wait for another team member to
 
 [Return to top][#toc]
 
-## 9. My pull request has been sitting unreviewed for a couple of days. What do I do?
+## 9. My pull request has been sitting without a review for a couple of days. What do I do?
 
 A pull request should not sit without a review for more than 3 days. If you are the assignee, you need to make inqueries and unblock the pull request. In this scenario, you have several options:
 
