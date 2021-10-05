@@ -126,6 +126,8 @@ Contact a team lead and let them know about your departure. They can sort out th
 
 When a pull request is made, the next step is to wait for another team member to review your work. This team member can be anyone, except you (unless you are an admin lead). In the mean time, you can review other pull requests in the queue that you feel comfortable reviewing. For more about reviewing pull requests take a look at this wiki [TODO].
 
+[Return to top][#toc]
+
 ## 9. My pull request has been sitting unreviewed for a couple of days. What do I do?
 
 A pull request should not sit without a review for more than 3 days. If you are the assignee, you need to make inqueries and unblock the pull request. In this scenario, you have several options:
