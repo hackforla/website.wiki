@@ -211,7 +211,7 @@ Why do we not preapprove it first? Issues with dependencies are liable to change
 
 ## Should I still make an issue even if it is not ready to be worked on?
 
-Yes! An issue that is not ready to be worked is referred to as, "having a dependency". To learn more about dependencies, take a look at this [question][#q1].
+Yes! An issue that is not ready to be worked is referred to as, "having a dependency". For an issue like this, make sure to put a dependency section and a `dependency` label.
 
 [Return to top][#toc]
 
