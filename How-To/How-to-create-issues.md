@@ -245,6 +245,8 @@ To release a dependency means to move an issue with a dependency back into the n
 
 ## I noticed an issue for X role, but I do not belong to X team. Should I make the issue anyways?
 
-Yes, you absolutely should! Because we rely on asynchronous communication, putting things in detail and in writing is often the best way to make sure work happens. Consider this, if you do not make an issue, what other options do you have? You can create a card for someone else to follow up on, but it often only a paraphrase and might not capture your intention. You can also Slack someone or tell someone during a meeting, but this is liable to be forgotten. Therefore, making an issue, putting down you thoughts, and letting the team leads go over them for approval is a much better way of ensuring an issue is not lost.
+Yes, you absolutely should! Because we rely on asynchronous communication, putting things in writing is the best way to make sure work happens. 
+
+Consider this, if you do not make an issue, what other options do you have? You can create a card for someone of X role to follow up on, but it is often too brief. You can also message someone of X role, but this is liable to be forgotten. The boon of creating an issue and writing down some notes is that it gives a space to follow up on and ask questions.
 
 [Return to top][#toc]
