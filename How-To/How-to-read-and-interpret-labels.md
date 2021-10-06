@@ -63,6 +63,10 @@ Note: If you are updating this wiki and find the process painful, feel free to t
 
 # Labels for new members
 
+If you are a new member at HackForLA, these are the labels you need to know to get started!
+
+[Return to top][#toc]
+
 ## The `Role` Series
 
 At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
@@ -433,6 +437,8 @@ Missing labels are important to know for issue creators. These missing labels in
 
 # Labels for team leads
 
+These are the labels you need to know once you have made it to the team lead level (congratulations 🥳).
+
 [Return to top][#toc]
 
 ## `2 weeks inactive`
@@ -445,6 +451,8 @@ The `2 weeks inactive` label is automatically placed on an issue. It indicates t
 * **Usage**: Added automatically to inactive issues. Do not add this manually.
 <p>&nbsp;</p>
 
+[Return to top][#toc]
+
 
 ## `Collaborative Work`
 
@@ -456,6 +464,9 @@ This label is used chiefly to allow a team member to work on multiple issues at 
 * **Usage**: Only to be added by a lead to note work that requires multiple developers. This allows a developer to work on a second issue.
 <p>&nbsp;</p>
 
+[Return to top][#toc]
+
+
 ## `Fun: Third Issue`
 
 The `Fun: Third Issue` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused outside of internship season. Note: this is not part of the `Size` series--it is just a fun, optional label.
@@ -465,6 +476,8 @@ The `Fun: Third Issue` came out of a need to have an optional third issue after 
 * **Default**: no
 * **Usage**: To be added on `Size: Small` or `Size: Medium` issues that ease new team members into the team. Usually only used during internship season.
 <p>&nbsp;</p>
+
+[Return to top][#toc]
 
 
 ## `new-win-submission`
@@ -477,6 +490,8 @@ This label is an automatic label used only on an automatic issue. This issue, th
 * **Usage**: Placed automatically, and only on an issue for the product team.
 <p>&nbsp;</p>
 
+[Return to top][#toc]
+
 
 ## `Ready for Milestone`
 
@@ -487,6 +502,8 @@ The `Ready for Milestone` label is a label chiefly used to mark that an issue is
 * **Default**: no
 * **Usage**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
 <p>&nbsp;</p>
+
+[Return to top][#toc]
 
 
 ## `time sensitive`
@@ -499,6 +516,8 @@ This label is not to be of concern to anyone besides the product team. This labe
 * **Usage**: Only used by the product team to mark issues that are of great importance when compared to other issues of the same milestone.
 <p>&nbsp;</p>
 
+[Return to top][#toc]
+
 
 ## `Transfer to VRMS`
 
@@ -509,6 +528,8 @@ This rarely-used label are for issues that requires transferred to another proje
 * **Default**: no
 * **Usage**: Can be added by anyone to an issue that does not belong in our repository. This will signal to an admin team member to move the issue to the appropriate repository.
 <p>&nbsp;</p>
+
+[Return to top][#toc]
 
 
 # Labels of unknown use or origin
