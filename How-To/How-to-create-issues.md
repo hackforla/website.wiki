@@ -18,6 +18,7 @@
   [#q1]: https://github.com/hackforla/website/wiki/How-to-create-issues#when-do-issues-with-dependencies-get-approved
   [#q2]: https://github.com/hackforla/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
   [#q3]: https://github.com/hackforla/website/wiki/How-to-create-issues#what-does-it-mean-to-release-a-dependency
+  [#q4]: https://github.com/hackforla/website/wiki/How-to-create-issues#i-noticed-an-issue-for-x-role-but-i-do-not-belong-to-x-team-should-i-make-the-issue-anyways
 
 <!-- Reference Links ToC Other -->
 [#howtocommunicate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team
@@ -42,14 +43,19 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 5: Give further instructions and resources][#s5]
   * [Step 6: Add the right labels to the issue][#s6]
   * [Step 7: Move the issue into the project board][#s7]
+  * [Step 8: Move the issue into the project board (no dependency)][#s8-1]
+  * [Step 8: Move the issue into the project board (dependency)][#s8-2]
+  * [Step 9: Add the Ready for Milestone label (team leads only)][#s9]
   * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
   * [What are dependencies and what are they about?][#q1]
   * [Should I still make an issue even if it is not ready to be worked on?][#q2]
   * [What does it mean to "release a dependency"?][#q3]
+  * [I noticed an issue for X role, but I do not belong to X team. Should I make the issue anyways?][#q4]
 
 
 # Steps to making your first issue
+
 
 ## Step 1: Find the issue creation button
 
@@ -79,6 +85,7 @@ To create your first issue, you need to locate the issue creation button! To fin
 
 [Return to top][#toc]
 
+
 ## Step 2: Choose the right template
 
 At Hack For LA, we have several templates to choose from, but regardless of which one you choose, this guide can still be followed. Read the description in each of the templates and click on the one that fits your purpose the most. If all else fails, please pick the Blank Issue Template, which is flexible enough to fulfill any purposes.
@@ -96,6 +103,7 @@ At Hack For LA, we have several templates to choose from, but regardless of whic
 
 [Return to top][#toc]
 
+
 ## Step 3: Give a good overview
 
 The Overview is the first part of any issue. It serves as a two sentence summary of what the issue is about. The goal is for anyone--developers, designers, and project managers--reading it to immediately understand the issue. Remember, to keep it at two sentences, because anything too long should be placed further down in the Resources/Instruction sections instead. Below is a good two sentence fill-in-the-blank that you can use to quickly summarize an issue.
@@ -105,6 +113,7 @@ The Overview is the first part of any issue. It serves as a two sentence summary
 Do not worry too much about getting this right, as you will only get better with practice!
 
 [Return to top][#toc]
+
 
 ## Step 4: Write good action items
 
@@ -118,6 +127,7 @@ Lastly, when writing action items, it is also perfectly fine to just write down 
 
 [Return to top][#toc]
 
+
 ## Step 5: Give further instructions and resources
 
 The Resources/Instruction section is there to provide information that neither fits the overview, nor can be considered as part of the action items checklist. The most common information provided are links that lead to supplementary material. For example, if the issues involved changing the homepage, it would be courteous to link the actual homepage, or the file that should be changed.
@@ -125,6 +135,7 @@ The Resources/Instruction section is there to provide information that neither f
 Just like with the action items, the amount of information provided in the Resources/Instruction section should reflect the issue's size. If the issue is considered medium or large, there is no need to give specific links to files or pages as locating it should not be difficult. Rather, it might help to link to outside articles or documentation that relates to the issue. For example, if the issue involves changing the color palette, an article about color contrast might help prove useful in completing this issue.
 
 [Return to top][#toc]
+
 
 ## Step 6: Add the right labels to the issue
 
@@ -141,6 +152,7 @@ Note that the minimum is 3 labels, but there is no maximum. An issue can have as
 If this is your first time making issues, we do not expect you to have encyclopedic knowledge of every label we use. As a matter of fact, we prefer new members to stick with minimum 3 to start off. That said, if you are unable to place all three, feel free to leave it alone, or communicate with us your troubles. The team is always ready to coach you, and would love to help answer any questions you may have!
 
 [Return to top][#toc]
+
 
 ## Step 7: Add a dependency (optional)
 
@@ -189,17 +201,20 @@ After filling out the issues and adding the labels, the last step is to add the 
 
 If the issue is not already in the Project Board, then click the gear symbol, and choose **Project Board**. Then, below the green bar, click the dropdown, and place the issue into "New Issue Approval".
 
+
 ## Step 8: Move the issue into the project board (dependency)
 
 Issues with a dependency typically goes into the "Ice Box" column rather than "New Issue Approval" column. To do that, follow the [Step 8 from above][#s8-1], and rather than place the issue into "New Issue Approval", click the dropdown and pick "Ice Box" instead.
 
+
 ## Step 9: Add the `Ready for Milestone` label (team leads only)
 
+The `Ready for Milestone` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Milestone` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
 
 [Return to top][#toc]
 
-## Sample Issues
 
+## Sample Issues
 
 [TODO, put a curated list of good issues to look at, organized by size]
 
@@ -224,12 +239,6 @@ Yes! An issue that is not ready to be worked is referred to as, "having a depend
 ## What does it mean to "release a dependency"?
 
 To release a dependency means to move an issue with a dependency back into the new issue approval from the ["Ice Box" column][#icebox]. The `dependency` label should also be removed from the issue.
-
-[Return to top][#toc]
-
-## What does the `Ready for Milestone` label mean?
-
-The `Ready for Milestone` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Milestone` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
 
 [Return to top][#toc]
 
