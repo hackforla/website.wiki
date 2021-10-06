@@ -25,7 +25,9 @@
 <!-- Reference Links Other -->
 [#howtocommunicate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team
 [#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
+[#projectboard]: https://github.com/hackforla/website/projects/7
 [#issueapprovalcolumn]: https://github.com/hackforla/website/projects/7#column-15235217
+[#howtoweeklyupdate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
 
 
 # Introduction
@@ -169,7 +171,7 @@ These are labels you need to know once you have completed your `Good first issue
 
 ## `To Update !` and the `Status` Series
 
-These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the tODO.
+These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit [this page][#howtocommunicate].
 
 [Return to top][#toc]
 
@@ -194,7 +196,7 @@ These labels go hand in hand with one another and serves to help members asynchr
 
 ## `Feature` Series
 
-The `Feature` series and the `P-feature` series (see [below][#pfeature]), go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when completing an issue. For more information on issue creation, visit [TODO wiki on issue creation].
+The `Feature` series and the `P-feature` series (see [below][#pfeature]), go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when completing an issue. For more information on issue creation, visit [this page][#howtocreateissues].
 
 [Return to top][#toc]
 
@@ -223,7 +225,7 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 * **Name**: `Feature: Board/GitHub Maintenance`
 * **Description**: Project board maintenance that we have to do repeatedly
 * **Default**: no
-* **Usage**: For issues involving organizing our GitHub repository, such as our [project board] [TODO link to project board]
+* **Usage**: For issues involving organizing our GitHub repository, such as our [project board] [#projectboard]
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Infrastructure`
@@ -401,7 +403,7 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 
 ## Dependency
 
-A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at our wiki on issues and issue creation [TODO insert wiki for issue creation]
+A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
 
 [Return to top][#toc]
 
@@ -414,7 +416,7 @@ A dependency means that an issue requires some other work to be finished before 
 
 ## `Missing` Series
 
-Missing labels are important to know for issue creators. These missing labels indicate that a label of a certain series is missing from the issue. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation].
+Missing labels are important to know for issue creators. These missing labels indicate that a label of a certain series is missing from the issue. More information on this can be found on [our wiki on issues and issue creation][#howtocreateissues].
 
 [Return to top][#toc]
 
@@ -451,7 +453,7 @@ These are the labels you need to know once you have made it to the team lead lev
 
 ## `2 weeks inactive`
 
-The `2 weeks inactive` label is automatically placed on an issue. It indicates that no updates had been made on an assigned issue, and signals that the assignee might be stuck. The action to take after noticing this label is to 1) contact the assignee to find out if they are still working on the issue and 2) if no response is made after 3 days, recycle the issue back into the prioritized backlog (closing out the PR, if needed). For more about making updated on issue, see [TODO, wiki about updates]
+The `2 weeks inactive` label is automatically placed on an issue. It indicates that no updates had been made on an assigned issue, and signals that the assignee might be stuck. The action to take after noticing this label is to 1) contact the assignee to find out if they are still working on the issue and 2) if no response is made after 3 days, recycle the issue back into the prioritized backlog (closing out the PR, if needed). For more about making updated on issue, see [#howtoweeklyupdate].
 
 * **Name**: `2 weeks inactive`
 * **Description**: 
@@ -503,7 +505,7 @@ This label is an automatic label used only on an automatic issue. This issue, th
 
 ## `Ready for Milestone`
 
-The `Ready for Milestone` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from our wiki on issue creation [TODO wiki on issue creation]. This gist of this label is that it is added to issues on the Issue approval column [TODO link to approvial] to signal to the product team that the issue has been created and edited. Only team leads should ever put on this label as they are responsible for editing issues.
+The `Ready for Milestone` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited. Only team leads should ever put on this label as they are responsible for editing issues.
 
 * **Name**: `Ready for Milestone`
 * **Description**: 
