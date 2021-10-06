@@ -23,6 +23,9 @@
 
 
 <!-- Reference Links Other -->
+[#howtocommunicate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team
+[#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
+[#issueapprovalcolumn]: https://github.com/hackforla/website/projects/7#column-15235217
 
 
 # Introduction
@@ -166,7 +169,7 @@ These are labels you need to know once you have completed your `Good first issue
 
 ## `To Update !` and the `Status` Series
 
-These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report].
+These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the tODO.
 
 [Return to top][#toc]
 
