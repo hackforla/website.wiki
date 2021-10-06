@@ -229,6 +229,13 @@ To release a dependency means to move an issue with a dependency back into the n
 
 ## What does the `Ready for Milestone` label mean?
 
-The `Ready for Milestone` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These catagories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Milestone` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivilous issues from being made, or prioritized over project critical issues.
+The `Ready for Milestone` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Milestone` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
+
+[Return to top][#toc]
+
+
+## I noticed an issue for X role, but I do not belong to X team. Should I make the issue anyways?
+
+Yes, you absolutely should! Because we rely on asynchronous communication, putting things in detail and in writing is often the best way to make sure work happens. Consider this, if you do not make an issue, what other options do you have? You can create a card for someone else to follow up on, but it often only a paraphrase and might not capture your intention. You can also Slack someone or tell someone during a meeting, but this is liable to be forgotten. Therefore, making an issue, putting down you thoughts, and letting the team leads go over them for approval is a much better way of ensuring an issue is not lost.
 
 [Return to top][#toc]
