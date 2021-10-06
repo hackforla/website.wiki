@@ -30,6 +30,8 @@
 [#howtoweeklyupdate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
 [#hflasitearchitecture]: https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture
 [#contributingmd]: https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md
+[#hflagha]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions
+[#hflamilestones]: https://github.com/hackforla/website/wiki/Hack-for-LA's-Milestones
 
 
 # Introduction
@@ -251,7 +253,7 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 * **Name**: `Feature: Refactor GHA`
 * **Description**: Refactoring GitHub actions to fit latest architectural norms
 * **Default**: no
-* **Usage**: For issues involving refactoring our [GitHub actions][TODO link to GHA wiki].
+* **Usage**: For issues involving refactoring our [GitHub actions][#hflagha].
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Refactor HTML`
@@ -520,7 +522,7 @@ The `Ready for Milestone` label is a label chiefly used to mark that an issue is
 
 ## `time sensitive`
 
-This label is not to be of concern to anyone besides the product team. This label is placed on issues that are considered of high importance *relative to the milestone* (to learn more about milestone, visit [TODO milestone wiki]). This means that an issue marked with a milestone, say 03, is only considered important against all other 03 milestone issues. This label is chiefly used by the product team.
+This label is not to be of concern to anyone besides the product team. This label is placed on issues that are considered of high importance *relative to the milestone* (to learn more about milestones, visit our wiki [about milestones][#hflamilestones]). This means that an issue marked with a milestone, say 03, is only considered important against all other 03 milestone issues. This label is chiefly used by the product team.
 
 * **Name**: `time sensitive`
 * **Description**: Needs to be worked on by a particular timeframe
