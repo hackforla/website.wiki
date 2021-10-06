@@ -28,6 +28,8 @@
 [#projectboard]: https://github.com/hackforla/website/projects/7
 [#issueapprovalcolumn]: https://github.com/hackforla/website/projects/7#column-15235217
 [#howtoweeklyupdate]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
+[#hflasitearchitecture]: https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture
+[#contributingmd]: https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md
 
 
 # Introduction
@@ -231,13 +233,13 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 * **Name**: `Feature: Infrastructure`
 * **Description**: For changes on site technical architecture
 * **Default**: no
-* **Usage**: For issues involving changing our site [architecture][TODO link to architecture].
+* **Usage**: For issues involving changing our site [architecture][#hflasitearchitecture].
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Onboarding/Contributing.md`
 * **Description**: 
 * **Default**: no
-* **Usage**: For issues involving our [CONTRIBUTING.md][TODO link to md]
+* **Usage**: For issues involving our [CONTRIBUTING.md][#contributingmd]
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Refactor CSS`
