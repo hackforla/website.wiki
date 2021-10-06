@@ -37,7 +37,7 @@ The rest of this wiki will divide the labels into broad groups. We will also pro
 * **Usage**: Notes on how this label is used at HackForLA.
 <p>&nbsp;</p>
 
-Note: If you are updating this wiki and find the process painful, feel free to take up [#2228](https://github.com/hackforla/website/issues/2228) to investigate ways to automate the process!
+**Note:** If you are updating this wiki and find the process painful, feel free to take up [#2228](https://github.com/hackforla/website/issues/2228) to investigate ways to automate the process!
 
 ## Table of Contents
 * [Introduction][#intro]
@@ -158,6 +158,11 @@ The `Size` series represents the overall time commitment and difficulty of an is
 <p>&nbsp;</p>
 
 # Labels for continuing members
+
+These are labels you need to know once you have completed your `Good first issue` and `Size: good second issue`. This means you have finished the tutorials to initiate into the team, and are ready to flex your coding muscles💪.
+
+[Return to top][#toc]
+ 
 
 ## `To Update !` and the `Status` Series
 
