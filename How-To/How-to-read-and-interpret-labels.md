@@ -1,25 +1,25 @@
 <!-- Reference Links ToC -->
 
-[#intro]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#introduction
-  [#toc]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#table-of-contents
-[#new]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-new-members
-  [#role]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#the-role-series
-  [#size]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#the-size-series
-[#continuing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-continuing-members
-  [#update]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#to-update--and-the-status-series
-  [#feature]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#feature-series
-  [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#p-feature-series
-  [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#dependency
-  [#missing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#missing-series
-[#leads]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-team-leads
-  [#2weeks]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#2-weeks-inactive
-  [#collab]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#collaborative-work
-  [#fun]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#fun-third-issue
-  [#newwin]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#new-win-submission
-  [#milestone]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#ready-for-milestone
-  [#sensitive]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#time-sensitive
-  [#vrms]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#transfer-to-vrms
-[#unknown]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-of-unknown-use-or-origin
+[#intro]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#introduction
+  [#toc]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#table-of-contents
+[#new]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-for-new-members
+  [#role]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-role-series
+  [#size]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-size-series
+[#continuing]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-for-continuing-members
+  [#update]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#to-update--and-the-status-series
+  [#feature]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#feature-series
+  [#pfeature]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#p-feature-series
+  [#dependency]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#dependency
+  [#missing]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#missing-series
+[#leads]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-for-team-leads
+  [#2weeks]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#2-weeks-inactive
+  [#collab]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#collaborative-work
+  [#fun]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#fun-third-issue
+  [#newwin]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#new-win-submission
+  [#milestone]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#ready-for-milestone
+  [#sensitive]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#time-sensitive
+  [#vrms]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#transfer-to-vrms
+[#unknown]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-of-unknown-use-or-origin
 
 
 <!-- Reference Links Other -->
