@@ -40,6 +40,7 @@ In this wiki you will find a section about writing good weekly progress updates 
   * [7. I want to leave the team. What do I need to do?][#q7]
   * [8. My pull request has done. What do I do now?][#q8]
   * [9. My pull request has been sitting without a review for a couple of days. What do I do?][#q9]
+  * [10. Why do I still need to make a progress update if I have a pull request?][#q10]
 
 # How to Give Weekly Progress Updates
 
@@ -160,5 +161,11 @@ A pull request should not sit without a review for more than 3 days. If you are 
 1. Send a Slack message in the channel and request a review.
 2. Request a team member to review the pull request during the next meeting.
 3. If reviewers are already requested, message them over Slack and find out whether they can review your pull request in a timely manner. If not, it is a sign that the reviewer is busy and a new reviewer should be assigned.
+
+[Return to top][#toc]
+
+## 10. Why do I still need to make a progress update if I have a pull request?
+
+The progress update represents the one source of information on the status of your issue. Although there could be a pull request related to the issue, the team is still interested to know what is happening with the pull request. Because of our "only work on 1 issue at any time" rule, it is dreadful for an issue to be stuck because it has been waiting for reviews or help is needed to resolve the requested changes. By giving a progress update, we can be alerted to what is happening to your pull request and take the steps to unblock the pull request.
 
 [Return to top][#toc]
