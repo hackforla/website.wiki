@@ -78,7 +78,7 @@ If you are a new member at HackForLA, these are the labels you need to know to g
 
 ## The `Role` Series
 
-At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
+At HackForLA, we have many roles, such as administrators, user researchers, and more. When looking for an issue to work on, besides looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role that the issue is for. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
 
 [Return to top][#toc]
 
@@ -157,7 +157,7 @@ The `Size` series represents the overall time commitment and difficulty of an is
 * **Name**: `Size: Medium`
 * **Description**: 
 * **Default**: no
-* **Usage**: Our mid-sized general issue. Medium issues usually involves about an hour or so of work, depending on experience. Issues here are straightforward but often involves multiple files.
+* **Usage**: Our mid-sized general issue. Medium issues usually involves about an hour to five hours of work, depending on experience. Issues here are straightforward but often involves multiple files.
 <p>&nbsp;</p>
 
 * **Name**: `Size: Large`
@@ -200,7 +200,7 @@ These labels go hand in hand with one another and serves to help members asynchr
 
 ## `Feature` Series
 
-The `Feature` series and the `P-feature` series (see [below][#pfeature]), go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when completing an issue. For more information on issue creation, visit [this page][#howtocreateissues].
+The `Feature` series and the `P-feature` series (see [below][#pfeature]), go hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to the accessibility of our website or our repository. The main difference between `Feature` and `P-feature` is that the `P-feature` series are reserved for the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a new developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when creating a new issue. For more information on issue creation, visit [this page][#howtocreateissues].
 
 [Return to top][#toc]
 
@@ -279,7 +279,7 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 
 ## `P-Feature` Series
 
-The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, the each label of the `P-Feature` series involves either a page of our website, or a reusable component.
+The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, the each label of the `P-Feature` series involves either a page on our website, or a reusable component.
 
 [Return to top][#toc]
 
@@ -407,7 +407,7 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 
 ## Dependency
 
-A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
+A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is CSS work (the dependency) that needs to resolve before work can start. For more about dependencies, take a look at [our wiki on issues and issue creation][#howtocreateissues].
 
 [Return to top][#toc]
 
@@ -457,7 +457,7 @@ These are the labels you need to know once you have made it to the team lead lev
 
 ## `2 weeks inactive`
 
-The `2 weeks inactive` label is automatically placed on an issue. It indicates that no updates had been made on an assigned issue, and signals that the assignee might be stuck. The action to take after noticing this label is to 1) contact the assignee to find out if they are still working on the issue and 2) if no response is made after 3 days, recycle the issue back into the prioritized backlog (closing out the PR, if needed). For more about making updated on issue, see [#howtoweeklyupdate].
+The `2 weeks inactive` label is automatically placed on an issue. It indicates that no updates had been made on an assigned issue, and signals that the assignee might be stuck. The action to take after noticing this label is to 1) contact the assignee to find out if they are still working on the issue and 2) if no response is made after 3 days, recycle the issue back into the prioritized backlog (closing out the PR, if needed). For more about making updated on issue, check out [this wiki][#howtoweeklyupdate].
 
 * **Name**: `2 weeks inactive`
 * **Description**: 
@@ -470,7 +470,7 @@ The `2 weeks inactive` label is automatically placed on an issue. It indicates t
 
 ## `Collaborative Work`
 
-This label is used chiefly to allow a team member to work on multiple issues at once, and subvert the usual one issue per member rule. Issues with this label cannot be worked on alone, but requires either the cooperation or supervision of another developer. Only leads can assign this label to an issue, based on their judgment, and often the lead would appoint a special junior member on such issues. This is usually placed on work that not of the highest priority, but requires an unusually long time to complete, often involving extensive testing and research.
+This label is used chiefly to allow a team member to work on multiple issues at once, and subvert the usual one issue per member rule. Issues with this label cannot be worked on alone, but requires either the cooperation or supervision of another developer. Only leads can assign this label to an issue, based on their judgment, and often the lead would appoint a special junior member on such issues. This is usually placed on work that not of the highest priority, but requires an unusually long time to complete, often involving extensive testing, research, and shifting requirements.
 
 * **Name**: `Collaborative Work`
 * **Description**: Work to be completed during meeting times
@@ -509,7 +509,7 @@ This label is an automatic label used only on an automatic issue. This issue, th
 
 ## `Ready for Milestone`
 
-The `Ready for Milestone` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited. Only team leads should ever put on this label as they are responsible for editing issues.
+The `Ready for Milestone` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
 
 * **Name**: `Ready for Milestone`
 * **Description**: 
@@ -525,7 +525,7 @@ The `Ready for Milestone` label is a label chiefly used to mark that an issue is
 This label is not to be of concern to anyone besides the product team. This label is placed on issues that are considered of high importance *relative to the milestone* (to learn more about milestones, visit our wiki [about milestones][#hflamilestones]). This means that an issue marked with a milestone, say 03, is only considered important against all other 03 milestone issues. This label is chiefly used by the product team.
 
 * **Name**: `time sensitive`
-* **Description**: Needs to be worked on by a particular timeframe
+* **Description**: Needs to be worked on by a particular time-frame
 * **Default**: no
 * **Usage**: Only used by the product team to mark issues that are of great importance when compared to other issues of the same milestone.
 <p>&nbsp;</p>
@@ -557,7 +557,7 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 <br>
 
 * **Name**: `automation`
-* **Description**: for manulal github board maintenance actions that are going to be automated
+* **Description**: for manual github board maintenance actions that are going to be automated
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
