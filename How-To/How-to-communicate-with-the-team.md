@@ -14,6 +14,7 @@
   [#q7]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#7-i-want-to-leave-the-team-what-do-i-need-to-do
   [#q8]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#8-my-pull-request-has-done-what-do-i-do-now
   [#q9]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#9-my-pull-request-has-been-sitting-without-a-review-for-a-couple-of-days-what-do-i-do
+  [#q10]: https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team#10-why-do-i-still-need-to-make-a-progress-update-if-i-have-a-pull-request
 
 <!-- Reference Links Other -->
 [#pairprogram]: https://en.wikipedia.org/wiki/Pair_programming
