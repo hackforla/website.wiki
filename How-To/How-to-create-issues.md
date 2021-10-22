@@ -30,7 +30,7 @@
 
 # Introduction
 
-Hello everyone! This guide is all about issue creation. As a member of the Hack For LA team, you need to know how to create issues for other team members. Issue creation is a valuable skill as it trains you how to communicate tasks in an effective manner and keep the team running. A team that cannot relay clear and specific tasks to one another is a team that cannot function, after all! So thank you for reading this guide!
+Hello everyone! This guide is all about issue creation. As a member of the Hack For LA team, you need to know how to create issues for other members of the team to work on. Issue creation is a valuable skill. It trains you to communicate tasks in an effective manner and keep the team running. So without further ado, let us jump straight to the steps required to make a new issue.
 
 ## Table of Contents
 * [Introduction][#intro]
@@ -51,7 +51,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [What are dependencies and what are they about?][#q1]
   * [Should I still make an issue even if it is not ready to be worked on?][#q2]
   * [What does it mean to "release a dependency"?][#q3]
-  * [I noticed an issue for X role, but I do not belong to X team. Should I make the issue anyways?][#q4]
+  * [I want to make an issue for X role, but I do not belong to X team. Should I make the issue anyways?][#q4]
 
 
 # Steps to making your first issue
@@ -91,7 +91,7 @@ To create your first issue, you need to locate the issue creation button! To fin
 At Hack For LA, we have several templates to choose from, but regardless of which one you choose, this guide can still be followed. Read the description in each of the templates and click on the one that fits your purpose the most. If all else fails, please pick the Blank Issue Template, which is flexible enough to fulfill any purposes.
 
 <details>
-<summary>Click the blank issue temaplte</summary>
+<summary>Click the blank issue template if no other template applies</summary>
 
 <br>
 
@@ -121,16 +121,16 @@ Action items can be thought of as a checklist of items. This checklist is occasi
 
 The trend for action items are to write them specific to the size of the issue. Issues of a smaller size tend to have clearer items, such as, "locate the line that says, 'font-size: 16px', and change it to, 'font-size: 12px'. However, as issues grow larger, the item might be less clear, such as, "change the font size for all titles to 12px", or "look at the Figma file for the font size, and change the font to match". When writing these action items, it is helpful to think of the size so that it guides your writing.
 
-What do you do when you are unsure about what to write when the steps are unclear? For example, feasibility issues have a clear end product in mind, but no real action items. In cases like this, we encourage you to try your best, and to look up some of [our past issues][#sample] to see how the were written. If all else fails, consulting the senior members of the team is always an option. Just like when asking for help with blockers on your issue, be sure to ask specific questions, and [communicate effectively][#howtocommunicate].
+What do you do when you are unsure of what to write? For example, feasibility issues have a clear end product in mind, but no real action items. In cases like this, we encourage you to try your best, and to look up some of [our past issues][#sample] to see how they were written. If all else fails, consulting the senior members of the team is always an option. Just like when asking for help with blockers on your issue, be sure to ask specific questions, and [communicate effectively][#howtocommunicate].
 
-Lastly, when writing action items, it is also perfectly fine to just write down whatever comes to mind, and edit it later. Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you.
+Lastly, when writing action items, it is also perfectly fine to just write down whatever comes to mind! You can always come back and edit things later! What is worse than a messy issue, is getting an issue lost because it is undocumented! Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you.
 
 [Return to top][#toc]
 
 
 ## Step 5: Give further instructions and resources
 
-The Resources/Instruction section is there to provide information that neither fits the overview, nor can be considered as part of the action items checklist. The most common information provided are links that lead to supplementary material. For example, if the issues involved changing the homepage, it would be courteous to link the actual homepage, or the file that should be changed.
+The Resources/Instruction section is there to provide information that neither fits the overview, nor can be considered as part of the action items checklist. The most common information provided are links that lead to supplementary material. For example, if the issues involved changing the homepage, it would be courteous to link the actual homepage, or the link to the file that should be changed.
 
 Just like with the action items, the amount of information provided in the Resources/Instruction section should reflect the issue's size. If the issue is considered medium or large, there is no need to give specific links to files or pages as locating it should not be difficult. Rather, it might help to link to outside articles or documentation that relates to the issue. For example, if the issue involves changing the color palette, an article about color contrast might help prove useful in completing this issue.
 
@@ -186,6 +186,8 @@ Do note that a dependency is optional. In fact, most issues do not have dependen
 
 ## Step 8: Move the issue into the project board (no dependency)
 
+**Note:** SKIP to below if the issue has a dependency.
+
 After filling out the issues and adding the labels, the last step is to add the issue to the project board. We do have automation that partially does this already, but it is always good to double check. To check, simply locate the projects section, and check that the project box is there.
 
 <details>
@@ -204,10 +206,14 @@ If the issue is not already in the Project Board, then click the gear symbol, an
 
 ## Step 8: Move the issue into the project board (dependency)
 
+**Note:** Only do this if the issue has a dependency.
+
 Issues with a dependency typically goes into the "Ice Box" column rather than "New Issue Approval" column. To do that, follow the [Step 8 from above][#s8-1], and rather than place the issue into "New Issue Approval", click the dropdown and pick "Ice Box" instead.
 
 
 ## Step 9: Add the `Ready for Milestone` label (team leads only)
+
+**Note:** Only do this if you are a team lead.
 
 The `Ready for Milestone` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Milestone` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
 
@@ -243,7 +249,7 @@ To release a dependency means to move an issue with a dependency back into the n
 [Return to top][#toc]
 
 
-## I noticed an issue for X role, but I do not belong to X team. Should I make the issue anyways?
+## I want to make an issue for X role, but I do not belong to X team. Should I make the issue anyways?
 
 Yes, you absolutely should! Because we rely on asynchronous communication, putting things in writing is the best way to make sure work happens. 
 
