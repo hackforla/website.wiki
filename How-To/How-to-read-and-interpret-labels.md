@@ -36,9 +36,9 @@
 
 # Introduction
 
-Labels are the backbone of how we organize our massive project. Labels are found on every HackForLA issue. They give a small piece of information that quickly summarizes the content of the issue without reading it. We have plenty of labels, however, and their uses are not immediately apparent to the typical GitHub user. Therefore, this guide is made to introduce you to labels, how to read them, and how to use them effectively!
+Labels are the backbone of how we organize our massive project. Each label give a small piece of information that quickly summarizes the content of the issue before it is read. In most cases, it informs us on what to do regarding the issue without reading them, saving us tons of time and headaches. Therefore, learning about and understanding the purpose of each label is the job of everyone on the team. This guide is made to introduce you to labels, how to read them, and how to use them effectively!
 
-The rest of this wiki will divide the labels into broad groups. We will also provide the following relevant information for each label:
+The rest of this wiki will divide the labels into broad groups: labels for new members, labels for continuing members, and labels for team leads. We will also provide the following relevant information for each label:
 
 * **Name**: `the name of a label`
 * **Description**: The official description of the label
@@ -168,7 +168,7 @@ The `Size` series represents the overall time commitment and difficulty of an is
 
 # Labels for continuing members
 
-These are labels you need to know once you have completed your `Good first issue` and `Size: good second issue`. This means you have finished the tutorials to initiate into the team, and are ready to flex your coding muscles💪.
+These are labels you need to know once you have completed your `Good first issue` and `Size: good second issue`. This means you have finished the tutorials to initiate yourself into the team, and are ready to flex your coding muscles💪.
 
 [Return to top][#toc]
  
