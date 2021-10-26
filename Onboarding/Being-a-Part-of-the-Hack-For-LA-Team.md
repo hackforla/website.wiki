@@ -49,10 +49,10 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 3. Communicate effectively with the team
 	- Collaborate with others as needed to complete projects
 	- Update the status of your assigned issue in a timely manner
-	- Share your progress and celebrate your wins as a developer
+	- Helpful documents: [Wiki - How to communicate with the team](https://github.com/hackforla/website/wiki/How-to-communicate-with-the-team)
 
 4. Perform administrative duties
-	- Create issues as they come up
+	- Create issues as they come up - [How to create Github issues](https://github.com/hackforla/website/wiki/How-to-create-issues)
 	- Walk new members through our on-boarding process
 	- Direct meetings as both driver and navigator/observer
     
