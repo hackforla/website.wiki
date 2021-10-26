@@ -28,7 +28,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 1. Complete on-boarding ([contributing.md][contributing_md])
 2. Understand the Website project’s whole code base ([Hack for LA’s Site Architecture][site_architecture])
 3. Familiarize yourself with the [project board][project_board]
-4. Complete a Good First issue ([Instructions for adding Status Labels to Issues][adding_status_labels_to_issues])
+4. Complete a Good First issue ([How to read and interpret issue labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels))
 5. Complete a Good Second issue
 6. And finally...have an iron grit, the drive to succeed, and the courage to learn from your mistakes.
 
