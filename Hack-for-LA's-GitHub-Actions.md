@@ -48,6 +48,13 @@ GitHub Actions at HackForLA lives in two main directories, the [.github/workflow
 
 This directory contains 3 overarching framing files: issue-trigger.yml, lint-scss.yml, and pull-request-trigger.yml. These files are named after their triggers. For example, this snippet below defines this file as activating when a pull request is open, closed, or edited when it involves merging into the 'gh-pages' branch.
 
+<details>
+<summary>Note</summary>
+<br>
+The other files in that folder are GHAs that has not yet been incorporated into issue-trigger.yml, lint-scss.yml, or pull-request-trigger.yml. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in 'refactoring ghas' in the issue search bar.
+<br>
+</details>
+
 ```yml
 name: Pull Request Trigger
 on:
@@ -82,11 +89,11 @@ For most developers, however the `ubuntu shell` is either too arcane or too lack
 
 ## github-actions Directory
 
+The github-actions directory houses all the JS files that are called or used by the .yml files in the .github/workflows directory. These files are usually called via two external modules called actions/checkout@v2 and actions/github-script@v4. Their functions will not be detailed here, as that can be found in their documentation [todo linnk to doc]. However, I will say that these two work in tandem to allow GHAs to call our JS files. In the below sample, you will notice that the script is called by giving it a github and context object. These two objects are provided by the actions/github-script@v4 module, serving as an entryway into the GitHub API and data containing the context of the trigger respectively.
 
 ```
 steps:
   - uses: actions/checkout@v2      
-  # Check if the issue has required labels
   - name: Check Labels
     uses: actions/github-script@v4
     id: check-labels
@@ -95,5 +102,52 @@ steps:
         const script = require('./github-actions/trigger-issue/add-missing-labels-to-issues/check-labels.js')
         const checkLabels = script({g: github, c: context})
         return checkLabels
+  - name: Post Comment
+    uses: actions/github-script@v4
+    with:
+       script: |
+         const results = ${{ steps.check-labels.outputs.result }}
+         const script = require('./github-actions/trigger-issue/add-missing-labels-to-issues/post-labels-comment.js')
+         script({g: github, c:context}, results)
 ```
+
+Note how every step in the GHA is named, Check Labels and Post Comment. These names are there to broadly define the steps of that particular action. In this case, you can surmise, that the first step involves checking the labels of an issue or pull request and then posting some comment.
+
+Also, note the path of the called JS files, trigger-issue/add-missing-labels-to-issues/check-labels.js and trigger-issue/add-missing-labels-to-issues/check-labels.js. These are paths follow the pattern of *trigger*/*jobname*/*stepname.js*. This organization allows us to very quickly locate the JS file that is associated with some action, and quickly surmise its purpose. This helps us edit the files quickly, since most GHAs involves very similar tasks, and so a very nested structure is needed to not confuse files such as add-update-label-weekly vs add-label-on-creation.
+
+Jumping into the github-actions directory, you will see four main files: trigger-issue, trigger-pr, trigger-schedule, and utils. The first three are related to the aforementioned triggers, while utils contains code that can be reused by multiple JS files in the trigger-* directories.
+
+<details>
+<summary>Note</summary>
+<br>
+The other folders have not yet been incorporated into the trigger-issue, trigger-pr, and trigger-schedule directories. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in 'refactoring ghas' in the issue search bar.
+<br>
+</details>
+
+## Architecture Summary
+
+```JS
+├── .github
+│   └── workflows
+|       ├── issue-trigger.yml
+|       ├── lint-scss.yml
+|       └── pull-request-trigger.yml
+├── github-actions
+│   ├── trigger-issue    # Named after a trigger
+|       ├── job1         # Named after a job
+|           ├── *.js     # Named after a step
+|           └── *.js
+|       └── job2
+|           ├── *.js
+|           └── *.js
+|   ├── trigger-pr
+|       ├── ...
+|       └── ...
+|   ├── trigger-schedule
+|       ├── ...
+|       └── ...
+│   └── utils 
+|       └── *.js
+```
+
 
