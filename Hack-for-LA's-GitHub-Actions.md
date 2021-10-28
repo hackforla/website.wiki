@@ -162,5 +162,5 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 
 # Mini-guide
 
-<center><img src="https://imgs.xkcd.com/comics/automation.png" /></center>
+<img src="https://imgs.xkcd.com/comics/automation.png" align="center" />
 
