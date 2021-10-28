@@ -175,7 +175,7 @@ Without further ado, let's begin.
 jobs:
   Add-Missing-Labels-To-Issues:      # Replace this with the name of your job
     runs-on: ubuntu-latest
-    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}      # Use as many && statements to isolate your trigger
+    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}    # Use as many && statements as needed to isolate your trigger
 ```
 
 
@@ -189,9 +189,9 @@ steps:
     id:        # Optional field, see docs for actions/checkout@v2 for details [TODO insert link]
     with:
       script: |
-        const script = require('')                     # Put the relative path to the JS file, because the root is not what you think it is, trust
+        const script = require('')              # Put the relative path to the JS file, because the root is not what you think it is, trust
         const checkLabels = script({g: github, c: context})           # Rename the const variable, but do NOT change anything else
-        return checkLabels                             # Optional return, see docs for actions/checkout@v2 for details [TODO insert link]
+        return checkLabels                      # Optional return, see docs for actions/checkout@v2 for details [TODO insert link]
 ```
 
 ## Step 3: Create the JS file for each step
