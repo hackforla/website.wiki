@@ -35,7 +35,11 @@ Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so t
 GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These triggers can be nearly anything that can happen on GitHub, such as when a pull request is created, or a comment is made on an issue. Traditionally, GitHub Actions is used to perform unit tests whenever a pull request is created, and ensure that new code does not break the website. However, with a bit of creativity, GitHub Actions can do so much more! This wiki outlines the way we organize our GitHub actions, and all the GitHub actions already used at our repository. At the end is a mini-guide and extra resources on getting started on creating your own GitHub Actions.
 
 ## Table of Contents
-
+* Introduction
+* GitHub Actions Architecture
+  * .github/workflows Directory
+  * github-actions Directory
+ 
 # GitHub Actions Architecture
 
 GitHub Actions at HackForLA lives in two main directories, the [.github/workflows directory][#dotgithubWorkflows] and the [github-actions directory][#githubactions]. Much like how our project has a folder for [overall pages][#pages], and a folder for pieces that we [include][#includes] into those layouts, the two github actions folder follow a frame-details relationship. That is, the .github/workflows directory *frames the conditioned in which the action would activate* and the github-actions directory details how those actions are performed.
@@ -76,7 +80,7 @@ jobs:
 
 For most developers, however the `ubuntu shell` is either too arcane or too lacking to perform very tailored actions. Therefore, we often abstract away the `ubuntu` code by running an external JS file instead. This external file, and all files that support it, lives in the second GHA directory: the github-actions directory.
 
-## gitHub-actions Directory
+## github-actions Directory
 
 
 ```
@@ -93,7 +97,3 @@ steps:
         return checkLabels
 ```
 
-
-
-
-This page is not yet done. If you would like to write it, please check out [#2179](https://github.com/hackforla/website/issues/2179).
