@@ -40,6 +40,9 @@ GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These tr
   * Architecture Summary
   * .github/workflows Directory
   * github-actions Directory
+* Mini-guide
+* Tips
+  * Tip 1:
  
 # GitHub Actions Architecture
 
@@ -156,4 +159,8 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 <br>
 </details>
 
+
+# Mini-guide
+
+<center><img src="https://imgs.xkcd.com/comics/automation.png" /></center>
 
