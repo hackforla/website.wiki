@@ -37,12 +37,43 @@ GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These tr
 ## Table of Contents
 * Introduction
 * GitHub Actions Architecture
+  * Architecture Summary
   * .github/workflows Directory
   * github-actions Directory
  
 # GitHub Actions Architecture
 
 GitHub Actions at HackForLA lives in two main directories, the [.github/workflows directory][#dotgithubWorkflows] and the [github-actions directory][#githubactions]. Much like how our project has a folder for [overall pages][#pages], and a folder for pieces that we [include][#includes] into those layouts, the two github actions folder follow a frame-details relationship. That is, the .github/workflows directory *frames the conditioned in which the action would activate* and the github-actions directory details how those actions are performed.
+
+
+## Architecture Summary
+
+This is a summary of our file structure. Please refer back to this often if you are every confused!
+
+```JS
+├── .github
+│   └── workflows
+|       ├── issue-trigger.yml
+|       ├── lint-scss.yml
+|       └── pull-request-trigger.yml
+├── github-actions
+│   ├── trigger-issue    # Named after a trigger
+|       ├── job1         # Named after a job
+|           ├── *.js     # Named after a step
+|           └── *.js     # Named after another step
+|       └── job2
+|           ├── *.js
+|           └── *.js
+|   ├── trigger-pr
+|       ├── ...
+|       └── ...
+|   ├── trigger-schedule
+|       ├── ...
+|       └── ...
+│   └── utils 
+|       └── *.js
+```
+
 
 ## .github/workflows Directory
 
@@ -87,6 +118,7 @@ jobs:
 
 For most developers, however the `ubuntu shell` is either too arcane or too lacking to perform very tailored actions. Therefore, we often abstract away the `ubuntu` code by running an external JS file instead. This external file, and all files that support it, lives in the second GHA directory: the github-actions directory.
 
+
 ## github-actions Directory
 
 The github-actions directory houses all the JS files that are called or used by the .yml files in the .github/workflows directory. These files are usually called via two external modules called actions/checkout@v2 and actions/github-script@v4. Their functions will not be detailed here, as that can be found in their documentation [todo linnk to doc]. However, I will say that these two work in tandem to allow GHAs to call our JS files. In the below sample, you will notice that the script is called by giving it a github and context object. These two objects are provided by the actions/github-script@v4 module, serving as an entryway into the GitHub API and data containing the context of the trigger respectively.
@@ -123,31 +155,5 @@ Jumping into the github-actions directory, you will see four main files: trigger
 The other folders have not yet been incorporated into the trigger-issue, trigger-pr, and trigger-schedule directories. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in 'refactoring ghas' in the issue search bar.
 <br>
 </details>
-
-## Architecture Summary
-
-```JS
-├── .github
-│   └── workflows
-|       ├── issue-trigger.yml
-|       ├── lint-scss.yml
-|       └── pull-request-trigger.yml
-├── github-actions
-│   ├── trigger-issue    # Named after a trigger
-|       ├── job1         # Named after a job
-|           ├── *.js     # Named after a step
-|           └── *.js     # Named after another step
-|       └── job2
-|           ├── *.js
-|           └── *.js
-|   ├── trigger-pr
-|       ├── ...
-|       └── ...
-|   ├── trigger-schedule
-|       ├── ...
-|       └── ...
-│   └── utils 
-|       └── *.js
-```
 
 
