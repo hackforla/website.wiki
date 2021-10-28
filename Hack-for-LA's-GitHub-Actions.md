@@ -42,7 +42,8 @@ GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These tr
   * github-actions Directory
 * Mini-guide
 * Tips
-  * Tip 1:
+  * Tip 1: Make sure to add proper indentation and spacing.
+  * Tip 2: Bookmark these helpful references.
  
 # GitHub Actions Architecture
 
@@ -163,4 +164,54 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 # Mini-guide
 
 <p align="center"><img src="https://imgs.xkcd.com/comics/automation.png" /></p>
+
+This mini-guide details a very hacky way for making GHAs. The reason why this is hacky is because it is a very specific way of making GHAs, but this way provides the quickest results by abstracting a lot of the arcane language and nuance. In other words, this method transform GHAs into something unfamiliar to something a little more intuitive for web-developers. Note that this guide assumes you are familiar with the architecture already, so I will not discuss about files and naming convention here.
+
+Without further ado, let's begin.
+
+## Step 1: Fill out the jobs yml template.
+
+```yml
+jobs:
+  Add-Missing-Labels-To-Issues:      # Replace this with the name of your job
+    runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}      # Use as many && statements to isolate your trigger
+```
+
+
+## Step 2: Fill out the steps yml template.
+
+```yml
+steps:
+  - uses: actions/checkout@v2      
+  - name:      # Put the name of the step
+    uses: actions/github-script@v4
+    id:        # Optional field, see docs for actions/checkout@v2 for details [TODO insert link]
+    with:
+      script: |
+        const script = require('')                     # Put the relative path to the JS file, because the root is not what you think it is, trust
+        const checkLabels = script({g: github, c: context})           # Rename the const variable, but do NOT change anything else
+        return checkLabels                             # Optional return, see docs for actions/checkout@v2 for details [TODO insert link]
+```
+
+## Step 3: Create the JS file for each step
+
+```Javascript
+// Import modules        // Import whatever files or modules you need
+
+// Global variables      // Add whatever global variables you need
+var github;
+var context;
+
+async function main({ g, c }) {       // Add other variables as needed, but keep { g, c }
+  github = g;                         // DO NOT EDIT
+  context = c;                        // DO NOT EDIT
+  
+  // TODO
+  // Write your code here.
+}
+
+
+module.exports = main                 // DO NOT EDIT
+```
 
