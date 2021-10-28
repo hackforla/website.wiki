@@ -136,7 +136,7 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 │   ├── trigger-issue    # Named after a trigger
 |       ├── job1         # Named after a job
 |           ├── *.js     # Named after a step
-|           └── *.js
+|           └── *.js     # Named after another step
 |       └── job2
 |           ├── *.js
 |           └── *.js
