@@ -165,7 +165,7 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 
 <p align="center"><img src="https://imgs.xkcd.com/comics/automation.png" /></p>
 
-This mini-guide details a very hacky way for making GHAs. The reason why this is hacky is because it is a very specific way of making GHAs, but this way provides the quickest results by abstracting a lot of the arcane language and nuance. In other words, this method transform GHAs into something unfamiliar to something a little more intuitive for web-developers. Note that this guide assumes you are familiar with the architecture already, so I will not discuss about files and naming convention here.
+This mini-guide details a very hacky way for making GHAs. The reason why this is hacky is because it is a very specific way of making GHAs, but this way provides the quickest results by abstracting a lot of the arcane language and nuance. In other words, this method uses a very specific boilerplate that simplifies GHAs. Note that this guide assumes you are familiar with the architecture already, so I will not discuss about files and naming convention here.
 
 Without further ado, let's begin.
 
@@ -215,3 +215,49 @@ async function main({ g, c }) {       // Add other variables as needed, but keep
 module.exports = main                 // DO NOT EDIT
 ```
 
+# Tips 
+
+
+## Tip 1: Make sure to add proper indentation and spacing.
+
+In yml, much like with Python, spaces have meaning! If something does not work, it is often because your indentation was improper. The below snippet is from GHA's documentation [TODO, this link https://docs.github.com/en/actions/quickstart]. Examine it carefully, and make sure that your GHAs follow the same indentation levels.
+
+```yml
+name: GitHub Actions Demo    # GHA name
+on: [push]                   # Trigger
+jobs:
+  Explore-GitHub-Actions:    # Job name
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "🎉 The job was automatically triggered by a ${{ github.event_name }} event."       # Steps
+      - run: echo "🐧 This job is now running on a ${{ runner.os }} server hosted by GitHub!"
+      - run: echo "🔎 The name of your branch is ${{ github.ref }} and your repository is ${{ github.repository }}."
+      - name: Check out repository code
+        uses: actions/checkout@v2                                                                      # Module
+      - run: echo "💡 The ${{ github.repository }} repository has been cloned to the runner."
+      - run: echo "🖥️ The workflow is now ready to test your code on the runner."
+      - name: List files in the repository
+        run: |
+          ls ${{ github.workspace }}                                                                   # multi-line ubuntu code
+          echo "🍏 This job's status is ${{ job.status }}."
+```
+
+
+## Tip 2: Bookmark these helpful references.
+
+Before writing any GHAs, make sure you skim through these references to make sure you understand the ins and outs of GHAs.
+
+[Quickstart for GitHub Actions][https://docs.github.com/en/actions/quickstart]
+[Learn GitHub Actions][https://docs.github.com/en/actions/learn-github-actions]
+[Learn GitHub Actions/Events that trigger workflows][https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows]
+[Learn GitHub Actions/Expressions][https://docs.github.com/en/actions/learn-github-actions/expressions]
+[REST API/Reference][https://docs.github.com/en/rest/reference]
+[Security guides][https://docs.github.com/en/actions/security-guides]
+[actions/github-script][https://github.com/actions/github-script]
+[octokit/rest.js][https://octokit.github.io/rest.js/v18]
+[Keeping your GitHub Actions and workflows secure Part 1: Preventing pwn requests][https://securitylab.github.com/research/github-actions-preventing-pwn-requests/]
+[Keeping your GitHub Actions and workflows secure Part 2: Untrusted input][https://securitylab.github.com/research/github-actions-untrusted-input/]
+[Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][https://securitylab.github.com/research/github-actions-building-blocks/]
+
+
+## Tip 3:
