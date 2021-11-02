@@ -51,10 +51,12 @@ GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These tr
   * [Architecture Summary][#architecturesummary]
   * [.github/workflows Directory][#githubworkflowsdirectory]
   * [github-actions Directory][#githubactionsdirectory]
-* Mini-guide
-* Tips
-  * Tip 1: Make sure to add proper indentation and spacing.
-  * Tip 2: Bookmark these helpful references.
+* [Mini-guide][#miniguide]
+* [Tips][#tips]
+  * [Tip 1: Make sure to add proper indentation and spacing][#t1]
+  * [Tip 2: Bookmark these helpful references][#t2]
+  * [Tip 3: Remember to use the relative path and not the absolute path][#t3]
+  * [Tip 4: Use dummy data to feed your GHAs and test them locally][#t4]
  
 # GitHub Actions Architecture
 
