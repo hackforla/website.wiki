@@ -37,6 +37,9 @@
 [#apireference]: https://docs.github.com/en/rest/reference
 [#octokitrest]: https://octokit.github.io/rest.js/v18
 [#securityguides]: https://docs.github.com/en/actions/security-guides
+[#pwnrequests]: https://securitylab.github.com/research/github-actions-preventing-pwn-requests/
+[#untrustedinput]: https://securitylab.github.com/research/github-actions-untrusted-input/
+[#buildingblocks]: https://securitylab.github.com/research/github-actions-building-blocks/
 
 Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so that a developer can work on updating it!
 
@@ -274,25 +277,23 @@ Before writing any GHAs, make sure you skim through these references to make sur
 
 #### To get started
 [Quickstart for GitHub Actions][#quickstart]\
-[Learn GitHub Actions][#learnghas]
-
-[Learn GitHub Actions/Events that trigger workflows][#eventstriggerworkflow]
-
-[Learn GitHub Actions/Expressions][#expressions]
+[Learn GitHub Actions][#learnghas]\
+[Learn GitHub Actions/Events that trigger workflows][#eventstriggerworkflow]\
+[Learn GitHub Actions/Expressions][#expressions]\
 
 #### To access the GitHub API
-[REST API/Reference][#apireference]
-[octokit/rest.js][#octokitrest]
+[REST API/Reference][#apireference]\
+[octokit/rest.js][#octokitrest]\
 
 #### Docs on useful modules
-[actions/checkout][#actionscheckout]
-[actions/github-script][#actionsscript]
+[actions/checkout][#actionscheckout]\
+[actions/github-script][#actionsscript]\
 
 #### Docs on keeping your GHAs secure
-[Security guides][#securityguides]
-[Keeping your GitHub Actions and workflows secure Part 1: Preventing pwn requests][https://securitylab.github.com/research/github-actions-preventing-pwn-requests/]
-[Keeping your GitHub Actions and workflows secure Part 2: Untrusted input][https://securitylab.github.com/research/github-actions-untrusted-input/]
-[Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][https://securitylab.github.com/research/github-actions-building-blocks/]
+[Security guides][#securityguides]\
+[Keeping your GitHub Actions and workflows secure Part 1: Preventing pwn requests][#pwnrequests]\
+[Keeping your GitHub Actions and workflows secure Part 2: Untrusted input][#untrustedinput]\
+[Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][#buildingblocks]\
 
 
 ## Tip 3:
