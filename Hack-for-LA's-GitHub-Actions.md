@@ -273,8 +273,7 @@ jobs:
 Before writing any GHAs, make sure you skim through these references to make sure you understand the ins and outs of GHAs.
 
 #### To get started
-[Quickstart for GitHub Actions][#quickstart]
-
+[Quickstart for GitHub Actions][#quickstart]\
 [Learn GitHub Actions][#learnghas]
 
 [Learn GitHub Actions/Events that trigger workflows][#eventstriggerworkflow]
