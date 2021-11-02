@@ -1,24 +1,20 @@
 <!-- Reference Links ToC -->
 
-[#intro]: https://github.com/hackforla/website/wiki/How-to-create-issues#introduction
-  [#toc]: https://github.com/hackforla/website/wiki/How-to-create-issues#table-of-contents
-[#steps]: https://github.com/hackforla/website/wiki/How-to-create-issues#steps-to-making-your-first-issue
-  [#s1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-1-find-the-issue-creation-button
-  [#s2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-2-choose-the-right-template
-  [#s3]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-3-give-a-good-overview
-  [#s4]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-write-good-action-items
-  [#s5]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
-  [#s6]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
-  [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
-  [#s8-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-no-dependency
-  [#s8-2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-dependency
-  [#s9]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-9-add-the-ready-for-milestone-label-team-leads-only
-  [#sample]: https://github.com/hackforla/website/wiki/How-to-create-issues#sample-issues
-[#faq]: https://github.com/hackforla/website/wiki/How-to-create-issues#frequently-asked-questions
-  [#q1]: https://github.com/hackforla/website/wiki/How-to-create-issues#when-do-issues-with-dependencies-get-approved
-  [#q2]: https://github.com/hackforla/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
-  [#q3]: https://github.com/hackforla/website/wiki/How-to-create-issues#what-does-it-mean-to-release-a-dependency
-  [#q4]: https://github.com/hackforla/website/wiki/How-to-create-issues#i-noticed-an-issue-for-x-role-but-i-do-not-belong-to-x-team-should-i-make-the-issue-anyways
+[#intro]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#introduction
+  [#toc]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#table-of-contents
+[#architecture]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#github-actions-architecture
+  [#architecturesummary]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#architecture-summary
+  [#githubworkflowsdirectory]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#githubworkflows-directory
+  [#githubactionsdirectory]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#github-actions-directory
+[#miniguide]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#mini-guide
+  [#s1]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#step-1-fill-out-the-jobs-yml-template
+  [#s2]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#step-2-fill-out-the-steps-yml-template
+  [#s3]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#step-3-create-the-js-file-for-each-step
+[#tips]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tips
+  [#t1]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-1-make-sure-to-add-proper-indentation-and-spacing
+  [#t2]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-2-bookmark-these-helpful-references
+  [#t3]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-3-remember-to-use-the-relative-path-and-not-the-absolute-path
+  [#t4]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-4-use-dummy-data-to-feed-your-ghas-and-test-them-locally
 
 <!-- Reference Links ToC Other -->
 [#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
@@ -49,11 +45,12 @@ Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so t
 GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These triggers can be nearly anything that can happen on GitHub, such as when a pull request is created, or a comment is made on an issue. Traditionally, GitHub Actions is used to perform unit tests whenever a pull request is created, and ensure that new code does not break the website. However, with a bit of creativity, GitHub Actions can do so much more! This wiki outlines the way we organize our GitHub actions, and all the GitHub actions already used at our repository. At the end is a mini-guide and extra resources on getting started on creating your own GitHub Actions.
 
 ## Table of Contents
-* Introduction
-* GitHub Actions Architecture
-  * Architecture Summary
-  * .github/workflows Directory
-  * github-actions Directory
+* [Introduction][#intro]
+  * [Table of Contents][#toc]
+* [GitHub Actions Architecture][#architecture]
+  * [Architecture Summary][#architecturesummary]
+  * [.github/workflows Directory][#githubworkflowsdirectory]
+  * [github-actions Directory][#githubactionsdirectory]
 * Mini-guide
 * Tips
   * Tip 1: Make sure to add proper indentation and spacing.
@@ -192,7 +189,7 @@ This mini-guide details a very hacky way for making GHAs. The reason why this is
 
 Without further ado, let's begin.
 
-## Step 1: Fill out the jobs yml template.
+## Step 1: Fill out the jobs yml template
 
 To start, in the correct .yml file (remember, the .yml files are named based on triggers), paste the below snippet in the correct spot. Change the name of the job and the if/else clause as needed. Every GHA should only have one of this snippet.
 
@@ -204,7 +201,7 @@ jobs:
 ```
 
 
-## Step 2: Fill out the steps yml template.
+## Step 2: Fill out the steps yml template
 
 After defining the job, below it, copy and paste the below step, and replace text as needed. Most GHAs should only need one or two of these, depending on how you want to subdivide the steps. As a rule of thumb, a step should do one overarching thing. A naive reader reading the file should be able to understand your GHA's function just by reading the steps.
 
@@ -280,21 +277,21 @@ Before writing any GHAs, make sure you skim through these references to make sur
 [Quickstart for GitHub Actions][#quickstart]\
 [Learn GitHub Actions][#learnghas]\
 [Learn GitHub Actions/Events that trigger workflows][#eventstriggerworkflow]\
-[Learn GitHub Actions/Expressions][#expressions]\
+[Learn GitHub Actions/Expressions][#expressions]
 
 #### To access the GitHub API
 [REST API/Reference][#apireference]\
-[octokit/rest.js][#octokitrest]\
+[octokit/rest.js][#octokitrest]
 
 #### Docs on useful modules
 [actions/checkout][#actionscheckout]\
-[actions/github-script][#actionsscript]\
+[actions/github-script][#actionsscript]
 
 #### Docs on keeping your GHAs secure
 [Security guides][#securityguides]\
 [Keeping your GitHub Actions and workflows secure Part 1: Preventing pwn requests][#pwnrequests]\
 [Keeping your GitHub Actions and workflows secure Part 2: Untrusted input][#untrustedinput]\
-[Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][#buildingblocks]\
+[Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][#buildingblocks]
 
 
 ## Tip 3: Remember to use the relative path and not the absolute path
@@ -310,7 +307,7 @@ steps:
         const script = require('')    <-- relative path only!!!
 ```
 
-### Tip 4: Use dummy data to feed your GHAs and test them locally
+## Tip 4: Use dummy data to feed your GHAs and test them locally
 
 Testing GHAs on GitHub itself is a very slow process since you need to upload it to GitHub and trigger it yourself by making a pull request or issue or something else on your own repository. The better thing to do would be to break your code into small functions and test the code by feeding it dummy data.
 
