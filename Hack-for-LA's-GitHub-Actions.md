@@ -273,10 +273,13 @@ jobs:
 Before writing any GHAs, make sure you skim through these references to make sure you understand the ins and outs of GHAs.
 
 #### To get started
-[Quickstart for GitHub Actions][#quickstart]\n
-[Learn GitHub Actions][#learnghas]\n
-[Learn GitHub Actions/Events that trigger workflows][#eventstriggerworkflow]\n
-[Learn GitHub Actions/Expressions][#expressions]\n
+[Quickstart for GitHub Actions][#quickstart]
+
+[Learn GitHub Actions][#learnghas]
+
+[Learn GitHub Actions/Events that trigger workflows][#eventstriggerworkflow]
+
+[Learn GitHub Actions/Expressions][#expressions]
 
 #### To access the GitHub API
 [REST API/Reference][#apireference]
