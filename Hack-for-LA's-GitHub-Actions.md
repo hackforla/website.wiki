@@ -22,11 +22,14 @@
 
 <!-- Reference Links ToC Other -->
 [#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
-[#dotgithubWorkflows]: https://github.com/hackforla/website/tree/gh-pages/.github/workflows
+[#dotgithubworkflows]: https://github.com/hackforla/website/tree/gh-pages/.github/workflows
 [#githubactions]: https://github.com/hackforla/website/tree/gh-pages/github-actions
 [#pages]: https://github.com/hackforla/website/tree/gh-pages/pages
 [#includes]: https://github.com/hackforla/website/tree/gh-pages/_includes
+[#refactorgha]: https://github.com/hackforla/website/issues?q=is%3Aissue+is%3Aopen+refactor+actions
 [#cronjob]: https://en.wikipedia.org/wiki/Cron
+[#actionscheckout]: https://github.com/actions/checkout
+[#actionsscript]: https://github.com/actions/github-script
 
 Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so that a developer can work on updating it!
 
@@ -47,12 +50,12 @@ GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These tr
  
 # GitHub Actions Architecture
 
-GitHub Actions at HackForLA lives in two main directories, the [.github/workflows directory][#dotgithubWorkflows] and the [github-actions directory][#githubactions]. Much like how our project has a folder for [overall pages][#pages], and a folder for pieces that we [include][#includes] into those layouts, the two github actions folder follow a frame-details relationship. That is, the .github/workflows directory *frames the conditioned in which the action would activate* and the github-actions directory details how those actions are performed.
+GitHub Actions at HackForLA lives in two main directories, the [.github/workflows directory][#dotgithubworkflows] and the [github-actions directory][#githubactions]. Much like how our project has a folder for [overall pages][#pages], and a folder for pieces that we [include][#includes] into those layouts, the two github actions folder follow a frame-details relationship. That is, the .github/workflows directory *frames the conditioned in which the action would activate* and the github-actions directory details how those actions are performed.
 
 
 ## Architecture Summary
 
-This is a summary of our file structure. Please refer back to this often if you are every confused!
+This is a summary of our file structure. Please refer back to this often if you are ever confused!
 
 ```JS
 ├── .github
@@ -81,27 +84,29 @@ This is a summary of our file structure. Please refer back to this often if you 
 
 ## .github/workflows Directory
 
-This directory contains 3 overarching framing files: issue-trigger.yml, lint-scss.yml, and pull-request-trigger.yml. These files are named after their triggers. For example, this snippet below defines this file as activating when a pull request is open, closed, or edited when it involves merging into the 'gh-pages' branch.
+The [.github/workflows][#dotgithubworkflows] directory contains 3 overarching framing files: issue-trigger.yml, lint-scss.yml, and pull-request-trigger.yml. These files are named after their triggers. For example, in the below snippet, the GHA triggers on a pull request that is either opened, closed, or edited.
 
 <details>
-<summary>Note</summary>
+<summary>Note on the other files</summary>
 <br>
-The other files in that folder are GHAs that has not yet been incorporated into issue-trigger.yml, lint-scss.yml, or pull-request-trigger.yml. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in 'refactoring ghas' in the issue search bar.
+The other files in that folder are GHAs that has not yet been incorporated into issue-trigger.yml, lint-scss.yml, or pull-request-trigger.yml. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in ['refactoring ghas'][#refactorgha] in the issue search bar.
 <br>
 </details>
 
+`pull-request-trigger.yml`
 ```yml
 name: Pull Request Trigger
 on:
   pull_request:
-    types: [open, closed, edited]
+    types: [opened, closed, edited]
     branches:
       - 'gh-pages'
 ```
 
 Further more, these triggers are further subdivided through if-else clauses into different jobs, or actions that are taken when the trigger condition is fulfilled. In the below snippet, there are two overarching jobs: Add-Issue-Labels-To-PR and Add-Reviewers-To-New-PR. These jobs only activate when a pull request is opened. Once activated, they perform a series of instructions, called steps (which is not written out here to conserve space). 
-These steps are usually written in `ubuntu` commandline code, which is a powerful language for file maintenance and manipulation (astute individuals might notice that GitHub Actions are a lot like [cron jobs][#cronjob]).
+These steps are usually written in `ubuntu` commandline code, which is a powerful language for file maintenance and manipulation (those familiar with commandline code will realize that GHAs are a lot like [cron jobs][#cronjob]).
 
+`pull-request-trigger.yml`
 ```yml
 jobs:
   Add-Issue-Labels-To-PR:
@@ -120,13 +125,16 @@ jobs:
       ...
 ```
 
-For most developers, however the `ubuntu shell` is either too arcane or too lacking to perform very tailored actions. Therefore, we often abstract away the `ubuntu` code by running an external JS file instead. This external file, and all files that support it, lives in the second GHA directory: the github-actions directory.
+To summarize, the thing to remember about these files are that they are named after triggers, and that each job uses if/else clauses to specify the specific trigger that causes the GHA to run.
 
 
 ## github-actions Directory
 
-The github-actions directory houses all the JS files that are called or used by the .yml files in the .github/workflows directory. These files are usually called via two external modules called actions/checkout@v2 and actions/github-script@v4. Their functions will not be detailed here, as that can be found in their documentation [todo linnk to doc]. However, I will say that these two work in tandem to allow GHAs to call our JS files. In the below sample, you will notice that the script is called by giving it a github and context object. These two objects are provided by the actions/github-script@v4 module, serving as an entryway into the GitHub API and data containing the context of the trigger respectively.
+For most developers, the `ubuntu shell` is either too arcane or too lacking to perform very tailored actions. Therefore, we often abstract away the `ubuntu` code by running an external JS file instead. This external file, and all files that support it, lives in the second GHA directory: the [github-actions directory][#githubactions].
 
+The [github-actions directory][#githubactions] houses all the JS files that are called or used by the .yml files in the [.github/workflows][#dotgithubworkflows]. These files are usually called via two external modules called [actions/checkout@v2][#actionscheckout] and [actions/github-script@v4][#actionsscript]. Their functions will not be detailed here, as that can be found in their documentation. However, I will say that these two work in tandem to allow GHAs to call our JS files.
+
+`issue-trigger.yml`
 ```
 steps:
   - uses: actions/checkout@v2      
@@ -147,11 +155,13 @@ steps:
          script({g: github, c:context}, results)
 ```
 
-Note how every step in the GHA is named, Check Labels and Post Comment. These names are there to broadly define the steps of that particular action. In this case, you can surmise, that the first step involves checking the labels of an issue or pull request and then posting some comment.
+In the above sample, you will notice that the script is called by giving it a github and context object. These two objects are provided by the actions/github-script@v4 module, respectively serving as an entryway into the GitHub API and the data containing the context of the trigger.
 
-Also, note the path of the called JS files, trigger-issue/add-missing-labels-to-issues/check-labels.js and trigger-issue/add-missing-labels-to-issues/check-labels.js. These are paths follow the pattern of *trigger*/*jobname*/*stepname.js*. This organization allows us to very quickly locate the JS file that is associated with some action, and quickly surmise its purpose. This helps us edit the files quickly, since most GHAs involves very similar tasks, and so a very nested structure is needed to not confuse files such as add-update-label-weekly vs add-label-on-creation.
+Note how every step in the GHA has a name (above, the names are Check Labels and Post Comment). These names are there to broadly define the steps of that particular action.
 
-Jumping into the github-actions directory, you will see four main files: trigger-issue, trigger-pr, trigger-schedule, and utils. The first three are related to the aforementioned triggers, while utils contains code that can be reused by multiple JS files in the trigger-* directories.
+Also, note the path of the called JS files, trigger-issue/add-missing-labels-to-issues/check-labels.js and trigger-issue/add-missing-labels-to-issues/check-labels.js. These paths follow the pattern of *trigger*/*jobname*/*stepname.js*. This organization allows us to very quickly locate the JS file that is associated with some action, and quickly surmise its purpose. This helps us edit the files quickly, since most GHAs involves very similar tasks, and so a very nested structure is needed to not confuse files such as add-update-label-weekly.js vs add-label-on-issue-creation.js.
+
+Jumping into the github-actions directory, you will see four main directories: trigger-issue, trigger-pr, trigger-schedule, and utils. The first three are related to the aforementioned triggers, while utils contains code that can be reused by multiple JS files in the trigger-* directories.
 
 <details>
 <summary>Note</summary>
@@ -159,6 +169,8 @@ Jumping into the github-actions directory, you will see four main files: trigger
 The other folders have not yet been incorporated into the trigger-issue, trigger-pr, and trigger-schedule directories. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in 'refactoring ghas' in the issue search bar.
 <br>
 </details>
+
+To summarize, the important things to know about the github-actions directory is that they house the js and other files involving GHAs in a nested pattern, *trigger*/*jobname*/*stepname.js*, and that the js file is called by the yml files in the .github/workflows directory.
 
 
 # Mini-guide
