@@ -62,6 +62,8 @@ GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These tr
 
 GitHub Actions at HackForLA lives in two main directories, the [.github/workflows directory][#dotgithubworkflows] and the [github-actions directory][#githubactions]. Much like how our project has a folder for [overall pages][#pages], and a folder for pieces that we [include][#includes] into those layouts, the two github actions folder follow a frame-details relationship. That is, the .github/workflows directory *frames the conditioned in which the action would activate* and the github-actions directory details how those actions are performed.
 
+[Return to top][#toc]
+
 
 ## Architecture Summary
 
@@ -90,6 +92,8 @@ This is a summary of our file structure. Please refer back to this often if you 
 │   └── utils 
 |       └── *.js
 ```
+
+[Return to top][#toc]
 
 
 ## .github/workflows Directory
@@ -137,6 +141,8 @@ jobs:
 
 To summarize, the thing to remember about these files are that they are named after triggers, and that each job uses if/else clauses to specify the specific trigger that causes the GHA to run.
 
+[Return to top][#toc]
+
 
 ## github-actions Directory
 
@@ -182,6 +188,8 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 
 To summarize, the important things to know about the github-actions directory is that they house the js and other files involving GHAs in a nested pattern, *trigger*/*jobname*/*stepname.js*, and that the js file is called by the yml files in the .github/workflows directory.
 
+[Return to top][#toc]
+
 
 # Mini-guide
 
@@ -190,6 +198,8 @@ To summarize, the important things to know about the github-actions directory is
 This mini-guide details a very hacky way for making GHAs. The reason why this is hacky is because it is a very specific way of making GHAs, but not the only way. This way often provides the quickest results by abstracting a lot of the arcane language and nuance, making it very friendly for web developers. In other words, this method uses a very specific boilerplate that simplifies GHAs. Note that this guide assumes you are familiar with the architecture outlines above, so I will not discuss about files and naming convention here.
 
 Without further ado, let's begin.
+
+[Return to top][#toc]
 
 ## Step 1: Fill out the jobs yml template
 
@@ -201,6 +211,8 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}    # Use as many && statements as needed to isolate your trigger
 ```
+
+[Return to top][#toc]
 
 
 ## Step 2: Fill out the steps yml template
@@ -219,6 +231,8 @@ steps:
         const checkLabels = script({g: github, c: context})    // Rename the const variable, but do NOT change anything else
         return checkLabels            // Optional return, see docs for [actions/checkout@v2][#actionscheckout] for details on how to use return statements
 ```
+
+[Return to top][#toc]
 
 ## Step 3: Create the JS file for each step
 
@@ -242,6 +256,8 @@ async function main({ g, c }) {       // Add other variables as needed, but keep
 
 module.exports = main                 // DO NOT EDIT
 ```
+
+[Return to top][#toc]
 
 # Tips 
 
@@ -270,6 +286,8 @@ jobs:
           echo "🍏 This job's status is ${{ job.status }}."
 ```
 
+[Return to top][#toc]
+
 
 ## Tip 2: Bookmark these helpful references
 
@@ -295,6 +313,8 @@ Before writing any GHAs, make sure you skim through these references to make sur
 [Keeping your GitHub Actions and workflows secure Part 2: Untrusted input][#untrustedinput]\
 [Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][#buildingblocks]
 
+[Return to top][#toc]
+
 
 ## Tip 3: Remember to use the relative path and not the absolute path
 
@@ -309,8 +329,12 @@ steps:
         const script = require('')    <-- relative path only!!!
 ```
 
+[Return to top][#toc]
+
 ## Tip 4: Use dummy data to feed your GHAs and test them locally
 
 Testing GHAs on GitHub itself is a very slow process since you need to upload it to GitHub and trigger it yourself by making a pull request or issue or something else on your own repository. The better thing to do would be to break your code into small functions and test the code by feeding it dummy data.
 
 Also, if you must run it on GitHub to test, use the [workflow_dispatch][#workflowdispatch] trigger. If a certain context is needed, such as a PR number, you can always use dummy data again.
+
+[Return to top][#toc]
