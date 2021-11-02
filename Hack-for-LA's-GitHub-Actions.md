@@ -246,7 +246,7 @@ module.exports = main                 // DO NOT EDIT
 # Tips 
 
 
-## Tip 1: Make sure to add proper indentation and spacing.
+## Tip 1: Make sure to add proper indentation and spacing
 
 In yml, much like with Python, spaces have meaning! If something does not work, it is often because your indentation was improper. The below snippet is from [GHA's documentation][#quickstart]. Examine it carefully, and make sure that your GHAs follow the same indentation levels.
 
@@ -271,7 +271,7 @@ jobs:
 ```
 
 
-## Tip 2: Bookmark these helpful references.
+## Tip 2: Bookmark these helpful references
 
 Before writing any GHAs, make sure you skim through these references to make sure you understand the ins and outs of GHAs.
 
@@ -296,4 +296,15 @@ Before writing any GHAs, make sure you skim through these references to make sur
 [Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][#buildingblocks]\
 
 
-## Tip 3:
+## Tip 3: Remember to use the relative path and not the absolute path
+
+```yml
+steps:
+  - uses: actions/checkout@v2      
+  - name:      
+    uses: actions/github-script@v4
+    id:        
+    with:
+      script: |
+        const script = require('')    <-- relative path only!!!
+```
