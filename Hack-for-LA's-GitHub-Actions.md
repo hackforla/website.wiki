@@ -30,6 +30,7 @@
 [#cronjob]: https://en.wikipedia.org/wiki/Cron
 [#actionscheckout]: https://github.com/actions/checkout
 [#actionsscript]: https://github.com/actions/github-script
+[#quickstart]: https://docs.github.com/en/actions/quickstart
 
 Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so that a developer can work on updating it!
 
@@ -177,11 +178,13 @@ To summarize, the important things to know about the github-actions directory is
 
 <p align="center"><img src="https://imgs.xkcd.com/comics/automation.png" /></p>
 
-This mini-guide details a very hacky way for making GHAs. The reason why this is hacky is because it is a very specific way of making GHAs, but this way provides the quickest results by abstracting a lot of the arcane language and nuance. In other words, this method uses a very specific boilerplate that simplifies GHAs. Note that this guide assumes you are familiar with the architecture already, so I will not discuss about files and naming convention here.
+This mini-guide details a very hacky way for making GHAs. The reason why this is hacky is because it is a very specific way of making GHAs, but not the only way. This way often provides the quickest results by abstracting a lot of the arcane language and nuance, making it very friendly for web developers. In other words, this method uses a very specific boilerplate that simplifies GHAs. Note that this guide assumes you are familiar with the architecture outlines above, so I will not discuss about files and naming convention here.
 
 Without further ado, let's begin.
 
 ## Step 1: Fill out the jobs yml template.
+
+To start, in the correct .yml file (remember, the .yml files are named based on triggers), paste the below snippet in the correct spot. Change the name of the job and the if/else clause as needed. Every GHA should only have one of this snippet.
 
 ```yml
 jobs:
@@ -193,20 +196,24 @@ jobs:
 
 ## Step 2: Fill out the steps yml template.
 
+After defining the job, below it, copy and paste the below step, and replace text as needed. Most GHAs should only need one or two of these, depending on how you want to subdivide the steps. As a rule of thumb, a step should do one overarching thing. A naive reader reading the file should be able to understand your GHA's function just by reading the steps.
+
 ```yml
 steps:
   - uses: actions/checkout@v2      
   - name:      # Put the name of the step
     uses: actions/github-script@v4
-    id:        # Optional field, see docs for actions/checkout@v2 for details [TODO insert link]
+    id:        # Optional field, see docs for [actions/checkout@v2][#actionscheckout] for details
     with:
       script: |
         const script = require('')    // Put the relative path to the JS file, because the root is not what you think it is, trust
         const checkLabels = script({g: github, c: context})    // Rename the const variable, but do NOT change anything else
-        return checkLabels            // Optional return, see docs for actions/checkout@v2 for details [TODO insert link]
+        return checkLabels            // Optional return, see docs for [actions/checkout@v2][#actionscheckout] for details on how to use return statements
 ```
 
 ## Step 3: Create the JS file for each step
+
+For every step you have, create the correct directories (remember, the pattern is *trigger*/*jobname*/*stepname.js*) for where your js files should reside. For your js file, copy and paste the below boilerplate to get started.
 
 ```Javascript
 // Import modules        // Import whatever files or modules you need
@@ -232,7 +239,7 @@ module.exports = main                 // DO NOT EDIT
 
 ## Tip 1: Make sure to add proper indentation and spacing.
 
-In yml, much like with Python, spaces have meaning! If something does not work, it is often because your indentation was improper. The below snippet is from GHA's documentation [TODO, this link https://docs.github.com/en/actions/quickstart]. Examine it carefully, and make sure that your GHAs follow the same indentation levels.
+In yml, much like with Python, spaces have meaning! If something does not work, it is often because your indentation was improper. The below snippet is from [GHA's documentation][#quickstart]. Examine it carefully, and make sure that your GHAs follow the same indentation levels.
 
 ```yml
 name: GitHub Actions Demo    # GHA name
@@ -259,14 +266,22 @@ jobs:
 
 Before writing any GHAs, make sure you skim through these references to make sure you understand the ins and outs of GHAs.
 
-[Quickstart for GitHub Actions][https://docs.github.com/en/actions/quickstart]
+#### To get started
+[Quickstart for GitHub Actions][#quickstart]
 [Learn GitHub Actions][https://docs.github.com/en/actions/learn-github-actions]
 [Learn GitHub Actions/Events that trigger workflows][https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows]
 [Learn GitHub Actions/Expressions][https://docs.github.com/en/actions/learn-github-actions/expressions]
+
+#### To access the GitHub API
 [REST API/Reference][https://docs.github.com/en/rest/reference]
-[Security guides][https://docs.github.com/en/actions/security-guides]
-[actions/github-script][https://github.com/actions/github-script]
 [octokit/rest.js][https://octokit.github.io/rest.js/v18]
+
+#### Docs on useful modules
+[actions/checkout][#actionscheckout]
+[actions/github-script][#actionsscript]
+
+#### Docs on keeping your GHAs secure
+[Security guides][https://docs.github.com/en/actions/security-guides]
 [Keeping your GitHub Actions and workflows secure Part 1: Preventing pwn requests][https://securitylab.github.com/research/github-actions-preventing-pwn-requests/]
 [Keeping your GitHub Actions and workflows secure Part 2: Untrusted input][https://securitylab.github.com/research/github-actions-untrusted-input/]
 [Keeping your GitHub Actions and workflows secure Part 3: How to trust your building blocks][https://securitylab.github.com/research/github-actions-building-blocks/]
