@@ -40,6 +40,7 @@
 [#pwnrequests]: https://securitylab.github.com/research/github-actions-preventing-pwn-requests/
 [#untrustedinput]: https://securitylab.github.com/research/github-actions-untrusted-input/
 [#buildingblocks]: https://securitylab.github.com/research/github-actions-building-blocks/
+[#workflowdispatch]: https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows#workflow_dispatch
 
 Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so that a developer can work on updating it!
 
@@ -308,3 +309,9 @@ steps:
       script: |
         const script = require('')    <-- relative path only!!!
 ```
+
+### Tip 4: Use dummy data to feed your GHAs and test them locally
+
+Testing GHAs on GitHub itself is a very slow process since you need to upload it to GitHub and trigger it yourself by making a pull request or issue or something else on your own repository. The better thing to do would be to break your code into small functions and test the code by feeding it dummy data.
+
+Also, if you must run it on GitHub to test, use the [workflow_dispatch][#workflowdispatch] trigger. If a certain context is needed, such as a PR number, you can always use dummy data again.
