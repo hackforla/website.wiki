@@ -42,7 +42,7 @@ Is this guide outdated? Feel free to [open a new issue][#howtocreateissues] so t
 
 # Introduction
 
-GitHub Actions (GHAs) are a piece of code that runs based on a trigger. These triggers can be nearly anything that can happen on GitHub, such as when a pull request is created, or a comment is made on an issue. Traditionally, GitHub Actions is used to perform unit tests whenever a pull request is created, and ensure that new code does not break the website. However, with a bit of creativity, GitHub Actions can do so much more! This wiki outlines the way we organize our GitHub actions, and all the GitHub actions already used at our repository. At the end is a mini-guide and extra resources on getting started on creating your own GitHub Actions.
+GitHub Actions (GHAs) are pieces of code that run once a trigger...triggers. These triggers can be nearly anything that can happen on GitHub, such as when a pull request is created, or a comment is made on an issue. Traditionally, GitHub Actions is used to perform unit tests whenever a pull request is created. The GHA would ensure that the new code does not break the website. However, with a bit of creativity, GitHub Actions can do so much more! This wiki outlines the way we organize our GitHub actions, provides a mini-guide to get started on your own and some tips if you ever need help.
 
 ## Table of Contents
 * [Introduction][#intro]
