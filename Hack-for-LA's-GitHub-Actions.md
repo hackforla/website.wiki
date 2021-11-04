@@ -191,6 +191,8 @@ The other folders have not yet been incorporated into the trigger-issue, trigger
 
 To summarize, the important things to know about the github-actions directory is that they house the js and other files involving GHAs in a nested pattern, *trigger*/*jobname*/*stepname.js*, and that the js file is called by the yml files in the .github/workflows directory.
 
+Also, for those who are curious as to why the directory does not live inside .github: the .github folder is hidden, and so cannot be found when checkout is used.
+
 [Return to top][#toc]
 
 
