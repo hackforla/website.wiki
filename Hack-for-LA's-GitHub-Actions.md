@@ -215,6 +215,18 @@ jobs:
     if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}    # Use as many && statements as needed to isolate your trigger
 ```
 
+<details show>
+<summary>Clear version without comments</summary>
+<br>
+<pre>
+jobs:
+  Add-Missing-Labels-To-Issues:
+    runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}
+</pre>
+<br>
+</details>
+
 [Return to top][#toc]
 
 
