@@ -219,9 +219,9 @@ jobs:
 
 ```yml
 jobs:
-  Add-Missing-Labels-To-Issues:      # Replace this with the name of your job
+  Add-Missing-Labels-To-Issues:
     runs-on: ubuntu-latest
-    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}    # Use as many && statements as needed to isolate your trigger
+    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}
 ```
 
 [Return to top][#toc]
