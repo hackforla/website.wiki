@@ -215,17 +215,14 @@ jobs:
     if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}    # Use as many && statements as needed to isolate your trigger
 ```
 
-<details show>
-<summary>Clear version without comments</summary>
-<br>
-<pre>
+#### Clear version without comments
+
+```yml
 jobs:
-  Add-Missing-Labels-To-Issues:
+  Add-Missing-Labels-To-Issues:      # Replace this with the name of your job
     runs-on: ubuntu-latest
-    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}
-</pre>
-<br>
-</details>
+    if: ${{ github.event_name == 'issues' && github.event.action == 'opened'}}    # Use as many && statements as needed to isolate your trigger
+```
 
 [Return to top][#toc]
 
@@ -247,7 +244,23 @@ steps:
         return checkLabels            // Optional return, see docs for [actions/checkout@v2][#actionscheckout] for details on how to use return statements
 ```
 
+#### Clear version without comments
+
+```yml
+steps:
+  - uses: actions/checkout@v2      
+  - name:
+    uses: actions/github-script@v4
+    id:
+    with:
+      script: |
+        const script = require('')
+        const checkLabels = script({g: github, c: context})
+        return checkLabels
+```
+
 [Return to top][#toc]
+
 
 ## Step 3: Create the JS file for each step
 
@@ -272,7 +285,29 @@ async function main({ g, c }) {       // Add other variables as needed, but keep
 module.exports = main                 // DO NOT EDIT
 ```
 
+#### Clear version without comments
+
+```Javascript
+// Import modules
+
+// Global variables
+var github;
+var context;
+
+async function main({ g, c }) {
+  github = g;
+  context = c;
+  
+  // TODO
+  // Write your code here.
+}
+
+
+module.exports = main
+```
+
 [Return to top][#toc]
+
 
 # Tips 
 
