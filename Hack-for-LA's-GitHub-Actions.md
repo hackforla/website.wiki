@@ -104,6 +104,14 @@ This is a summary of our file structure. Please refer back to this often if you 
 The [.github/workflows][#dotgithubworkflows] directory contains 3 overarching framing files: issue-trigger.yml, lint-scss.yml, and pull-request-trigger.yml. These files are named after their triggers. For example, in the below snippet, the GHA triggers on a pull request that is either opened, closed, or edited.
 
 <details>
+<summary>Note on the `wr-pull-request-trigger.yml`</summary>
+<br>
+The 
+The other files in that folder are GHAs that has not yet been incorporated into issue-trigger.yml, lint-scss.yml, or pull-request-trigger.yml. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in ['refactoring ghas'][#refactorgha] in the issue search bar.
+<br>
+</details>
+
+<details>
 <summary>Note on the other files</summary>
 <br>
 The other files in that folder are GHAs that has not yet been incorporated into issue-trigger.yml, lint-scss.yml, or pull-request-trigger.yml. These files, depending on their triggering condition, should eventually be refactored into them (in fact, there are probably issues on them if you type in ['refactoring ghas'][#refactorgha] in the issue search bar.
