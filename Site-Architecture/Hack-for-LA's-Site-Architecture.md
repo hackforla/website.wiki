@@ -126,6 +126,8 @@ The files using the redirect layout include:
     * ```package-lock.json```: JSON with project contributors and languages used in each project.
     * ```package.json```: JSON for dependencies.
 
+For more information, please visit [this guide](https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions)!
+
 ## Collections
 
 *help us out by making .md templates in the md-file-templates wiki subdirectory and linking them here*
