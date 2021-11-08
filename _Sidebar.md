@@ -27,6 +27,7 @@
 + **[Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)**
 + **[Standardized Components](Standardized-Components)**
 + **[Project File Layout Guide](Guide-to-the-Project-Layout-File)**
++ **[Hack for LA's GitHub Actions](Hack-for-LA's-GitHub-Actions)**
 
 </details>
 
