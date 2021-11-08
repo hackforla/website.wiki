@@ -397,3 +397,11 @@ Testing GHAs on GitHub itself is a very slow process since you need to upload it
 Also, if you must run it on GitHub to test, use the [workflow_dispatch][#workflowdispatch] trigger. If a certain context is needed, such as a PR number, you can always use dummy data again.
 
 [Return to top][#toc]
+
+## Tip 5: Make your own API calls to test GHAs
+
+In addition to using dummy data, you can also use [GitHub's API][#apireference] to programmatically create issues, pull requests, and other tasks. This will trigger your GHAs, dramatically lowering the work required to check how your GHAs behaves "in the field". Below are sample gists of GHAs that you can borrow. If you want to contribute other gists, feel free to add them here!
+
+#### To Create Issues or Pull requests
+
+Python: https://gist.github.com/Aveline-art/fa5e50998e5dbaa11f0bdc11be010229
