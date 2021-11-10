@@ -119,6 +119,13 @@ The other files in that folder are GHAs that has not yet been incorporated into 
 <br>
 </details>
 
+<details>
+<summary>Note on the scheduled triggers</summary>
+<br>
+Based on our naming scheme, you might be wondering about how we name scheduled triggers. Although there are currently files that work on a scheduled trigger, they had not been renamed yet. For those files, they should be named based on when they activate, such as "Friday 1300" or "Monthly".
+<br>
+</details>
+
 `pull-request-trigger.yml`
 ```yml
 name: Pull Request Trigger
