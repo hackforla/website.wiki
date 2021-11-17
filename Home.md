@@ -17,6 +17,7 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 - [How to create a page on the website](How-to-create-a-page-on-the-HfLA-website)
 - [Styling with reusable components](Standardized-Components) 
 - [How to read and interpret issue labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
+- [How to work off of a feature branch](https://github.com/hackforla/website/wiki/How-to-work-off-of-a-feature-branch)
 
 ### Taking it to the next level:
 - [Being a Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA-Team)
