@@ -10,6 +10,7 @@
 - [Project Card Format](project.md-file-template)  
 - [Creating a page for Hack for LA](How-to-create-a-page-on-the-HfLA-website)<br>
 - [Hack for LA's Site Architecture](Hack-for-LA's-Site-Architecture)
+- [Full page screenshot chrome extention](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
 
 ### Project Manager
 - [GitHub Kanban Board Setup](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit#slide=id.g5fb2eb59b0_0_62)  
