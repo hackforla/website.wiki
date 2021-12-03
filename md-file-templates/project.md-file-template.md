@@ -64,7 +64,9 @@ location:
   # must choose one of the above (closest)
 partner:
 tools: figma, photoshop, sketch, phone calls.
-program area:
+# Add the necessary program area on the next line after the '-'
+program-area:
+  -
 status:
 # If the card should not be included on the site, change visible to "false"
 visible: true
