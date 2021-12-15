@@ -279,7 +279,7 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), go han
 
 ## `P-Feature` Series
 
-The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, the each label of the `P-Feature` series involves either a page on our website, or a reusable component.
+The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, each label of the `P-Feature` series involves either a page on our website, or a reusable component.
 
 [Return to top][#toc]
 
