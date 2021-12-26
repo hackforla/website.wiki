@@ -22,4 +22,4 @@ type:
 ---
 ```
 
-[Sample](https://github.com/hackforla/website/blob/gh-pages/_credits/brochure.md) credit.md file
+[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/trophy.yml) credit.md file
