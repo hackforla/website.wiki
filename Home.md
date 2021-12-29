@@ -26,5 +26,5 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 
 ### Links to External Documentation
 - [Hack for LA website's official Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=8561%3A72465)
-- [Developers' Guide to Using Figma](https://docs.google.com/document/d/1Is5Ah0tUH07kWYG_J6HTo0RF8Z9Foi2l) 
+- ~[Developers' Guide to Using Figma](https://docs.google.com/document/d/1Is5Ah0tUH07kWYG_J6HTo0RF8Z9Foi2l)~ File seems to be deleted  
 - HfLA style guide *(coming soon)*
