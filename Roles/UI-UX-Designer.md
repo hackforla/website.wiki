@@ -2,7 +2,7 @@
 
 3. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a).
 
-4. Review the [Project Management Board](https://github.com/hackforla/website/projects/7) and identify an actionable backlog item.
+4. Review the [Project Management Board sorted with only Design issues](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+design%22#column-7198257) and identify an actionable backlog item.
 
 5. Communicate with PM your interest in being assigned a task.
 
