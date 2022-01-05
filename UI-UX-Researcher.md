@@ -9,3 +9,9 @@
 5. Communicate with PM your interest in being assigned a task.
 
 6. Review the [Project Terminology](Project-Terminology).
+
+[Resources](https://github.com/hackforla/website/wiki/Resources)
+
+Analytics
+- [Digital Marketing Overview](Digital-Marketing-Overview)
+- [Analytics Tools](Analytics-tools)
