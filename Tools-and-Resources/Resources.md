@@ -17,7 +17,7 @@
 - [Initial Discovery Research](https://docs.google.com/document/d/147dkULzPX5i8hJCzXoMGoJnDEPkKhk9VhpcFMRe5VJE/edit)  
 - [Hack for LA Document Templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true)  
 
-### UI/UX Designer
+### UI/UX Designer and Researcher
 - [Personas and User Stories Board](https://github.com/hackforla/website/projects/6)
 - [Create an .md File](https://docs.google.com/document/d/1_IuYQfJmbJPWTCgJcN9_-JOk6T5NGhjRD9EY6O-CZb8/edit)
 
