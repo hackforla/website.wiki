@@ -19,7 +19,9 @@
 
 ### UI/UX Designer and Researcher
 - [Personas and User Stories Board](https://github.com/hackforla/website/projects/6)
-- [Create an credits.md File](https://docs.google.com/document/d/1_IuYQfJmbJPWTCgJcN9_-JOk6T5NGhjRD9EY6O-CZb8/edit)
+
+#### UI/UX Designer 
+- [credits.md File](https://docs.google.com/document/d/1_IuYQfJmbJPWTCgJcN9_-JOk6T5NGhjRD9EY6O-CZb8/edit) - The developers need this info for each new image that will be added to the site.  You can see how we use it on the https://hackforla.org/credits
 
 ### Data Scientist
 - [Success Metrics](Success-Metrics)  
