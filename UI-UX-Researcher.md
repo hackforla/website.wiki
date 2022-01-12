@@ -60,21 +60,36 @@ Onboarding Research
 
 [research summary: improving the onboarding process](https://docs.google.com/presentation/d/1P0ilYzzrF6aG_WRMPNfiAHU7x3n_n1p1mSvuSIxof-g/edit#slide=id.p)
 
+[action steps - HfLA onbarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
+
+
 Open roles page research
 
 [user testing results](https://docs.google.com/document/d/1T_xwVgdl7KBOKODke92yRPR5Cu_A0TAWovE9jfYiFEU/edit)
 
 
+Impact page research
 
-Overall website research
+[Impact page research planning guide](https://docs.google.com/document/d/1-rX6jkKYqrkeDvHVtSjAN2Wm2HdKx6rQb5zvmvg_Y6k/edit)
+
+[impact page methods table](https://docs.google.com/document/d/19a2aOiB7vQ79Vme20fzSZdbO9UzGOB65G3NZuXQLD6s/edit)
+
+
+
+
+
+General website research
 
 
 [HfLA website usability test template](https://docs.google.com/document/d/1sxi1VPx1pkMdgRwLjsAOjRY-hHV3IIXejpILW1Pebv8/edit)
 
+[suggestions for HfLA website based on best practices for nonprofits](https://docs.google.com/document/d/1bJMw4cDRTXrxHykJg5NDOJpJPAh_D9qm4QgpYGyQJtw/edit)
 
+[HfLA website research audit](https://docs.google.com/spreadsheets/d/1ZdUOlFx0DrM6jUfjcIwGw42Fpgba_pQVlaKPL-DBy38/edit#gid=0)
 
+[True intent survey plan](https://docs.google.com/document/d/16b-gVZCT9aI9rdkmEz1GT1Kaj8P5sYtGaT5LKZVtglM/edit)
 
-
+[user groups summary](https://docs.google.com/document/d/18FnLUCApXPzMB_hdtMmNrLwPcC0dsStwT___IsHWgcU/edit)
 
 
 Research Plans and Questions
@@ -85,6 +100,8 @@ Research Plans and Questions
 [member feature page research plan draft](https://docs.google.com/document/d/1AvTU0nyrZVPZ9oTA_6ZNIrHa6sHoeAuMGqAHQcq65Ac/edit)
 
 [member feature page ux research questions](https://docs.google.com/document/d/1T_xwVgdl7KBOKODke92yRPR5Cu_A0TAWovE9jfYiFEU/edit)
+
+[overall HfLA research plan](https://docs.google.com/document/d/1EA5ZYHExu_RC8mfUAgxLxwJ-m_cMsGx_yAjE77gMXqw/edit)
 
 
 
