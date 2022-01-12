@@ -17,6 +17,9 @@ Analytics
 - [Analytics Tools](Analytics-tools)
 - [Full Story](A-Quick-Overview-of-FullStory)
 
+[creating github issues](https://docs.google.com/document/d/1wYWr7uJ7dZeBwAAgksP-50_GXtCBQIywiqq5F5wQA6U/edit)
+[Recruiting and onboarding new volunteers](https://docs.google.com/document/d/1oQ62Gk4hOsp7XU6a5gHRwuA0w3S2fwABQVUVVQ0ZvEU/edit)
+
 
 Research documents (added Jan 2022)
 
