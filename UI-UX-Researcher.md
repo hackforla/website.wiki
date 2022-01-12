@@ -18,7 +18,7 @@ Analytics
 - [Full Story](A-Quick-Overview-of-FullStory)
 
 
-Resources (added Jan 2022)
+Research documents (added Jan 2022)
 
 Homepage redesign research
 
