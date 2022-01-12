@@ -23,7 +23,7 @@ Analytics
 
 Research documents (added Jan 2022)
 
-Homepage redesign research
+### Homepage redesign research
 
 [Homepage Redesign Volunteer Research Feedback / Action Items](https://docs.google.com/spreadsheets/d/1pJL9TR2lmJuNcV4X5N7bLmhHUGvVLnE1efVUUJtvey4/edit)
 
@@ -31,7 +31,7 @@ Homepage redesign research
 
 [action steps - HfLA homepage redesign ux research](https://docs.google.com/spreadsheets/d/1NsFusedaaqZLtCejj2s3ere0zkTO_rrssBVfplc8fKs/edit#gid=0)
 
-Donor research
+### Donor research
 
 
 [Donor persona 1 - Anya](https://docs.google.com/document/d/18vYTKszsGAVnhrQodkHp7HS3FQOQ6eClmogf_ePCD1g/edit)
@@ -46,7 +46,7 @@ Donor research
 
 
 
-Volunteer research
+### Volunteer research
 
 [homepage interview questions - volunteers](https://docs.google.com/document/d/17i4677WENNcuQ-e0FBiIgbdiXuptaigo5B4NhP1xBTU/edit)
 
@@ -55,7 +55,7 @@ Volunteer research
 [Miro board containing volunteer insights](https://miro.com/app/board/o9J_l6zD0JA=/)
 
 
-Onboarding Research
+### Onboarding Research
 
 [HfLA volunteer onboarding questions](https://docs.google.com/document/d/1OCzo9joL61fGjRNSHhOv8z22rkRVnfvQhq5k1EdlaAQ/edit)
 
@@ -70,12 +70,12 @@ Onboarding Research
 [action steps - HfLA onbarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
 
 
-Open roles page research
+### Open roles page research
 
 [user testing results](https://docs.google.com/document/d/1T_xwVgdl7KBOKODke92yRPR5Cu_A0TAWovE9jfYiFEU/edit)
 
 
-Impact page research
+### Impact page research
 
 [Impact page research planning guide](https://docs.google.com/document/d/1-rX6jkKYqrkeDvHVtSjAN2Wm2HdKx6rQb5zvmvg_Y6k/edit)
 
@@ -85,7 +85,7 @@ Impact page research
 
 
 
-General website research
+### General website research
 
 [Google analytics research notes](https://docs.google.com/document/d/1aAKClzapFqGFNdd_Y4JdybP4tmzBceIo_MG3Kh_Dy6k/edit)
 
@@ -100,7 +100,7 @@ General website research
 [user groups summary](https://docs.google.com/document/d/18FnLUCApXPzMB_hdtMmNrLwPcC0dsStwT___IsHWgcU/edit)
 
 
-Research Plans and Questions
+### Research Plans and Questions
 
 
 [Homepage redesign research plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
@@ -110,17 +110,3 @@ Research Plans and Questions
 [member feature page ux research questions](https://docs.google.com/document/d/1T_xwVgdl7KBOKODke92yRPR5Cu_A0TAWovE9jfYiFEU/edit)
 
 [overall HfLA research plan](https://docs.google.com/document/d/1EA5ZYHExu_RC8mfUAgxLxwJ-m_cMsGx_yAjE77gMXqw/edit)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
