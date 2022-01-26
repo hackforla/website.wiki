@@ -7,3 +7,5 @@
 5. Communicate with PM your interest in being assigned a task.
 
 6. Review the [Project Terminology](Project-Terminology).
+
+7. Review the Design teams [Short Term Goals](https://docs.google.com/document/d/1FxwgdnWBbbQ8Pi3tspnukZTWwXtqnRXfNkNhVMEloY0/edit)
