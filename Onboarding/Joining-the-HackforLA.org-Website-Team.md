@@ -26,7 +26,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 3. Reach out to one of our PM's ⬆️ on our Slack channel with your Gmail address (To find the names of our PMs, check out our [project page](https://www.hackforla.org/projects/website)). 
 4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT) and [admin](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC?usp=sharing) drive (only if required for your role).
 5. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing).
-6. Slack the PM a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). To ensure you get added to our Github.                                                     
+6. Slack your lead (technical, Research, Design) a link to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). To ensure you get added to our Github.                                                     
 7. Read [Introduction to the Project](Introduction-to-the-Project).  
 8. Review [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit).
 9. Add any questions as comments to the guide to improve onboarding experiences. 
