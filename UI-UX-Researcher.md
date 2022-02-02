@@ -43,6 +43,8 @@ Contains early research planning questions.
 
 ### [General Website Research](https://github.com/hackforla/website/wiki/General-Website-Research)
 
+Contains research pertaining to general website interests such as best practices for nonprofits, analytics, and true intent surveys.
 
+### [Research Templates](https://github.com/hackforla/website/wiki/Research-Templates)
 
-### [Research Plans and Questions](https://github.com/hackforla/website/wiki/Research-Plans-and-Questions)
+Contains templates for research plans, interview guides, and usability testing.
