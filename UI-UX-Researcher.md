@@ -27,7 +27,7 @@
 
 ### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
 
-### [Open Roles Page Research](https://github.com/hackforla/website/wiki/Open-Roles-Page-Research)
+### [Member Feature Page Research](https://github.com/hackforla/website/wiki/Open-Roles-Page-Research)
 
 ### [Impact Page Research](https://github.com/hackforla/website/wiki/Impact-Page-Research)
 
