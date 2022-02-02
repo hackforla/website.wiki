@@ -13,11 +13,6 @@
 
 7. Refer to resources and previous research documents while working on your task.
 
-Analytics
-- [Digital Marketing Overview](Digital-Marketing-Overview)
-- [Analytics Tools](Analytics-tools)
-- [Full Story](A-Quick-Overview-of-FullStory)
-
 ### Other useful links
 
 * [Creating github issues](https://docs.google.com/document/d/1wYWr7uJ7dZeBwAAgksP-50_GXtCBQIywiqq5F5wQA6U/edit)
