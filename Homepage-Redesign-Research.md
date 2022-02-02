@@ -3,6 +3,7 @@
 **Research Date:** April 2021 - July 2021
 
 **Research Plan:**
+
 [Homepage Redesign Research Plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
 
 **Scripts:** Included in research plan
