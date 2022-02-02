@@ -11,6 +11,8 @@
 
 6. Review the [Project Terminology](Project-Terminology).
 
+7. Refer to resources and previous research while working on your task.
+
 [Resources](https://github.com/hackforla/website/wiki/Resources)
 
 Analytics
