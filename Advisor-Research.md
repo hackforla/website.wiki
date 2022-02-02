@@ -1,4 +1,4 @@
-**Research Date: **
+**Research Date:**
 
 January 2022 - Ongoing
 
