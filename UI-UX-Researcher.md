@@ -23,7 +23,7 @@
 
 ### [User Persona Research](https://github.com/hackforla/website/wiki/Persona-Research)
 
-Contains research documents pertaining to creating user personas.
+Contains research documents pertaining to creating user personas for volunteers, donors, partners and advisors.
 
 ### [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
 
