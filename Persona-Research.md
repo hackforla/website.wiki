@@ -4,6 +4,8 @@ This [user groups document](https://docs.google.com/document/d/18FnLUCApXPzMB_hd
 
 [Donor Research](https://github.com/hackforla/website/wiki/Donor-Research)
 
-Partners (Research not started)
+Partner Research (Research not started)
 
-Advisors 
+[Advisor Research](https://github.com/hackforla/website/wiki/Advisor-Research)
+
+
