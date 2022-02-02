@@ -28,13 +28,20 @@ Other useful links
 
 ### Research Documents
 
+### Persona Research
+
+[Volunteer Research](https://github.com/hackforla/website/wiki/Volunteer-Research)
+
+[Donor Research](https://github.com/hackforla/website/wiki/Donor-Research)
+
+Partners (Research not started)
+
+Advisors 
+
+
 ### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
 
-### [Donor Research](https://github.com/hackforla/website/wiki/Donor-Research)
-
-### [Volunteer Research](https://github.com/hackforla/website/wiki/Volunteer-Research)
-
-### [Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
+### [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
 
 ### [Open Roles Page Research](https://github.com/hackforla/website/wiki/Open-Roles-Page-Research)
 
