@@ -2,6 +2,10 @@
 
 **Research Plan:** none
 
+#### Current Status
+- Some items from the action steps have not yet been turned into issues
+- Last update on the spreadsheet was 2022-02-02
+
 #### Scripts
 - [HfLA volunteer onboarding questions](https://docs.google.com/document/d/1OCzo9joL61fGjRNSHhOv8z22rkRVnfvQhq5k1EdlaAQ/edit)
 - [PM research interview questions](https://docs.google.com/document/d/1P8a3bqh_dVS7CpvfJBAGiqMVW8SvOsmjoN288JioOyU/edit)
