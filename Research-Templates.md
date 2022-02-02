@@ -1,7 +1,5 @@
-[Homepage redesign research plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
+[Homepage redesign research plan (Contains interview guide example)](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
 
-[member feature page research plan draft](https://docs.google.com/document/d/1AvTU0nyrZVPZ9oTA_6ZNIrHa6sHoeAuMGqAHQcq65Ac/edit)
+[Research Plan Template](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
 
-[member feature page ux research questions](https://docs.google.com/document/d/1T_xwVgdl7KBOKODke92yRPR5Cu_A0TAWovE9jfYiFEU/edit)
-
-[overall HfLA research plan](https://docs.google.com/document/d/1EA5ZYHExu_RC8mfUAgxLxwJ-m_cMsGx_yAjE77gMXqw/edit)
+[Usability Testing Template](https://docs.google.com/document/d/1sxi1VPx1pkMdgRwLjsAOjRY-hHV3IIXejpILW1Pebv8/edit)
