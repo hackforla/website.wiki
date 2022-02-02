@@ -11,37 +11,26 @@
 
 6. Review the [Project Terminology](Project-Terminology).
 
-7. Refer to resources and previous research while working on your task.
-
-[Resources](https://github.com/hackforla/website/wiki/Resources)
+7. Refer to resources and previous research documents while working on your task.
 
 Analytics
 - [Digital Marketing Overview](Digital-Marketing-Overview)
 - [Analytics Tools](Analytics-tools)
 - [Full Story](A-Quick-Overview-of-FullStory)
 
-Other useful links
+### Other useful links
 
 * [Creating github issues](https://docs.google.com/document/d/1wYWr7uJ7dZeBwAAgksP-50_GXtCBQIywiqq5F5wQA6U/edit)
 
 * [Recruiting and onboarding new volunteers](https://docs.google.com/document/d/1oQ62Gk4hOsp7XU6a5gHRwuA0w3S2fwABQVUVVQ0ZvEU/edit)
 
-### Research Documents
+# Research Documents
 
-### Persona Research
-
-[Volunteer Research](https://github.com/hackforla/website/wiki/Volunteer-Research)
-
-[Donor Research](https://github.com/hackforla/website/wiki/Donor-Research)
-
-Partners (Research not started)
-
-Advisors 
-
-
-### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
+### [User Persona Research](https://github.com/hackforla/website/wiki/Persona-Research)
 
 ### [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
+
+### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
 
 ### [Open Roles Page Research](https://github.com/hackforla/website/wiki/Open-Roles-Page-Research)
 
@@ -50,5 +39,3 @@ Advisors
 ### [General Website Research](https://github.com/hackforla/website/wiki/General-Website-Research)
 
 ### [Research Plans and Questions](https://github.com/hackforla/website/wiki/Research-Plans-and-Questions)
-
-
