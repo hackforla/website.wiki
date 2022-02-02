@@ -1,4 +1,19 @@
-[Impact page research planning guide](https://docs.google.com/document/d/1-rX6jkKYqrkeDvHVtSjAN2Wm2HdKx6rQb5zvmvg_Y6k/edit)
+**Research Date:** 
 
-[impact page methods table](https://docs.google.com/document/d/19a2aOiB7vQ79Vme20fzSZdbO9UzGOB65G3NZuXQLD6s/edit)
+January 2022 - Ongoing
+
+**Research Plan:**
+
+[Impact Page Research Planning Guide](https://docs.google.com/document/d/1-rX6jkKYqrkeDvHVtSjAN2Wm2HdKx6rQb5zvmvg_Y6k/edit)
+
+[Impact Page Methods Table](https://docs.google.com/document/d/19a2aOiB7vQ79Vme20fzSZdbO9UzGOB65G3NZuXQLD6s/edit)
+
+**Scripts:**
+
+**Interviews:**
+
+**Analysis/Synthesis:**
+
+**Presentation of Findings:**
+
 
