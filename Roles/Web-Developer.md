@@ -1,3 +1,5 @@
+# Getting Started
+
 1. Read the [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) and the notes on [security updates](Github-security-updates.md)
