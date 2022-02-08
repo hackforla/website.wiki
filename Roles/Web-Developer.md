@@ -6,9 +6,9 @@
 
 3. Read about [Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4) to familiarize yourself with our project management system.
 
-3. Read the [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
+3. Read [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
 
-4. Review the [Coding Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project backlog, in progress, etc.  
+4. Review the [Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project backlog, in progress, etc.  
 
 5. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
 
