@@ -4,6 +4,8 @@
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing)
 
+3. Read about [Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.p9enw78gu5qa) to familiarize yourself with our project management system.
+
 3. Read the [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
 
 4. Review the [Coding Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project backlog, in progress, etc.  
