@@ -6,9 +6,9 @@
   - Progressing through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue or another medium issue.
   - Reviewing at least 10 pull requests.
   - Working on one issue at a time and waiting until your pull request is merged before working on another issue.
-  - Attend at least one of the following meetings: 
+  - Attend at least one of the following weekly meetings: 
     - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
-    - All team meeting (UX, Development, Product), Sunday 10am PST  
+    - All team meeting (UX, Development, Product), Sunday 10am PST
 
 
 # Getting Started
