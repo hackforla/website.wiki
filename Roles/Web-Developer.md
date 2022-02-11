@@ -2,15 +2,17 @@
 
 - Our front end is HTML, SCSS, and JavaScript. Our back end and development operations use GitHub Actions and Google Apps Script.
 
-- This is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. Moreover, all developers go through the same process, which includes:
+- This is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. Moreover, all developers are expected to:
 
-  - Completing a pre-work developer checklist issue.
+  - Complete a pre-work developer checklist issue.
 
-  - Progressing through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue or another medium issue.
+  - Progress through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue or another medium issue.
 
-  - Reviewing at least 10 pull requests.
+  - Review at least 10 pull requests.
 
-  - Working on one issue at a time and waiting until your pull request is merged before working on another issue.
+  - Work on one issue at a time and wait until your pull request is merged before working on another issue.
+
+  - Require a time commitment of at least 6 hours per week.
 
   - Attend at least one of the following weekly meetings: 
     - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
