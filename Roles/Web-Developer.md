@@ -27,7 +27,7 @@
 
 6. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
 
-7. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up third-party tools for compliance testing.
+7. Read about [WCAG 2.0 accessibility standards](https://github.com/hackforla/website/issues/177) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
 
 8. Review the [Project Terminology](Project-Terminology).
 
@@ -38,3 +38,4 @@
 - https://github.com/hackforla/website/wiki/How-to-create-issues
 - https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels
 - https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA-Team
+- [W3C Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/)
