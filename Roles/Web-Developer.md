@@ -25,16 +25,17 @@
 
 6. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), which contains reusable components that might be necessary when you are implementing a feature on the website.
 
-6. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
+6. Read [How to Review Pull Requests](How-to-Review-Pull-Requests). 
 
-7. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
+7. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
 
-8. Review the [Project Terminology](Project-Terminology).
+8. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
 
-9. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
+9. Review the [Project Terminology](Project-Terminology).
+
+10. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
 
 # Other Helpful Resources
-- https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests
 - https://github.com/hackforla/website/wiki/How-to-create-issues
 - https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels
 - https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA-Team
