@@ -31,17 +31,17 @@
 
 5. Read [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
 
-6. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), which contains reusable components that might be necessary when you are implementing a feature on the website.
+6. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
 
-6. Read [How to Review Pull Requests](How-to-Review-Pull-Requests). 
+7. Read [How to Review Pull Requests](How-to-Review-Pull-Requests). 
 
-7. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
+8. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
 
-8. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
+9. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
 
-9. Review the [Project Terminology](Project-Terminology).
+10. Review the [Project Terminology](Project-Terminology).
 
-10. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
+11. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
 
 # Other Helpful Resources
 - [How to Create Issues](How-to-create-issues)
