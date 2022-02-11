@@ -36,7 +36,7 @@
 10. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
 
 # Other Helpful Resources
-- https://github.com/hackforla/website/wiki/How-to-create-issues
-- https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels
-- https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA-Team
+- [How to Create Issues](How-to-create-issues)
+- [How to Read and Interpret Labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
+- [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team)
 - [W3C Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/)
