@@ -2,6 +2,13 @@
 
 Started: June 2021
 
+#### Current Status
+- incomplete research plan
+- no research conducted
+
+### Outstanding task items
+- Create Issues to complete research plan and conduct research
+
 **Research Plan:**
 
 [Research Questions - Research plan](https://docs.google.com/document/d/1T_xwVgdl7KBOKODke92yRPR5Cu_A0TAWovE9jfYiFEU/edit)
