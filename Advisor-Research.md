@@ -1,6 +1,12 @@
 **Research Date:**
 
-January 2022 - Ongoing
+Started: January 2022
+
+#### Current Status
+- paused
+
+### Outstanding task items
+- finish research plan
 
 **Research Plan:**
 
