@@ -6,19 +6,19 @@
 
 ** If you decide to join our team, we expect all developers to do the following:**
 
-  - Require a time commitment of at least 6 hours per week.
+- Require a time commitment of at least 6 hours per week.
 
-  - Attend at least one of the following weekly meetings: 
-    - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
-    - All team weekly meeting (UX, Development, Product), Sundays 10am PST
+- Attend at least one of the following weekly meetings: 
+  - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
+  - All team weekly meeting (UX, Development, Product), Sundays 10am PST
 
-  - Complete a pre-work developer checklist issue.
+- Complete a pre-work developer checklist issue.
 
-  - Progress through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue.
+- Progress through issues with increasing complexity in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue. The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues.
 
-  - Review pull requests.
+- Review pull requests.
 
-  - Work on one issue at a time and wait until your pull request is merged before working on another issue.
+- Work on one issue at a time and wait until your pull request is merged before working on another issue.
 
 
 # Getting Started
