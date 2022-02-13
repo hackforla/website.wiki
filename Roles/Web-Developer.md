@@ -12,11 +12,11 @@
   - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
   - All team weekly meeting (UX, Development, Product), Sundays 10am PST
 
-- Complete a pre-work developer checklist issue.
+- Complete a pre-work developer checklist issue, which we will guide you through.
 
 - Progress through issues with increasing complexity in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue. The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues.
 
-- Review pull requests.
+- Review pull requests, which we will teach you how to do.
 
 - Work on one issue at a time and wait until your pull request is merged before working on another issue.
 
