@@ -21,7 +21,7 @@ provider-link:
 # Location in our GitHub repo
 image-url:
 # Alt text for the image
-alt:
+alt: ''
 ---
 ```
 
