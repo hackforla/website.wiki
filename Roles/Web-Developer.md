@@ -1,8 +1,8 @@
-# Prerequisite
+## Prerequisite
 
 Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
 
-# Information to Know Before Joining the Website Development Team
+## Information to Know Before Joining the Website Development Team
 
 - The Hack for LA Website Development Team is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. In addition, this means all developers new to the team go through the same process.
 
@@ -25,7 +25,7 @@ Join the Hack for LA organization. (There are no fees to join.) To join, follow 
 - Work on one issue at a time and wait until your pull request is merged before working on another issue.
 
 
-# Getting Started
+## Getting Started
 
 1. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing)
 
