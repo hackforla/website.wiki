@@ -2,6 +2,14 @@
 
 **Research Date:** April 2021 - July 2021
 
+#### Current Status
+- Some items from the action steps have not yet been turned into issues
+
+### Outstanding task items
+- Create Issues from action steps
+  - Make last item in issue to update spreadsheet
+- Add Issue numbers to spreadsheet
+
 **Research Plan:**
 
 [Homepage Redesign Research Plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
