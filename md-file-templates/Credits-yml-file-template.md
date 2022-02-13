@@ -9,21 +9,20 @@ Entries are placed in the [_data/internal/credits](https://github.com/hackforla/
 title: 
 # The url where you can get direct access to the image on the provider site
 title-link: 
-# the type of image - icon, photo, video, etc.
-content: 
-# the page it's used on
+# The type of content - image, video
+content-type: 
+# The page it's used on
 used-in: Guides
-# name of the artist
+# Name of the artist
 artist: 
-# name of the image database you found it on
+# Name of the image database you found it on
 provider: 
 # Please give the general site URL, not the link to the image
 provider-link: 
 # Location in our GitHub repo
-image-url: 
+image-url:
+# Alt text for the image
 alt:
-# apparently the same as content
-type: 
 ---
 ```
 
