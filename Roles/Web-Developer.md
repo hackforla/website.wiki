@@ -1,22 +1,24 @@
 # Information to Know Before Joining the Team
 
+- The Hack for LA Website Development Team is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. In addition, this means all developers new to the team go through the same process.
+
 - Our front end is HTML, SCSS, and JavaScript. Our back end and development operations use GitHub Actions and Google Apps Script.
 
-- This is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. Moreover, all developers are expected to:
-
-  - Complete a pre-work developer checklist issue.
-
-  - Progress through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue or another medium issue.
-
-  - Review at least 10 pull requests.
-
-  - Work on one issue at a time and wait until your pull request is merged before working on another issue.
+** If you decide to join our team, we expect all developers to do the following:**
 
   - Require a time commitment of at least 6 hours per week.
 
   - Attend at least one of the following weekly meetings: 
     - Developer (front-end/back-end) weekly team meeting, Tuesdays 7pm PST
     - All team weekly meeting (UX, Development, Product), Sundays 10am PST
+
+  - Complete a pre-work developer checklist issue.
+
+  - Progress through issues in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue.
+
+  - Review pull requests.
+
+  - Work on one issue at a time and wait until your pull request is merged before working on another issue.
 
 
 # Getting Started
