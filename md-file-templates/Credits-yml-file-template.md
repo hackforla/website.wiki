@@ -1,7 +1,6 @@
 Use this to describe the attribution/credit for any images used on the HfLA website.  
 Entries are placed in the [_data/internal/credits](https://github.com/hackforla/website/tree/gh-pages/_data/internal/credits) folder. Jekyll pulls them into the cards on the [Credits](https://www.hackforla.org/credits/) page.
 
-**The file needs to be revised once we figure out why there are two name values for (content and type) which seem the same**
 
 ```yaml
 ---
