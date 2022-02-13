@@ -4,7 +4,7 @@
 
 - Our front end is HTML, SCSS, and JavaScript. Our back end and development operations use GitHub Actions and Google Apps Script.
 
-** If you decide to join our team, we expect all developers to do the following:**
+**If you decide to join our team, we expect all developers to do the following:**
 
 - Require a time commitment of at least 6 hours per week.
 
