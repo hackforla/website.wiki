@@ -11,7 +11,7 @@ title-link:
 # The type of content - image, video
 content-type: 
 # The page it's used on
-used-in: Guides
+used-in: 
 # Name of the artist
 artist: 
 # Name of the image database you found it on
