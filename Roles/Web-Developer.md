@@ -1,4 +1,8 @@
-# Information to Know Before Joining the Team
+# Prerequisite
+
+Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
+
+# Information to Know Before Joining the Website Development Team
 
 - The Hack for LA Website Development Team is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. In addition, this means all developers new to the team go through the same process.
 
@@ -23,27 +27,25 @@
 
 # Getting Started
 
-1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
+1. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing)
 
-2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing)
+2. Read about [Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4) to familiarize yourself with our project management system.
 
-3. Read about [Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4) to familiarize yourself with our project management system.
+3. Review the [Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project board.  
 
-4. Review the [Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project board.  
+4. Read [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
 
-5. Read [How to Contribute to Hack for LA](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
+5. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
 
-6. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
+6. Read [How to Review Pull Requests](How-to-Review-Pull-Requests). 
 
-7. Read [How to Review Pull Requests](How-to-Review-Pull-Requests). 
+7. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
 
-8. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
+8. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
 
-9. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) and set up [third-party tools](WCAG-2.0-Compliance) for compliance testing.
+9. Review the [Project Terminology](Project-Terminology).
 
-10. Review the [Project Terminology](Project-Terminology).
-
-11. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
+10. Review the notes on [security updates](https://github.com/hackforla/website/wiki/Github-security-updates).
 
 # Other Helpful Resources
 - [How to Create Issues](How-to-create-issues)
