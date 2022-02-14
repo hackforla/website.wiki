@@ -25,4 +25,4 @@ alt: ''
 ---
 ```
 
-[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/trophy.yml) credit.md file - Note: This yml file contains the outdated fields `content` and `type`, which have changed. See this comment: https://github.com/hackforla/website/issues/2642#issuecomment-1038545344
+[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/trophy.yml) credit.md file - Note: This yml file contains the outdated fields `content` and `type`, which have changed. See this comment for the reason why: https://github.com/hackforla/website/issues/2642#issuecomment-1038545344
