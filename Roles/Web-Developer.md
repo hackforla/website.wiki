@@ -18,7 +18,14 @@ Join the Hack for LA organization. (There are no fees to join.) To join, follow 
 
 - Complete a pre-work developer checklist issue, which we will guide you through.
 
-- Progress through issues with increasing complexity in the following order: a good first issue, a good second issue, a small issue, a medium issue, and then a large issue. The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues.
+- Progress through issues with increasing complexity in the following order:
+  * Good first issue
+  * Good second issue
+  * Small 
+  * Medium 
+  * Large
+
+  The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues.
 
 - Review pull requests, which we will teach you how to do.
 
