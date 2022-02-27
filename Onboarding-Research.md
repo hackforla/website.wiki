@@ -1,8 +1,9 @@
-**Research Date:** February 2021
+# Onboarding Research
 
-**Research Plan:** none
+## Research Date
+February 2021
 
-#### Current Status
+### Current Status
 - Some items from the action steps have not yet been turned into issues
 - Last update on the spreadsheet was 2022-02-02
 
@@ -10,6 +11,9 @@
 - Create Issues from action steps
   - Make last item in issue to update spreadsheet
 - Add Issue numbers to spreadsheet
+
+### Research Plan
+none
 
 #### Scripts
 - [HfLA volunteer onboarding questions](https://docs.google.com/document/d/1OCzo9joL61fGjRNSHhOv8z22rkRVnfvQhq5k1EdlaAQ/edit)
@@ -20,9 +24,10 @@
 
 #### Analysis/Synthesis
 - [onboarding survey data](https://docs.google.com/spreadsheets/d/1zjEW6mm9uCZmcbkALEleEgNxiAs_e_AjEBODyplLG-E/edit#gid=0)
-- [action steps - HfLA onboarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
+
 
 #### Presentation of Findings
 - [Research Summary: Improving the onboarding process](https://docs.google.com/presentation/d/1P0ilYzzrF6aG_WRMPNfiAHU7x3n_n1p1mSvuSIxof-g/edit#slide=id.p)
 
-
+### Action Items spreadsheet
+- [action steps - HfLA onboarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
