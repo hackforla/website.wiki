@@ -8,7 +8,7 @@ Entries are placed in the [_data/internal/credits](https://github.com/hackforla/
 title: 
 # The url where you can get direct access to the image on the provider site
 title-link: 
-# The type of content - image or video
+# The type of content - image, audio, or video 
 content-type: 
 # The page it's used on
 used-in: 
@@ -25,4 +25,6 @@ alt: ''
 ---
 ```
 
-[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/trophy.yml) credit.md file - Note: This yml file contains the outdated fields `content` and `type`, which have changed. See this comment for the reason why: https://github.com/hackforla/website/issues/2642#issuecomment-1038545344
+[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/act.yml) credit.md file
+
+****
