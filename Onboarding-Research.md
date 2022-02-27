@@ -15,7 +15,7 @@ February 2021
 ### Assets
 
 #### Research Plan
-none
+- none
 
 #### Scripts
 - [HfLA volunteer onboarding questions](https://docs.google.com/document/d/1OCzo9joL61fGjRNSHhOv8z22rkRVnfvQhq5k1EdlaAQ/edit)
