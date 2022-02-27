@@ -31,5 +31,5 @@ February 2021
 #### Presentation of Findings
 - [Research Summary: Improving the onboarding process](https://docs.google.com/presentation/d/1P0ilYzzrF6aG_WRMPNfiAHU7x3n_n1p1mSvuSIxof-g/edit#slide=id.p)
 
-### Action Items spreadsheet
+#### Action Items spreadsheet
 - [action steps - HfLA onboarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
