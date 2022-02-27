@@ -190,6 +190,13 @@ When leaving a comment or requesting changes, you also have the option of commen
 
 Pull requests for the website project can be found here: https://github.com/hackforla/website/pulls! When you are picking a pull request, the labels can help you decide which request to review. If this is your first review, pick a <code>Good: First Issue</code> before moving into <code>Good: Second Issue</code>, <code>Medium</code>, and <code>Large</code>. That said, there is no wrong way to pick a pull request to review. The most important thing is to try your best!
 
+After picking a pull request to review and assigning yourself as a reviewer, add your review ETA and availability. Type this into the text field as a comment, then click the Comment button. The following is a sample comment to be added by a reviewer:
+```
+Review ETA: 6 PM 3/4/22
+Availability: 5-8 PM Monday
+```
+When you have added your review ETA and availability, continue to Step 0.
+
 <a name="Step0"/>
 
 ## Step 0: Is the pull request done with the correct branch?
