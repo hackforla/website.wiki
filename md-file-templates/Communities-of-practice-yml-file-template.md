@@ -48,7 +48,7 @@ recruiting-message:
 ---
 ```
 
-[Sample](https://github.com/hackforla/website/blob/gh-pages/_communities/data-science.md) CoP.md file for reference  
+[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/communities/data-science.yml) CoP yml file for reference  
 
 **Sample recruiting message:** 
 
