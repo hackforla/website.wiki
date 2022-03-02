@@ -1,7 +1,3 @@
-### Prerequisite
-
-Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
-
 ### Information to Know Before Joining the Website Development Team
 
 - The Hack for LA Website Development Team is a level 1 team, which means the team has a support structure in place for all developers on the team to learn best practices before moving on to a level 2 team. In addition, this means all developers new to the team go through the same process.
@@ -34,7 +30,9 @@ Join the Hack for LA organization. (There are no fees to join.) To join, follow 
 
 ### Getting Started
 
-1. Open a Pre-work Template - Developers issue.
+1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
+
+2. Open a Pre-work Template - Developers issue.
   - Click on this link: [Pre-work Template - Developers](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+Ready+for+Milestone&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
   - In the title where it says, "[replace brackets with your name]". Replace the text in the brackets with your name.
   - Click the "Submit new issue" button.
