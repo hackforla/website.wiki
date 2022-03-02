@@ -33,10 +33,10 @@
 1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
 
 2. Open a Pre-work Template - Developers issue.
-  - Click on this link: [Pre-work Template - Developers](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+Ready+for+Milestone&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
-  - In the title where it says, "[replace brackets with your name]". Replace the text in the brackets with your name.
-  - Click the "Submit new issue" button.
-  - Follow the directions in the checklist.
+  i. Click on this link: [Pre-work Template - Developers](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+Ready+for+Milestone&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
+  ii. In the title where it says, "[replace brackets with your name]". Replace the text in the brackets with your name.
+  iii. Click the "Submit new issue" button.
+  iv. Follow the directions in the checklist.
 
 2. Review the [Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project board.  
 
