@@ -14,7 +14,6 @@ image: /assets/images/projects/[project repo name + .jpg or .png]
 alt: 'description of the card image'
 # hero image should be 1500px wide x 700px high
 image-hero: /assets/images/projects/[project repo name + -hero + .jpg or .png]
-alt-hero: 'description of the hero image'
 leadership:
   - name: First Last
     role: Product Manager
