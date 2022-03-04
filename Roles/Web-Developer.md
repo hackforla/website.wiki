@@ -8,9 +8,10 @@
 
 - Require a time commitment of at least 6 hours per week.
 
-- Attend at least one of the following weekly meetings: 
-  - Developer (front-end/back-end) weekly team meeting, Tuesdays 7-8 pm Pacific Time
+- Attend at least one of the following weekly meetings:
   - All team weekly meeting (UX/UR, Development, Product), Sundays 10am-12 noon Pacific Time
+  - Developer (front-end/back-end) weekly team meeting, Tuesdays 7-8 pm Pacific Time
+  - (Optional) Developer Office Hours meeting, Thursdays 7-8pm Pacific Time
 
 - Complete a pre-work developer checklist issue, which we will guide you through.
 
@@ -21,7 +22,7 @@
   * Medium 
   * Large
 
-  The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues. Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on.
+  The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues. Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on. Exceptions may be made for working on more than one small issue, such as a medium issue being too difficult for you and you needing to learn something new by doing a small issue as a stepping stone to help your progress to a medium issue.
 
 - Review pull requests, which we will teach you how to do.
 
