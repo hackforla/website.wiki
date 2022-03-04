@@ -4,30 +4,31 @@
 
 - Our front end is HTML, SCSS, and JavaScript. Our back end and development operations use GitHub Actions and Google Apps Script.
 
-**Once you join our team, we expect all developers to do the following:**
-
 - Require a time commitment of at least 6 hours per week.
 
-- Attend at least one of the following weekly meetings:
+- Attend at least one of the following meetings each week:
   - All team weekly meeting (UX/UR, Development, Product), Sundays 10am-12 noon Pacific Time
   - Developer (front-end/back-end) weekly team meeting, Tuesdays 7-8 pm Pacific Time
   - (Optional) Developer Office Hours meeting, Thursdays 7-8pm Pacific Time
 
-- Complete a pre-work developer checklist issue, which we will guide you through.
+<details>
+  <summary><strong>(Optional reading) Once you join our team, we expect all developers to do the following:</strong></summary>
+  <ul>
+    <li>Complete a pre-work developer checklist issue, which we will guide you through.</li>
+    <li>Review pull requests, which we will teach you how to do.</li>
+    <li>Work on one issue at a time and wait until your pull request is merged before working on another issue.</li>
+    <li>Progress through issues with increasing complexity in the following order:</li>
+      <ul>
+        <li>Good first issue</li>
+        <li>Good second issue</li>
+        <li>Small</li> 
+        <li>Medium</li> 
+        <li>Large</li>
+      </ul>
+      The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues. Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on. Exceptions may be made for working on more than one small issue, such as a medium issue being too difficult for you and you needing to learn something new by doing a small issue as a stepping stone to help your progress to a medium issue.
+  </ul>
 
-- Progress through issues with increasing complexity in the following order:
-  * Good first issue
-  * Good second issue
-  * Small 
-  * Medium 
-  * Large
-
-  The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues. Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on. Exceptions may be made for working on more than one small issue, such as a medium issue being too difficult for you and you needing to learn something new by doing a small issue as a stepping stone to help your progress to a medium issue.
-
-- Review pull requests, which we will teach you how to do.
-
-- Work on one issue at a time and wait until your pull request is merged before working on another issue.
-
+</details>
 
 ### Getting Started
 
