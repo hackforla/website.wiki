@@ -12,7 +12,7 @@
   - (Optional) Developer Office Hours meeting, Thursdays 7-8pm Pacific Time
 
 <details>
-  <summary><strong>(Optional reading) Once you join our team, we expect all developers to do the following:</strong></summary>
+  <summary><strong>(Optional reading) Once you join our team, we expect all developers to do the following (click here to read more):</strong></summary>
   <ul>
     <li>Complete a pre-work developer checklist issue, which we will guide you through.</li>
     <li>Review pull requests, which we will teach you how to do.</li>
