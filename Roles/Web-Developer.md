@@ -11,24 +11,18 @@
   - Developer (front-end/back-end) weekly team meeting, Tuesdays 7-8 pm Pacific Time
   - (Optional) Developer Office Hours meeting, Thursdays 7-8pm Pacific Time
 
-<details>
-  <summary><strong>(Optional reading) Once you join our team, we expect all developers to do the following (click here to read more):</strong></summary>
-  <ul>
-    <li>Complete a pre-work developer checklist issue, which we will guide you through.</li>
-    <li>Review pull requests, which we will teach you how to do.</li>
-    <li>Work on one issue at a time and wait until your pull request is merged before working on another issue.</li>
-    <li>Progress through issues with increasing complexity in the following order:</li>
-      <ul>
-        <li>Good first issue</li>
-        <li>Good second issue</li>
-        <li>Small</li> 
-        <li>Medium</li> 
-        <li>Large</li>
-      </ul>
-      The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues. Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on. Exceptions may be made for working on more than one small issue, such as a medium issue being too difficult for you and you needing to learn something new by doing a small issue as a stepping stone to help your progress to a medium issue.
-  </ul>
+**Once you join our team, we expect all developers to do the following:**
+- Complete a pre-work developer checklist issue, which we will guide you through.
+- Review pull requests, which we will teach you how to do.
+- Work on one issue at a time and wait until your pull request is merged before working on another issue.
+- Progress through issues with increasing complexity in the following order:
+  - Good first issue
+  - Good second issue
+  - Small 
+  - Medium 
+  - Large
 
-</details>
+  The reason for this progression is the issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues. Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on. Exceptions may be made for working on more than one small issue, such as a medium issue being too difficult for you and you needing to learn something new by doing a small issue as a stepping stone to help your progress to a medium issue.
 
 ### Getting Started
 
