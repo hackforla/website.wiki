@@ -22,6 +22,10 @@
   * Making a new issue/Closing this issue once scope is achieved
 
 # Research Documents
+- [Completed Research](research-completed)
+- [In Progress Research](research-inprogress)
+- [Researching being audited](research-audits)
+- [WIKI Template for Research](research-wiki-template)
 
 ### [User Persona Research](https://github.com/hackforla/website/wiki/Persona-Research)
 
