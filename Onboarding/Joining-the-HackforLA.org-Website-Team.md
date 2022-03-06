@@ -31,6 +31,14 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 8. Review [How Hack for LA uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit).
 9. Add any questions as comments to the guide to improve onboarding experiences. 
 
+
+### Other useful links
+
+* [Creating github issues](https://docs.google.com/document/d/1wYWr7uJ7dZeBwAAgksP-50_GXtCBQIywiqq5F5wQA6U/edit)
+* [Recruiting and onboarding new volunteers](https://docs.google.com/document/d/1oQ62Gk4hOsp7XU6a5gHRwuA0w3S2fwABQVUVVQ0ZvEU/edit)
+* [Example of a good UX issue](https://github.com/hackforla/website/issues/2537)
+  * Updates 
+  * Making a new issue/Closing this issue once scope is achieved
 ***
 
 
