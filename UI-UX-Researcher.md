@@ -13,7 +13,9 @@
 
 7. Refer to resources and previous research documents while working on your task.
 
-
+8. Review [Example of a good UX issue](https://github.com/hackforla/website/issues/2537)
+  * Updates 
+  * Making a new issue/Closing this issue once scope is achieved
 
 # Research Documents
 - [Completed Research](research-completed)
