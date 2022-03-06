@@ -13,13 +13,7 @@
 
 7. Refer to resources and previous research documents while working on your task.
 
-### Other useful links
 
-* [Creating github issues](https://docs.google.com/document/d/1wYWr7uJ7dZeBwAAgksP-50_GXtCBQIywiqq5F5wQA6U/edit)
-* [Recruiting and onboarding new volunteers](https://docs.google.com/document/d/1oQ62Gk4hOsp7XU6a5gHRwuA0w3S2fwABQVUVVQ0ZvEU/edit)
-* [Example of a good UX issue](https://github.com/hackforla/website/issues/2537)
-  * Updates 
-  * Making a new issue/Closing this issue once scope is achieved
 
 # Research Documents
 - [Completed Research](research-completed)
