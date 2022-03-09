@@ -21,10 +21,11 @@
   - Small 
   - Medium 
   - Large
+ 
   The reasons for this progression are:
-   - The issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues.
-   - We are trying to teach you the team methodology through the issues themselves.
-   - It ensures you understand what we expect and the quality of contributions.
+    - The issues start out as being prescriptive and become less so as you gain more experience by working through increasingly complex issues.
+    - We are trying to teach you the team methodology through the issues themselves.
+    - It ensures you understand what we expect and the quality of contributions.
 - Also, please only do one good first issue, one good second issue, and one small issue. This will ensure we have enough good first, good second, and small issues for newer developers to work on. Exceptions may be made for working on more than one small issue, such as a medium issue being too difficult for you and you needing to learn something new by doing a small issue as a stepping stone to help you progress to a medium issue.
 
 ### Getting Started
