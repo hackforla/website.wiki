@@ -30,7 +30,7 @@ It was decided to close this issue due to it requiring a advanced skill set and 
 ### Getting project updates from PM
 #### Issue 
 #[2450](https://github.com/hackforla/website/issues/2450)
-#[2473]((https://github.com/hackforla/website/issues/2473)
+#[2473](https://github.com/hackforla/website/issues/2473)
 
 #### Problem Statement
 We need a way to make it easy to get info from projects for the project pages
