@@ -42,7 +42,11 @@ In 2020 and 2021, COVID-19 "Safer at Home" policies created urgency to move all 
 * Toolkit Page - Guides on how to set up github 2fa, create issues etc. Useful for new users 
 * Creation and integration of an onboarding video
 * Creation of an analytics dashboard to display and analyze survey data
-
+* Updated Project Page - to help members see what teams are active and where they can help out
+* Getting Started Page - New user onboarding. This is useful for new members and getting them up to speed.
+* Project Team Meetings page - to help members quickly check and attend meetings for projects and groups of interest
+* Site Map - to provide visitors with an overview of the site
+* Communities of Practice
 
 *Site Upgrades*
 * Redesign of mobile version of site
@@ -64,14 +68,15 @@ In 2020 and 2021, COVID-19 "Safer at Home" policies created urgency to move all 
 ### Planned additions to the HfLA website
 * Civic Engagement Page - project details, how to help, important members and tools
 * Impact Page - to showcase the impact of our projects to potential partners and new volunteers and demonstrate how their work can make a difference.
-* Getting Started Page - New user onboarding. This is useful for new members and getting them up to speed.
-* Organizational Metrics Page - to help us analyze where and what our members are doing and how we can help them better
-* Updated Project Page - to help members see what teams are active and where they can help out
 * Project Verticals Page - to help members and partners learn about projects based on their interests and desired impacts, including political, social, and civic impacts.
-* Project Team Meetings page - to help members quickly check and attend meetings for projects and groups of interest
 * Roles- All available roles users can volunteer for and help out 
-* Site Map - to provide visitors with an overview of the site
 
+
+### Pages about to launch
+* Organizational Metrics Page - to help us analyze where and what our members are doing and how we can help them better
+* New Homepage
+* About Page
+* Program Areas Pages
 
 ### Future plans
 
