@@ -25,3 +25,17 @@ Using REST API to download job logs seemed to be the most promising avenue altho
 #### Feasibility Determination
 It was decided to close this issue due to it requiring a advanced skill set and needing a large amount of time while providing little perceived benefit as a result.
 
+---
+
+### Getting project updates from PM
+#### Issue 
+#[2450](https://github.com/hackforla/website/issues/2450)
+
+#### Problem Statement
+We need a way to make it easy to get info from projects for the project pages
+
+#### Potential Solution
+A differently formatted issue
+
+#### Feasibility Determination
+This will not help with the confusion that PMs have.  In fact, it may create more.
