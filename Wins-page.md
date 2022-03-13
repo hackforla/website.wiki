@@ -11,4 +11,6 @@
       * If acceptable, mark true for show on website
       * If exceptional, mark true for showing on about page
       * If not acceptable, mark false for show on website
+* GitHub Actions checks spreadsheet daily and updates which rows should appear on website.
+* Next day win appears on website if approved
 
