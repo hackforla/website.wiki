@@ -2,8 +2,6 @@
 
 2. Review the [Project Terminology](Project-Terminology).
 
-3. Review the [Kan Ban for Success](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#)
-
 
 For Design Lead
 
