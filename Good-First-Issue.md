@@ -23,13 +23,6 @@ If you are finished with one of the 4 Action Items and you are not going to do t
 - [ ] Move this issue from the ‘In progress’ to the ‘Prioritized Backlog’(see animated GIF below) 
 - [ ] Unassign yourself from this issue (see animated GIF below) 
 
-### Resources/Instructions
-* [Interview Data Sheet](https://docs.google.com/spreadsheets/d/1mF44ml3Y8Rp7u0uyzfYrG_KF4mtqmTRVqDYEkaqqT9E/edit#gid=1033510366)
-* [Transcription Verification Instructions](https://docs.google.com/document/d/1mmwozE1kpQCG3O6eSEO1BSyHeSbX7xeT9pYZZBEl98o/edit#)
-* [Data Organization Instructions](https://docs.google.com/document/d/1vJqDQ8Th8kSgisSSiMzDpRHTIWI3ILCX4eOTgMwRdoY/edit)
-* [Coding Instructions](https://docs.google.com/document/u/0/d/10am6Ki0gJKzITt2kcjMsR233oC_9WJneKnFimFc8Mao/edit)
-* [Tagging Instructions](https://docs.google.com/document/d/1soNmLMyVspkgz2MMD5DuF_WVBBmnFLFgCPNZDjxjDWI/edit#)
-
 #### Assign & Unassign yourself to this issue
 ![Assign & Unassign](http://g.recordit.co/MkwqNlnWWO.gif)
 
