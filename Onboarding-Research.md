@@ -33,3 +33,12 @@ February 2021
 
 #### Action Items spreadsheet
 - [action steps - HfLA onboarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
+
+---
+# Research Documents
+- [Completed Research](research-completed)
+- [In Progress Research](research-inprogress)
+- [Research being audited](research-audits) - this is the section this page is currently in
+- [Research not yet started](research-not-started)
+- [WIKI Template for Research](research-wiki-template)
+
