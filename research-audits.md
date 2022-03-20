@@ -7,10 +7,6 @@ once research audit is finished, it moves to either the
 
 Contains research documents pertaining to creating user personas for volunteers, donors, partners and advisors.
 
-### [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
-
-Contains data, analysis and recommendations for next steps on improving the onboarding process.
-
 ### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
 
 Contains data, analysis and recommendations for next steps on improving the website homepage.
