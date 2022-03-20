@@ -8,7 +8,7 @@ February 2021
 - Last update on the spreadsheet was 2022-02-02
 
 ### Outstanding task items
-- Create Issues from action steps
+- Create Issues from action steps using this issue https://github.com/hackforla/website/issues/2974
   - Make last item in issue to update spreadsheet
 - Add Issue numbers to spreadsheet
 
