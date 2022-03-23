@@ -12,6 +12,9 @@ February 2021
   - Make last item in issue to update spreadsheet
 - Add Issue numbers to spreadsheet
 
+### Ongoing work being done by Research
+- Zoom Onboarding Experience Surveys [#3003](https://github.com/hackforla/website/issues/3003)
+
 ### Assets
 
 #### Research Plan
