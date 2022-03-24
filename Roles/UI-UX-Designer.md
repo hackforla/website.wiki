@@ -5,7 +5,7 @@
 2. Review the [Project Terminology](Project-Terminology).
 
 ### Major Initiatives
-- Fixing the Design system
+- [Fixing the Design system](Design-System-Work)
 
 ### For Design Lead
 - Use this [Design lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
