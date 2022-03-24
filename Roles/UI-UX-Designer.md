@@ -28,6 +28,6 @@ After the new site launches with improvements and pages in January we will then 
 
 --- 
 Related Links
-[UI/UX Research](UI-UX-Researcher)
-[Product Management](https://github.com/hackforla/website/wiki/Product-Manager-and-Owner), see Growth Strategy
+* [UI/UX Research](UI-UX-Researcher)
+* [Product Management](https://github.com/hackforla/website/wiki/Product-Manager-and-Owner), see Growth Strategy
 
