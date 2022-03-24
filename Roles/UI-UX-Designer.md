@@ -16,6 +16,7 @@ After the new site launches with improvements and pages in January we will then 
 
 ### Major Design Team Initiatives
 - [Fixing the Design system](Design-System-Work)
+- [Increasing accessibility of site through alt text changes](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+design%22+alt#column-7198227)
 
 ### For Design Lead
 - Use this [Design lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
