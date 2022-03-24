@@ -14,10 +14,13 @@ We are at the end of the Hack for LA Home page relaunch. We are making sure all 
 After the new site launches with improvements and pages in January we will then be able to greatly start improving the user experience for all user demographics.
 
 
-
-
-### Major Initiatives
+### Major Design Team Initiatives
 - [Fixing the Design system](Design-System-Work)
 
 ### For Design Lead
 - Use this [Design lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
+
+--- 
+Related Links
+[UI/UX Research]()
+
