@@ -16,6 +16,7 @@ After the new site launches with improvements and pages in January we will then 
 ### Major Design Team Initiatives
 - [Fixing the Design system](Design-System-Work)
 - [Increasing accessibility of site through alt text changes](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+design%22+alt#column-7198227)
+- [Redesign Toolkit](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3A%22role%3A+design%22+label%3A%22P-Feature%3A+Toolkit%22)
 
 ### Tools for designers
 - [Hackforla.org Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=2009%3A26149)
