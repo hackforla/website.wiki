@@ -18,7 +18,7 @@ After the new site launches with improvements and pages in January we will then 
 - [Increasing accessibility of site through alt text changes](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+design%22+alt#column-7198227)
 
 ### Tools for designers
-- [Hackforla.org Figma]()
+- [Hackforla.org Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=2009%3A26149)
 - Personas
   - Currently, the research team is auditing the existing Personas work that has been done.  All information about it can be found at their [Persona-Research Page](https://github.com/hackforla/website/wiki/Persona-Research)
 
