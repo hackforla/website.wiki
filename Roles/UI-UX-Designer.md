@@ -3,6 +3,10 @@
 ## Team members
 1. Get started working on your first issue by going to this link [New Issue](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+role%3A+design&template=pre-work-template---design.md&title=Pre-work+Checklist%3A+Designer%3A+%5Breplace+brackets+with+your+name%5D) and adding your name and submit new issue
 2. Review the [Project Terminology](Project-Terminology).
+3. Meeting times for Designers
+   - Thursday at 12:30 PM PST (Design Lead/PM)
+   - _________________ (Team meeting)
+   - Sunday at 10am PST (All Team meeting)
 
 ### Overall Design Team goals
 Improve the website and user flows of Donors, Partners, and Volunteers, to make their tasks easier, more intuitive and enjoyable.  At the same time we need to have content that educates and gets all user demographics excited about what Hack for LA has to offer.
