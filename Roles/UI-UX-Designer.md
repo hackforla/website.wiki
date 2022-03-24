@@ -13,13 +13,17 @@ We are at the end of the Hack for LA Home page relaunch. We are making sure all 
 ### Future Direction
 After the new site launches with improvements and pages in January we will then be able to greatly start improving the user experience for all user demographics.
 
-
 ### Major Design Team Initiatives
 - [Fixing the Design system](Design-System-Work)
 - [Increasing accessibility of site through alt text changes](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+design%22+alt#column-7198227)
 
+### Tools for designers
+- [Hackforla.org Figma]()
+- Personas
+  - Currently, the research team is auditing the existing Personas work that has been done.  All information about it can be found at their [Persona-Research Page](https://github.com/hackforla/website/wiki/Persona-Research)
+
 ### For Design Lead
-- Use this [Design lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
+- Use this [Design Lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
 
 --- 
 Related Links
