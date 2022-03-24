@@ -13,3 +13,7 @@ Each of the resources below can be considered a work-in-progress. These resource
 6. Review the [Project Management Board](https://github.com/hackforla/website/projects/7) and identify an actionable backlog item.
 
 7. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
+
+---
+### Documents for Product Managers
+- [Product Growth Strategy](https://docs.google.com/document/d/1kKcRSo3vPPkHCpjvR75j8D_GMOHpYkENvSlEMra8hN8/edit#)
