@@ -1,4 +1,4 @@
-Use this to describe the attribution/credit for any images used on the HfLA website.  
+Use this to describe the attribution/credit for any images used on the HfLA website that would go under the Iconography and Imagery section of the [Credits page](https://www.hackforla.org/credits/).  
 Entries are placed in the [_data/internal/credits](https://github.com/hackforla/website/tree/gh-pages/_data/internal/credits) folder. Jekyll pulls them into the cards on the [Credits](https://www.hackforla.org/credits/) page.
 
 
@@ -25,6 +25,6 @@ alt: ''
 ---
 ```
 
-[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/act.yml) credit.md file
+[Sample](https://github.com/hackforla/website/blob/gh-pages/_data/internal/credits/act.yml) credit.yml file
 
 ****
