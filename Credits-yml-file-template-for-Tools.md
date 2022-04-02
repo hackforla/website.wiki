@@ -10,8 +10,6 @@ tool-provider:
 provider-link:
 # Location in our GitHub repo of the logo
 logo-url:
-# The type of content the logo is - image, audio, or video. If it is a visual logo, then it is an image. 
-content-type: image
 # The area it is used in - Research, Development, Design, Product Management, etc
 used-in: 
 # A list of the project team(s) using the tool
