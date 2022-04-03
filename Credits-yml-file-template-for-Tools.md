@@ -4,8 +4,8 @@ Entries are placed in the [_data/internal/credits](https://github.com/hackforla/
 
 ```yaml
 ---
-# The name of the tool
-tool:
+# The company, organization, or individual providing the tool
+tool-provider:
 # Please give the general site URL for the tool provider
 provider-link:
 # Location in our GitHub repo of the tool's logo
