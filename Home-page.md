@@ -1,6 +1,6 @@
 * Home page
-  * Submit your Pitch (functions)
-  * List of projects (section with filter)
+  * Submit your Pitch (function)
+  * List and Links to project homepages (section with filter)
   * Press (section)
   * Volunteer (section)
   * Get In Touch (section)
