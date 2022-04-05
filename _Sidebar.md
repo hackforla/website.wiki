@@ -28,6 +28,8 @@
 + **[Standardized Components](Standardized-Components)**
 + **[Project File Layout Guide](Guide-to-the-Project-Layout-File)**
 + **[Hack for LA's GitHub Actions](Hack-for-LA's-GitHub-Actions)**
++ **[Pages on the Hack for LA website](Pages-on-Hack-for-LA-website)**
+
 
 </details>
 
