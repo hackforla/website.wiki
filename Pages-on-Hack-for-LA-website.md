@@ -1,8 +1,8 @@
 * [Home page](Home-page)
 * [About Us](About-Us-page)
 * Projects
-
-  * Project pages (many)
+  * Submit your Pitch (function)
+  * List and Links to project homepages (section with filter)
 * Our Wins
 * Press
 ### Join Us
