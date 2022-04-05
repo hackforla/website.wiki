@@ -1,10 +1,7 @@
-* Home page
-
-
-# Name of page
+## Home page
 
 ### Purpose of page
-* 
+* The first page people see when they come to HackforLA.org.  It should convey what we are about at a glance.
 
 ### Technical details
 * URL: https://www.hackforla.org/
