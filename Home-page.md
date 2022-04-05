@@ -9,6 +9,7 @@
   * [pages/index.html](https://github.com/hackforla/website/blob/gh-pages/pages/index.html)
 * Wiki Architecture references
   * [Pages](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture#pages)
+  * [Projects](https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture#projects)
 * Figma pages 
   * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
   * [In Development](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=9477%3A88938)
