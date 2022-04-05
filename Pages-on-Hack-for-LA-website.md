@@ -45,3 +45,6 @@
 ### Page screenshot (current version)
 - Date Updated: 2022-__-__
 ```
+
+### Place to store Images to insert into wiki
+- https://github.com/hackforla/website/issues/525
