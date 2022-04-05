@@ -8,8 +8,5 @@
 * [Events](Events-page)
 * [Join Us](Join-Us-page)
 * [Toolkit](Toolkit-page)
-  * Guides
-  * External Resources
-
-* Credits
-* Sitemap
+* [Credits](Credits-page)
+* [Sitemap](Sitemap-page)
