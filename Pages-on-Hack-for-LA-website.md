@@ -1,10 +1,4 @@
-* Home page
-  * Submit your Pitch (functions)
-  * List of projects (section with filter)
-  * Press (section)
-  * Volunteer (section)
-  * Get In Touch (section)
-  * Sponsors (sections)
+* [Home page](Home-page)
 * About Us
   * Letter from the ED
   * Hack for LA Platform
