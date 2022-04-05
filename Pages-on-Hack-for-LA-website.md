@@ -30,6 +30,9 @@
 * Figma pages:
 * Issues: 
 
+### Content (sections and features)
+
+
 ### Something
 *
 ```
