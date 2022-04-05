@@ -20,7 +20,7 @@
 * Letter from the ED (has not yet been written)
 * Hack for LA Platform
 * Sustainability
-* Accomplishments
+* Accomplishments (being updated by development)
 * Metrics
 * Partners
 * Make a Donation
