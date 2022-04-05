@@ -1,17 +1,6 @@
 * [Home page](Home-page)
-* About Us
-  * Letter from the ED
-  * Hack for LA Platform
-  * Sustainability
-  * Accomplishments
-  * Metrics
-  * Partners
-  * Make a Donation
-  * Sponsors
-  * News
-  * Program Areas
-
-  * Projects
+* [About Us](About-Us-page)
+* Projects
 
   * Project pages (many)
 * Our Wins
