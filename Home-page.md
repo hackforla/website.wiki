@@ -15,9 +15,13 @@
   * [On Project Board](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22p-feature%3A+home+page%22)
 
 ### Content
-  * Submit your Pitch (function)
-  * List and Links to project homepages (section with filter)
-  * Press (section)
-  * Volunteer (section)
-  * Get In Touch (section)
-  * Sponsors (sections)
+* Submit your Pitch (function)
+* List and Links to project homepages (section with filter)
+* Press (section)
+* Volunteer (section)
+* Get In Touch (section)
+* Sponsors (sections)
+
+### Page screenshot (current version)
+- Date Updated: 2022-04-05
+![screencapture-hackforla-org-2022-04-05-12_15_42](https://user-images.githubusercontent.com/37763229/161832703-c1bd974b-29fc-4231-91c9-8e33982fa5bd.png)
