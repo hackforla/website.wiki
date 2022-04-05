@@ -31,3 +31,4 @@
 
 ### Page screenshot (current version)
 - Date Updated: 2022-04-05
+![screencapture-hackforla-org-about-2022-04-05-14_51_50](https://user-images.githubusercontent.com/37763229/161855857-c597fb9e-c5df-417d-a6a4-8d635f47db39.png)
