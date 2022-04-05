@@ -27,6 +27,7 @@
 ### Technical details
 * URL: https://www.hackforla.org/
 * GitHub location: [pages/credits.html](https://github.com/hackforla/website/blob/gh-pages/)
+* Figma pages:
 
 ### Something
 *
