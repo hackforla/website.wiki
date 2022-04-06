@@ -11,7 +11,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 | UI/UX                                     | 5 PM Thursday    | 12 AM Friday      | 6 PM Thursday    | 8 PM Thursday     | [Google](https://meet.google.com/bsf-njfy-dbb)           |
 | UI/UX, Product Management                 | 12:15 PM Tuesday | 8:15 PM Tuesday   | 1:15 PM Tuesday  | 3:15 PM Tuesday   | [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)            |
 | Developers - Frontend                     | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85991861240?pwd=bjJPSVpsY21JY1VUbGx0UVZySGRtdz09)            |
-| Developers - Backend                      | 7 PM Thursday | 3 AM Wednesday | 8 PM Thursday | 10 PM Thursday | [Zoom](https://us02web.zoom.us/j/85991861240?pwd=bjJPSVpsY21JY1VUbGx0UVZySGRtdz09)            |
+| Developers - Office Hours                 | 7 PM Thursday | 3 AM Wednesday | 8 PM Thursday | 10 PM Thursday | [Zoom](https://us02web.zoom.us/j/85991861240?pwd=bjJPSVpsY21JY1VUbGx0UVZySGRtdz09)            |
 | Developers, UI/UX, Product Management     | 10 AM Sunday     | 6 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [Zoom](https://zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)             |
 | Developers, Product Management (Optional) | 7 PM Tuesday     | 3 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85991861240?pwd=bjJPSVpsY21JY1VUbGx0UVZySGRtdz09)             |
 | Product Management                        | 12 PM Wednesday  | 8 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)             |
