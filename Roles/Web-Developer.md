@@ -30,24 +30,15 @@
 
 ### Getting Started
 
-1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps in our [Getting Started page](https://www.hackforla.org/getting-started).
+1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps on our [Getting Started page](https://www.hackforla.org/getting-started).
 
-2. Open a Pre-work Template - Developers issue.
+2. Read and follow the steps in [Joining the HackforLA.org Website Team](https://github.com/hackforla/website/wiki/Joining-the-HackforLA.org-Website-Team).
+
+3. Open a "Pre-work Template - Developers" issue.
   * Click on this link: [Pre-work Template - Developers](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+Ready+for+Milestone&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
   * In the title where it says, "[replace brackets with your name]". Replace the text in the brackets with your name.
   * Click the "Submit new issue" button.
   * Follow the directions in the checklist.
-
-3. Review the [Project Board](https://github.com/hackforla/website/projects/7) to familiarize yourself with the whole project board.  
-
-4. Read [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) and set up your development environment.
-
-5. Be familiar with the [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
-
-6. Read [How to Review Pull Requests](How-to-Review-Pull-Requests). 
-
-6. Read through [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture).
-
 
 ### Resources
 Helpful links in our GitHub repo | Other useful links
