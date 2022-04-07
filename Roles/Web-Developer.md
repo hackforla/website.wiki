@@ -37,7 +37,7 @@ Helpful links in our GitHub repo | Other useful links
 - [How to Create Issues](How-to-create-issues)
 - [How to Read and Interpret Labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
 
-Information
+**References**
 - [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes along with some design guidance that might be necessary when you are implementing a feature on the website.
 
 **Meeting Agenda & Notes**
