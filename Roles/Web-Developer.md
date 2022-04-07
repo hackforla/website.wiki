@@ -34,7 +34,9 @@
 
 2. Read and follow the steps in [Joining the HackforLA.org Website Team](https://github.com/hackforla/website/wiki/Joining-the-HackforLA.org-Website-Team).
 
-3. Open a "Pre-work Template - Developers" issue.
+3. Read [Hack for LA Contributor expectations](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md#21-hack-for-la-contributor-expectations) and make sure you understand the expectations.
+
+4. Open a "Pre-work Template - Developers" issue.
   * Click on this link: [Pre-work Template - Developers](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+Ready+for+Milestone&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
   * In the title where it says, "[replace brackets with your name]". Replace the text in the brackets with your name.
   * Click the "Submit new issue" button.
