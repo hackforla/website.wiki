@@ -25,7 +25,7 @@ Helpful links in our GitHub repo | Other useful links
 [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology) | 
 [Project Board](https://github.com/hackforla/website/projects/7) |
 [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) |
-[Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
+[Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes along with some design guidance that might be necessary when you are implementing a feature on the website.
 [How to Review Pull Requests](How-to-Review-Pull-Requests)
 [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 
@@ -36,6 +36,7 @@ Helpful links in our GitHub repo | Other useful links
 - [How to Review Pull Requests](How-to-Review-Pull-Requests)
 - [How to Create Issues](How-to-create-issues)
 - [How to Read and Interpret Labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
+- [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes along with some design guidance that might be necessary when you are implementing a feature on the website.
 
 **Meeting Agenda & Notes**
 - [Tuesday Dev Meeting](https://github.com/hackforla/website/issues/2010)
@@ -43,7 +44,6 @@ Helpful links in our GitHub repo | Other useful links
 
 **Tools**
 - [Figma - Hack for LA](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website)
-  - [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
 - [Google Drive - Hack for LA website team](https://drive.google.com/drive/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT?usp=sharing)
 
 ----> Still editing
