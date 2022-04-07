@@ -3,7 +3,7 @@
 ## Creating an Alt Attribute Review
 1. Make a copy of the tab [Template [Page Name] - Status](https://docs.google.com/spreadsheets/d/1abMlPOX88zHTV29E4BFxAYwahCxgJN28Mn95cXr8jak/edit#gid=129703697)
 2. With the copied tab replace [Page Name] with the page you are reviewing and [Status] with "Audit in Progress". Don't forget to remove brackets "[ ]"
-3. Add a link to the page you're working on to the Resources/Instructions section of this issue at the bottom where it says "Google sheet Tab for your page".
+3. Add a link to the page you're working on to the Resources/Instructions section of the issue at the bottom where it says "Google sheet Tab for your page".
 4. For each image on the page identify if the alt text needs to be changed, or not, using the recourses below, and fill out the google sheet.
 
 ## Alt Attribute Review Section
@@ -12,9 +12,9 @@
 
 ![image](https://user-images.githubusercontent.com/100561599/162118926-c03fcdb5-9512-4836-af01-bb85b6516111.png)
 ![image](https://user-images.githubusercontent.com/100561599/162119068-04905cf6-e968-4989-9ef7-e72190af1d14.png)
-* Change (Y / N): Decide if the alt text needs to be changed
+* Change (Y / N) : Decide if the alt text needs to be changed
 * Reason for changing / not changing
-* Change to?: Write the correct alt text
+* Change to? : Write the correct alt text
 * Location in the code	
 * Webpage: Put the website from where the alt text came from
 
