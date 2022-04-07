@@ -37,7 +37,7 @@ Helpful links in our GitHub repo | Other useful links
 - [How to Create Issues](How-to-create-issues)
 - [How to Read and Interpret Labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
 
-**Meeting Agendas & Notes**
+**Meeting Agenda & Notes**
 - [Tuesday Dev Meeting](https://github.com/hackforla/website/issues/2010)
 - [Sunday All Team Meeting](https://github.com/hackforla/website/issues/2027)
 
