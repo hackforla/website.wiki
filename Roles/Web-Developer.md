@@ -31,22 +31,30 @@ Helpful links in our GitHub repo | Other useful links
 
 ### Resources
 **Guides**
-- [How to Kanban for Successful Open Source Projects](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4) - Read about our project management system. 
+- [How to Kanban for Successful Open Source Projects](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4), where you can read about our project management system. 
 - [How to Review Pull Requests](How-to-Review-Pull-Requests)
 - [How to Create Issues](How-to-create-issues)
 - [How to Read and Interpret Labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
 
 **Meeting Agendas & Notes**
+- [Agenda / Notes - Dev Team Tuesday meeting](https://github.com/hackforla/website/issues/2010
+- [Agenda / Notes - All Team meeting](https://github.com/hackforla/website/issues/2027)
+
+**Tools**
+- [Figma - Hack for LA](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website)
+  - [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
+
+
 ----> Still editing
 [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team) | [W3C Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/)
-[GitHub Project Board Prioritized Backlog highlighted and sorted by Front End](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22) | [Figma - Hack for LA](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website)
+[GitHub Project Board Prioritized Backlog highlighted and sorted by Front End](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22) | 
 [GitHub Project Board Prioritized Backlog highlighted and sorted by Back End/DevOps](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22) | [Google Drive - Hack for LA website team](https://drive.google.com/drive/folders/1p76K0FgfiAWeIIEyoyJ_Iik8FVj8cBjT?usp=sharing)
-[Agenda / Notes - Dev Team Tuesday meeting](https://github.com/hackforla/website/issues/2010) | [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) 
-[Agenda / Notes - All Team meeting](https://github.com/hackforla/website/issues/2027) | 
+) | [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a) 
+ | 
 [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology) | 
 [Project Board](https://github.com/hackforla/website/projects/7) |
 [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) |
-[Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes that might be necessary when you are implementing a feature on the website.
+
 [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 
 
