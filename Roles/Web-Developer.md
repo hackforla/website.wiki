@@ -61,5 +61,15 @@ Helpful links in our GitHub repo | Other useful links
 
 **Project Board**
 - [Project Board](https://github.com/hackforla/website/projects/7)
-- [GitHub Project Board Prioritized Backlog highlighted and sorted by Front End](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22)
-- [GitHub Project Board Prioritized Backlog highlighted and sorted by Back End/DevOps](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22)
+- Front End Issues in Prioritized Backlog Column
+  - [Front End, Good First Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22good+first+issue%22#column-7198257). 
+  - [Front End, Good Second Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+good+second+issue%22#column-7198257)
+  - [Front End, Small](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22size%3A+small%22+label%3A%22role%3A+front+end%22#column-7198257)
+  - [Front End, Medium](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+medium%22#column-7198257)
+  - [Front End, Large](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+large%22#column-7198257)
+- Back End/DevOps in Prioritized Backlog Column
+  - [Back End/DevOps, Good First Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22+label%3A%22good+first+issue%22#column-7198257)
+  - [Back End/DevOps, Good Second Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22size%3A+good+second+issue%22+label%3A%22role%3A+back+end%2Fdevops%22#column-7198257)
+  - [Back End/DevOps, Small](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22+label%3A%22size%3A+small%22#column-7198257)
+  - [Back End/DevOps, Medium](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%22+label%3A%22size%3A+medium%22#column-7198257)
+  - [Back End/DevOps, Large](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22+label%3A%22size%3A+large%22#column-7198257)
