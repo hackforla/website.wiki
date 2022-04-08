@@ -37,15 +37,15 @@ Helpful links in our GitHub repo | Other useful links
 **Guides**
 - [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md)
 - [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team)
-- [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) 
+- [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) --> Did this get moved? I don't have access.
 - [How to Kanban for Successful Open Source Projects](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4), where you can read about our project management system. 
 - [How to Review Pull Requests](How-to-Review-Pull-Requests)
 - [How to Create Issues](How-to-create-issues)
 - [How to Read and Interpret Labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
+- [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes along with some guidance that might be necessary when you are implementing a feature on the website.
+- [Standardized Components](https://github.com/hackforla/website/wiki/Standardized-Components), where you can learn about about how reusable components work on our website.
+- [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 - [Project Terminology](https://github.com/hackforla/website/wiki/Project-Terminology)
-
-**References**
-- [Design System in Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3), where you can see reusable components and their classes along with some design guidance that might be necessary when you are implementing a feature on the website.
 
 **Meeting Agenda & Notes**
 - [Tuesday Dev Meeting](https://github.com/hackforla/website/issues/2010)
@@ -59,16 +59,7 @@ Helpful links in our GitHub repo | Other useful links
 - [W3C Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/)
 - [WCAG 2.0 Compliance Tools](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance-Tools) 
 
-****
-[GitHub Project Board Prioritized Backlog highlighted and sorted by Front End](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22) | 
-[GitHub Project Board Prioritized Backlog highlighted and sorted by Back End/DevOps](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22) | 
-) | 
- | 
- | 
-[Project Board](https://github.com/hackforla/website/projects/7) |
- |
-
-[Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
-
-
- | 
+**Project Board**
+- [Project Board](https://github.com/hackforla/website/projects/7)
+- [GitHub Project Board Prioritized Backlog highlighted and sorted by Front End](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22)
+- [GitHub Project Board Prioritized Backlog highlighted and sorted by Back End/DevOps](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+back+end%2Fdevops%22)
