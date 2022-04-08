@@ -18,7 +18,7 @@
 **Guides**
 - [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md)
 - [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team)
-- [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) --> Did this get moved? I don't have access.
+- [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing)
 - [How to Kanban for Successful Open Source Projects](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit#heading=h.nl3p4nf4eqb4), where you can read about our project management system. 
 - [How to Review Pull Requests](How-to-Review-Pull-Requests)
 - [How to Create Issues](How-to-create-issues)
