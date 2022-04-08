@@ -62,7 +62,7 @@ Helpful links in our GitHub repo | Other useful links
 **Project Board**
 - [Project Board](https://github.com/hackforla/website/projects/7)
 - Front End Issues in Prioritized Backlog Column
-  - [Front End, Good First Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22good+first+issue%22#column-7198257). 
+  - [Front End, Good First Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22good+first+issue%22#column-7198257)
   - [Front End, Good Second Issue](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+good+second+issue%22#column-7198257)
   - [Front End, Small](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22size%3A+small%22+label%3A%22role%3A+front+end%22#column-7198257)
   - [Front End, Medium](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+front+end%22+label%3A%22size%3A+medium%22#column-7198257)
