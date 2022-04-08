@@ -12,6 +12,8 @@
   * Click the "Submit new issue" button.
   * Follow the directions in the checklist.
 
+5. Read [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team), which includes information on how to be a good team member and how to become a leader on the team.
+
 ### Resources
 Helpful links in our GitHub repo | Other useful links
 ------ | ------
