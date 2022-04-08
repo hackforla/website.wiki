@@ -1,4 +1,4 @@
-### Getting Started
+# Getting Started
 
 1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps on our [Getting Started page](https://www.hackforla.org/getting-started).
 
@@ -14,7 +14,7 @@
 
 5. Read [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team), which includes information on how to be a good team member and how to become a leader on the team.
 
-### Resources
+# Resources
 **Guides**
 - [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md)
 - [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team)
