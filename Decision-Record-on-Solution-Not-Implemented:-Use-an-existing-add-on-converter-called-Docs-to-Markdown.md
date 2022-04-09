@@ -1,3 +1,5 @@
+This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/website/wiki/Decision-Records-on-Solutions-Not-Implemented).
+
 #### Issue
 - #2978
 - https://github.com/hackforla/guides/issues/10#issuecomment-1066190743
