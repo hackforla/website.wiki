@@ -9,7 +9,7 @@ Converting the guides in Google Docs to Markdown so that the Markdown can be use
 Using an add-on called [Docs to Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607) to automatically convert from Google Docs to Markdown language.
 
 #### Feasibility Determination
-This potential solution is not feasible because of the errors and bugs encountered. See below for all the details.
+This potential solution is not feasible because of the errors and bugs encountered.
 
 Our team had been using an add-on called [Docs to Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607) to automatically convert from Docs to MD but encountered bugs after the extension's latest update as detailed below.
 
