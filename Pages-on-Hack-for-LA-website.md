@@ -28,7 +28,7 @@
 * URL: https://www.hackforla.org/
 * GitHub locations (includes any relevant html, css, yml, md, js files)
   * [directory(s) and page](https://github.com/hackforla/website/blob/gh-pages/[directory(s) and page])
-* Wiki Architecture references
+* Wiki Architecture references (includes links to details about resuable components)
 * Figma pages 
   * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
   * 
