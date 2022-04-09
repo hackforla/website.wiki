@@ -1,31 +1,31 @@
-# Issue
+#### Issue
 - #2978
 - https://github.com/hackforla/guides/issues/10#issuecomment-1066190743
 
-# Problem Statement
+#### Problem Statement
 Converting the guides in Google Docs to Markdown so that the Markdown can be used to display the guides on our website.
 
-# Potential Solution
+#### Potential Solution
 Using an add-on called [Docs to Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607) to automatically convert from Docs to MD.
 
-# Feasibility Determination
+#### Feasibility Determination
 This potential solution is not feasible because of the errors and bugs encountered. See below for all the details.
 
 Our team had been using an add-on called [Docs to Markdown](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607) to automatically convert from Docs to MD but encountered bugs after the extension's latest update as detailed below.
 
-### Technology we had been working with
+##### Technology we had been working with
 - Docs to Markdown - Free, open-source Drive add-on that converts a Google Doc to simple, readable Markdown or HTML. (Available in Google Workspace Marketplace)
 - Link to Extension: https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607
 - The next sections are also mentioned in this issue: https://github.com/hackforla/guides/issues/10#issuecomment-1066190743
 
-### Summary: 
+##### Summary: 
 As of January 8, 2022, the Docs to Markdown Converter released an update that removes error/warning messages called `reckless mode`. 
 
 However, a message as seen below still appears at the top of the converted MD file and there are more issues encountered (mentioned in the next section) after converting the document.
 
 ![image](https://user-images.githubusercontent.com/38295612/158080504-07773395-43b1-4427-9f2e-c69883a4723c.png)
 
-### Issues Encountered After Update
+##### Issues Encountered After Update
 
 <details> <summary> Images are not in the correct order </summary> 
 
