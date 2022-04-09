@@ -26,7 +26,7 @@
 
 ### Technical details
 * URL: https://www.hackforla.org/
-* GitHub locations
+* GitHub locations (includes any relevant html, css, yml, md, js files)
   * [directory(s) and page](https://github.com/hackforla/website/blob/gh-pages/[directory(s) and page])
 * Wiki Architecture references
 * Figma pages 
