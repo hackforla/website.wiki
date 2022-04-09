@@ -9,7 +9,7 @@ Welcome to the Hack for LA website development team! This guide will help get yo
 | **Typical Attendees**                     | **PST Time**     | **GMT Time**      | **MST Time**     | **EST Time**      | **Meeting Link** |
 |-------------------------------------------|------------------|-------------------|------------------|-------------------|------------------|
 | Research                                  | 5 PM Thursday    | 12 AM Friday      | 6 PM Thursday    | 8 PM Thursday     | [Zoom](https://us02web.zoom.us/j/81834211409?pwd=eHFwWHo1UU1PZVQ0OEhuRktGUnFWQT09)           |
-| UI/UX, Product Management                 | 12:15 PM Tuesday | 8:15 PM Tuesday   | 1:15 PM Tuesday  | 3:15 PM Tuesday   | [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)            |
+| Product Management, UX                    | 12 PM Wednesday  | 8 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Zoom](https://us02web.zoom.us/j/81051500019?pwd=QndWSjZ1SmZOY2QrMHAraHVnQVBZdz09)            |
 | Developers - Frontend                     | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85014559207?pwd=VnM4eDBrTnpVNWgwYUhnNDc3d2oyUT09)           |
 | Developers - Office Hours                 | 7 PM Thursday    | 3 AM Wednesday    | 8 PM Thursday    | 10 PM Thursday    | [Zoom](https://us02web.zoom.us/j/84412621807?pwd=NTN2eFBtNDg1U05nUWV3UEJuSHpaUT09)           |
 | All team meeting                          | 10 AM Sunday     | 6 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [Zoom](https://us02web.zoom.us/j/82177492860?pwd=UGNYdmJXMXgvVmZiSGtETTR4VGV6Zz09)           |
