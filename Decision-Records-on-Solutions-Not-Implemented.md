@@ -10,6 +10,7 @@
 ```
 
 ## Records
+- [Use the existing Docs to Markdown converter](https://github.com/hackforla/website/wiki/Decision-Record-on-Solution-Not-Implemented:-Use-the-existing-Docs-to-Markdown-converter)
 
 ### Implement a logging system for all HfLA GitHub actions
 
