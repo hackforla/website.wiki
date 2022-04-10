@@ -19,7 +19,7 @@
 * Webpage: Put the website from where the alt text came from
 
 ## Identifying Alt Texts
-* If images have words that are not explained anywhere = it needs alt text (need to be no more than 100 characters)
+* If images have words that are not explained anywhere: it needs alt text (need to be no more than 100 characters)
 
 ![image](https://user-images.githubusercontent.com/100561599/162122317-5fa9fa2c-05f3-479c-8b07-763a4c246587.png) 
 * Example: The alt text would be 2 Zero Hunger 
