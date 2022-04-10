@@ -31,4 +31,8 @@
 * Mark issue as done
 * Send the issue to developers
 
+---
+## All issues related to alt text
+- [Increasing accessibility of site through alt text changes](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22role%3A+design%22+alt#column-7198227)
+
 
