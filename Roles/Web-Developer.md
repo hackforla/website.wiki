@@ -9,7 +9,7 @@
 
 4. Open a "Pre-work Template - Developers" issue.
     * Click on this link: [Pre-work Template - Developers](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+good+first+issue%2C+Ready+for+Milestone&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
-    * In the title where it says, "[replace brackets with your name]", replace the entire text within the quotes inluding the brackets with your name.
+    * In the title where it says, "[replace brackets with your name]", replace the entire text within the quotes including the brackets with your name.
     * Click the "Submit new issue" button.
     * Follow the directions in the checklist.
 
