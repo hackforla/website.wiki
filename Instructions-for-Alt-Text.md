@@ -21,8 +21,8 @@
 ## Identifying Alt Texts
 * If images have words that are not explained anywhere: it needs alt text (need to be no more than 100 characters)
 
-![image](https://user-images.githubusercontent.com/100561599/162122317-5fa9fa2c-05f3-479c-8b07-763a4c246587.png) 
-* Example: The alt text would be 2 Zero Hunger 
+![image](https://user-images.githubusercontent.com/100561599/163341160-7690ae36-1332-4d71-b59f-04364b5ade92.png)
+* Example: The alt text would be 16 Peace, Justice, and Strong Institutions because the surrounding texts didn't include those words
 * If images are decorative (don’t convey meaning nor add information to the page) = put alt=""
 
 ## When Finished
