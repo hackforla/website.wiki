@@ -1,6 +1,6 @@
 **Research Date:**
 
-March 2022
+March - April 2022
 
 **Research Plan:**
 
@@ -12,5 +12,6 @@ March 2022
 
 **Analysis/Synthesis:**
 
+[Wins submission process- usability testing results](https://docs.google.com/spreadsheets/d/1F4iiSmD0wFRZ4YHj8Y4-nooUZFmn0jlZriyG_eI8ZEs/edit#gid=0)
 
 **Presentation of Findings:**
