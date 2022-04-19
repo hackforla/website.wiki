@@ -13,7 +13,7 @@
     * Click the "Submit new issue" button.
     * Follow the directions in the checklist.
 
-5. Read [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) to learn about how to contribute to our project as well as [Being a Part of the Hack for LA Team](Being-a-Part-of-the-Hack-For-LA-Team), which includes information on how to be a good team member and how to become a leader on the team.
+5. Read [CONTRIBUTING.md](https://github.com/hackforla/website/blob/d952b81034634a0e2ad55eb380d45458d782203a/CONTRIBUTING.md) to learn about how to contribute to our project as well as [Being a Part of the Hack for LA Dev Team](Being-a-Part-of-the-Hack-For-LA--Dev-Team), which includes information on how to be a good team member and how to become a leader on the team.
 
 # Resources
 **Meeting Agenda & Notes**
