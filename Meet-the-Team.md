@@ -3,13 +3,13 @@
 Feel free to Slack DM anyone on this list in case you have any questions.
 
 **_UX Research Lead_**
-[Simone Campbell - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0260MKR5EJ)
+- [Simone Campbell - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0260MKR5EJ)
 
 **_Tech Leads_**
-[Saumil Dhankar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02AG2K2BB3)
-[Jessica Cheng - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02NWK24H3N)
+- [Saumil Dhankar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02AG2K2BB3)
+- Jessica Cheng - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02NWK24H3N)
 
 **_Merge Team_**
-[Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
-[Adolf Schmuck - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02U6J4DZ97)
-[Devin Krizwold - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0328U1L7L2)
+- [Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
+- [Adolf Schmuck - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02U6J4DZ97)
+-[Devin Krizwold - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0328U1L7L2)
