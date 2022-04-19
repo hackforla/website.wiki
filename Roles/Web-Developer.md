@@ -17,8 +17,9 @@
 
 # Resources
 **Meeting Agenda & Notes**
-- [Tuesday Dev Meeting](https://github.com/hackforla/website/issues/2010)
-- [Sunday All Team Meeting](https://github.com/hackforla/website/issues/2027)
+- See [Meetings & Agenda](Meetings-and-Agendas) Page
+- [Tuesday Dev Meeting](https://github.com/hackforla/website/wiki/Meetings-and-Agendas#website-dev-team-meeting)
+- [Sunday All Team Meeting](https://github.com/hackforla/website/wiki/Meetings-and-Agendas#website-team-meeting-all-roles)
 
 **Project Board**
 - [Project Board](https://github.com/hackforla/website/projects/7)
