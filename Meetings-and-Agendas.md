@@ -1,3 +1,20 @@
+### Meeting Times 
+
+| **Typical Attendees**                     | **PST Time**     | **GMT Time**      | **MST Time**     | **EST Time**      | **Meeting Link** |
+|-------------------------------------------|------------------|-------------------|------------------|-------------------|------------------|
+| Research                                  | 5 PM Thursday    | 12 AM Friday      | 6 PM Thursday    | 8 PM Thursday     | [Zoom](https://us02web.zoom.us/j/81834211409?pwd=eHFwWHo1UU1PZVQ0OEhuRktGUnFWQT09)           |
+| Product Management/Research               | 12 PM Wednesday  | 7 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Zoom](https://us02web.zoom.us/j/81051500019?pwd=QndWSjZ1SmZOY2QrMHAraHVnQVBZdz09)           |
+| Developers                                | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85014559207?pwd=VnM4eDBrTnpVNWgwYUhnNDc3d2oyUT09)           |
+| Developers - Office Hours                 | 7 PM Thursday    | 2 AM Wednesday    | 8 PM Thursday    | 10 PM Thursday    | [Zoom](https://us02web.zoom.us/j/84412621807?pwd=NTN2eFBtNDg1U05nUWV3UEJuSHpaUT09)           |
+| All team meeting                          | 10 AM Sunday     | 5 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [Zoom](https://us02web.zoom.us/j/82177492860?pwd=UGNYdmJXMXgvVmZiSGtETTR4VGV6Zz09)           |
+| Developers/Product Management             | 3 PM Saturday    | 10 PM Saturday    | 4 PM Saturday    | 6 PM Saturday     | [Zoom](https://us02web.zoom.us/j/81358228652?pwd=ZjBzRkdWS1pKMVE5MEpwZmwrM0duZz09)           |
+| Product Management                        | 11 AM Tuesday    | 6 PM Tuesday      | 12 noon Tuesday  | 2 PM Tuesday      | See PM for access  |
+| Product Management                        | 9 AM Saturday    | 4 PM Saturday     | 10 AM Saturday   | 12 PM Saturday    | See PM for access  |
+| Product Management/Design                 | 12:30 PM Thursday| 7:30 PM Thursday  | 1:30 PM Thursday | 3:30 PM Thursday  | [Zoom](https://us02web.zoom.us/j/82550418214?pwd=dlhoWUtNR3VpTHd3T1RNZHlHMFlRUT09)           |
+
+
+
+
 ###  All hands meetings 
 (optional if you go to another meeting Website Team Meetings such as dev, design or research),  however it's highly recommended so that you can experience a interdisciplinary team meeting.
 
