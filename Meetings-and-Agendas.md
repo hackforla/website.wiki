@@ -59,7 +59,7 @@
    - 6pm (EST)
    - 11pm (BST)
 
-#### UI/UX & PM
+#### UI/UX Research & PM
 - [Agenda](https://github.com/hackforla/website/issues/1797)
 - Day & Time: **Wednesday**
    - 12pm (PST)
@@ -67,6 +67,15 @@
    - 2pm (CST)
    - 3pm (EST)
    - 8pm (BST)
+
+#### UI/UX Design & PM
+- [Agenda](https://github.com/hackforla/website/issues/3040)
+- Day & Time: **Wednesday**
+   - 12:30pm (PST)
+   - 1:30pmpm (MT)
+   - 2:30pmpm (CST)
+   - 3:30pmpm (EST)
+   - 8:30pmpm (BST)
 
 #### Writing/Content & PM
 - [Agenda](https://github.com/hackforla/website/issues/2608)
