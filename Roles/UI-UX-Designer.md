@@ -5,7 +5,7 @@
 2. Review the [Project Terminology](Project-Terminology).
 3. Meeting times for Designers
    - Thursday at 12:30 PM PST (Design Lead/PM)
-   - _________________ (Team meeting)
+   - Wednesday at 2:30 PM PST (Team meeting)
    - Sunday at 10am PST (All Team meeting)
 
 ### Overall Design Team goals
