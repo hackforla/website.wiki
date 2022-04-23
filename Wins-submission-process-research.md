@@ -14,7 +14,7 @@ March - April 2022
 
 **Analysis/Synthesis:**
 
-[Wins submission process- usability testing results](https://docs.google.com/spreadsheets/d/1F4iiSmD0wFRZ4YHj8Y4-nooUZFmn0jlZriyG_eI8ZEs/edit#gid=0)
+[Wins page research- affinity map] https://drive.google.com/drive/u/0/folders/1DQMLMmorazeKM3b1W-eZQZAV0GcIbRF2
 
 **Presentation of Findings:**
 
