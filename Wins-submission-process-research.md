@@ -14,7 +14,7 @@ March - April 2022
 
 **Analysis/Synthesis:**
 
-[Wins page research- affinity map] https://drive.google.com/drive/u/0/folders/1DQMLMmorazeKM3b1W-eZQZAV0GcIbRF2
+[Wins page research- affinity map](https://drive.google.com/drive/u/0/folders/1DQMLMmorazeKM3b1W-eZQZAV0GcIbRF2)
 
 **Presentation of Findings:**
 
