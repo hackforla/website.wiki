@@ -19,3 +19,7 @@ March - April 2022
 **Presentation of Findings:**
 
 [Wins page research- presentation](https://docs.google.com/presentation/d/1RU80s0ep8azGb7V3IUQ3N-8dDmzQH7oV1nn8q_peTUY/edit#slide=id.p)
+
+**Recommendations**
+
+(https://drive.google.com/drive/u/0/folders/19gVDpg2fMr4KqbD8b6UtCrMLOtZDWaZx)
