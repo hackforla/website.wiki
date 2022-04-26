@@ -91,7 +91,7 @@
 <br>
 
 + **[Resource List](Resources)**
-+ **[WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)**
++ **[WCAG 2.0 Compliance Checkers](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance-Checkers)**
 
 </details>
 
