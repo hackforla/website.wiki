@@ -61,7 +61,7 @@
 <br>
 
 + **[Communities of practice yml file template](Communities-of-practice-yml-file-template)**
-+ **[Credit.yml file template](Credits-yml-file-template)**
++ **[Credits yml file template for Iconography and Imagery](https://github.com/hackforla/website/wiki/Credits-yml-file-template-for-Iconography-and-Imagery)**
 + **[New webpage file template](How-to-create-a-page-on-the-HfLA-website)**
 + **[Project.md file template](project.md-file-template)**
 
