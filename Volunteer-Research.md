@@ -7,7 +7,7 @@
 
 ## Assets
 
-### Research Plan:
+### Research Plan (including Audience Identification documentation):
 - [Volunteer Research Plan](https://docs.google.com/document/d/1KHB--ZPGS0lVliD3BlqRS22u-WDzAr4nzg4jxOpsADc/edit)
 
 ### Scripts:
