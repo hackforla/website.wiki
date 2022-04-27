@@ -1,5 +1,6 @@
 ## Research Date:
-- July 2021 - September 2021
+- Start date: July 2021 
+- End Date: September 2021
 
 ## Current Status
 
