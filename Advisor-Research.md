@@ -1,5 +1,3 @@
-# [Name of Research]
-
 ## Research Date:
 - Started: January 2022
 
