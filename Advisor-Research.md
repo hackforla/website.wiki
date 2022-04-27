@@ -1,5 +1,5 @@
 ## Research Date:
-- Started: January 2022
+- Start Date: January 2022
 
 ## Current Status
 - Paused
