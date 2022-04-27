@@ -1,22 +1,24 @@
-**Research Date:**
+# [Name of Research]
 
-Started: January 2022
+## Research Date:
+- Started: January 2022
 
-#### Current Status
-- paused
+## Current Status
+- Paused
 
-### Outstanding task items
-- finish research plan
+## Outstanding task items
+- Finish research plan
 
-**Research Plan:**
+### Research Plan (including Audience Identification documentation):
 
-**Scripts:**
+### Scripts:
+- [Advisor Interview Guide](https://docs.google.com/document/d/1XxeNqOzCWZPNDfTn9LKJS3Zw_FGb0iLRVIDq0KU9fIM/edit)
 
-[Advisor Interview Guide](https://docs.google.com/document/d/1XxeNqOzCWZPNDfTn9LKJS3Zw_FGb0iLRVIDq0KU9fIM/edit)
+### Interviews recordings & Transcripts:
 
-**Interviews:**
+### Synthesis (Miro or Figjam):
 
-**Analysis/Synthesis:**
+### Presentation of Findings:
 
-**Presentation of Findings:**
+### Action Items Spreadsheet:
 
