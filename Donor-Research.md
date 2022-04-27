@@ -7,7 +7,7 @@
 
 ## Assets
 
-### Research Plan:
+### Research Plan (including Audience Identification documentation):
 - [Homepage redesign research plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
 
 ### Scripts:
