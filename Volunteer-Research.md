@@ -1,5 +1,5 @@
 ## Research Date:
-- Started: 
+- Start Date:
 
 ## Current Status
 
