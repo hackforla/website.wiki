@@ -7,7 +7,7 @@
 ## Outstanding task items:
 
 ## Assets
-[Org Rep Google Drive](https://drive.google.com/drive/u/0/folders/13pkSi9Irsklume_osxpiYvAtwZqhxh6K)
+- [Org Rep Google Drive](https://drive.google.com/drive/u/0/folders/13pkSi9Irsklume_osxpiYvAtwZqhxh6K)
 
 ### Research Plan (including Audience Identification documentation):
 
