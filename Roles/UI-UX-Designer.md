@@ -28,9 +28,7 @@ After the new site launches with improvements and pages in January we will then 
   - Currently, the research team is auditing the existing Personas work that has been done.  All information about it can be found at their [Persona-Research Page](https://github.com/hackforla/website/wiki/Persona-Research)
 
 ### Figma Housekeeping
-- The Current Pages section should be updated, every time a design change is made to one of the pages
-![image](https://user-images.githubusercontent.com/37763229/167014783-75797f08-c533-4e08-8505-93a145f43ccb.png)
-
+- [Current Pages](https://github.com/hackforla/website/wiki/Figma-Housekeeping#current-pages)
 
 ### For Design Lead
 - Use this [Design Lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
