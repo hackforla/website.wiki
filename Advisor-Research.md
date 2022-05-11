@@ -7,6 +7,9 @@
 ## Outstanding task items
 - Finish research plan
 
+##Assets
+
+
 ### Research Plan (including Audience Identification documentation):
 
 ### Scripts:
