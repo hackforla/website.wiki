@@ -2,7 +2,7 @@
 - Start Date: 13 March 2022
 
 ## Current Status: 
-- Ongoing
+- In Progress
 
 ## Outstanding task items:
 
