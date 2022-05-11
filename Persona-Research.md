@@ -2,6 +2,10 @@
 
 [Donor Research](https://github.com/hackforla/website/wiki/Donor-Research)
 
+[Corporate Donor](https://github.com/hackforla/website/wiki/Individual-Donor)
+
+[Individual Donor](https://github.com/hackforla/website/wiki/Individual-Donor)
+
 [Volunteer Research](https://github.com/hackforla/website/wiki/Volunteer-Research)
 
 [Volunteer Research - Org rep](https://github.com/hackforla/website/wiki/Volunteer-Research-Org)
