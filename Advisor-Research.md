@@ -2,7 +2,7 @@
 - Start Date: January 2022
 
 ## Current Status
-- Ongoing
+- In progress
 
 ## Outstanding task items
 - Finish research plan
