@@ -10,6 +10,8 @@
   - Make last item in issue to update spreadsheet
 - Add Issue numbers to spreadsheet
 
+**Assets:**
+
 **Research Plan:**
 
 [Homepage Redesign Research Plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
@@ -34,5 +36,7 @@ Included in research plan
 
 **Presentation of Findings:**
 
+
 [Homepage Redesign - Volunteer Insights](https://docs.google.com/presentation/d/1xqTZ_iR0erUF39E83Ron1qdvCY_iBIVmn-eRmL-S4YM/edit#slide=id.p)
 
+**Action Item Spreadsheet:**
