@@ -5,9 +5,9 @@ This [user groups document](https://docs.google.com/document/d/18FnLUCApXPzMB_hd
 
 [Donor Research](https://github.com/hackforla/website/wiki/Donor-Research)
 
-Partner Research (Research not started)
-
 [Advisor Research](https://github.com/hackforla/website/wiki/Advisor-Research)
+
+Partner Research (Research not started)
 
 User Group research (Research started above in Google Doc)
 
