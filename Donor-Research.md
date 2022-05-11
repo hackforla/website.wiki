@@ -5,6 +5,7 @@
 ## Current Status
 
 ## Outstanding task items
+- Need to make a list.
 
 ## Assets
 
