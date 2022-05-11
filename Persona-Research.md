@@ -9,4 +9,6 @@ Partner Research (Research not started)
 
 [Advisor Research](https://github.com/hackforla/website/wiki/Advisor-Research)
 
+[User Group research](Research started above in Google Doc)
+
 
