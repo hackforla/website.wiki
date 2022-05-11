@@ -8,7 +8,7 @@
 - Finish research plan
 
 ## Assets
-
+- Ongoing
 
 ### Research Plan (including Audience Identification documentation):
 
