@@ -9,6 +9,6 @@ This [user groups document](https://docs.google.com/document/d/18FnLUCApXPzMB_hd
 
 Partner Research (Research not started)
 
-User Group research (Research started above in Google Doc)
+User Group research (Research not started)
 
 
