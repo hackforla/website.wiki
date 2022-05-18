@@ -41,5 +41,3 @@ Included in research plan
 
 **Action Item Spreadsheet:**
 [Action Steps Spreadsheet](https://docs.google.com/spreadsheets/d/1NsFusedaaqZLtCejj2s3ere0zkTO_rrssBVfplc8fKs/edit#gid=0)
----
-The last review was completed by Simone Campbell on 2022-04-XX on issue [#](https://github.com/hackforla/website/issues/____)
