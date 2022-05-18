@@ -6,7 +6,7 @@
 - Some items from the action steps have not yet been turned into issues
 
 ### Outstanding task items
-- Create Issues from action steps [#2974](https://github.com/hackforla/website/issues/2974)
+- Create Issues from action steps
   - Make last item in issue to update spreadsheet
 - Add Issue numbers to spreadsheet
 
