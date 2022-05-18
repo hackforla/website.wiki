@@ -5,7 +5,7 @@
 - Stalled
 
 ## Outstanding task items
-- Finish research plan (there may or may not be an issue for this)
+- Finish research plan [#2706](https://github.com/hackforla/website/issues/2706)
 
 ## Assets
 - [Google Drive Folder](https://drive.google.com/drive/folders/1fwYWFiSdRL819LbOXOH4aXiFwuXuagGf)
