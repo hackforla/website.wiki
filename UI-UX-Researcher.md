@@ -21,6 +21,6 @@
 - [Completed Research](research-completed)
 - [In Progress Research](research-inprogress)
 - [Research being audited](research-audits)
-- [Research ready to work on](research-not-started)
+- [Research ready to work on](research-ready-to-work-on)
 - [WIKI Template for Research](research-wiki-template)
 
