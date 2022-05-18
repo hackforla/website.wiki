@@ -8,7 +8,7 @@
 - Finish research plan
 
 ## Assets
-- Ongoing
+- [Google Drive Folder](https://drive.google.com/drive/folders/1fwYWFiSdRL819LbOXOH4aXiFwuXuagGf)
 
 ### Research Plan (including Audience Identification documentation):
 - [Advisor Interview Guide](https://docs.google.com/document/d/1XxeNqOzCWZPNDfTn9LKJS3Zw_FGb0iLRVIDq0KU9fIM/edit) - contains a partial research plan and a script
