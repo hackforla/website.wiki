@@ -11,9 +11,9 @@
 - Ongoing
 
 ### Research Plan (including Audience Identification documentation):
-
+- [Advisor Interview Guide](https://docs.google.com/document/d/1XxeNqOzCWZPNDfTn9LKJS3Zw_FGb0iLRVIDq0KU9fIM/edit) - contains a partial research plan and a script
 ### Scripts:
-- [Advisor Interview Guide](https://docs.google.com/document/d/1XxeNqOzCWZPNDfTn9LKJS3Zw_FGb0iLRVIDq0KU9fIM/edit)
+- see above
 
 ### Interviews recordings & Transcripts:
 
