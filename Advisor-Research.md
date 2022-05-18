@@ -2,10 +2,10 @@
 - Start Date: January 2022
 
 ## Current Status
-- In Progress
+- Stalled
 
 ## Outstanding task items
-- Finish research plan
+- Finish research plan (there may or may not be an issue for this)
 
 ## Assets
 - [Google Drive Folder](https://drive.google.com/drive/folders/1fwYWFiSdRL819LbOXOH4aXiFwuXuagGf)
@@ -23,3 +23,6 @@
 
 ### Action Items Spreadsheet:
 
+
+---
+The last review was completed by Claudia Morgan on 2022-05-11 on issue [#2945](https://github.com/hackforla/website/issues/2945)
