@@ -32,7 +32,7 @@ Included in research plan
 
 [Homepage Redesign Volunteer Research Feedback / Action Items](https://docs.google.com/spreadsheets/d/1pJL9TR2lmJuNcV4X5N7bLmhHUGvVLnE1efVUUJtvey4/edit)
 
-[Action Steps Spreadsheet](https://docs.google.com/spreadsheets/d/1NsFusedaaqZLtCejj2s3ere0zkTO_rrssBVfplc8fKs/edit#gid=0)
+
 
 **Presentation of Findings:**
 
@@ -40,3 +40,6 @@ Included in research plan
 [Homepage Redesign - Volunteer Insights](https://docs.google.com/presentation/d/1xqTZ_iR0erUF39E83Ron1qdvCY_iBIVmn-eRmL-S4YM/edit#slide=id.p)
 
 **Action Item Spreadsheet:**
+[Action Steps Spreadsheet](https://docs.google.com/spreadsheets/d/1NsFusedaaqZLtCejj2s3ere0zkTO_rrssBVfplc8fKs/edit#gid=0)
+---
+The last review was completed by Simone Campbell on 2022-04-XX on issue [#](https://github.com/hackforla/website/issues/____)
