@@ -38,7 +38,9 @@ February 2021
 - [action steps - HfLA onboarding research](https://docs.google.com/spreadsheets/d/1NjrbicVDyd8aTXfPXUAdlX2xg9F3Ez9VThj4EwG-ouw/edit#gid=0)
 
 ---
+
 The last review was completed by Simone Campbell on 2022-02-09 on issue [#2680](https://github.com/hackforla/website/issues/2680)
+
 ---
 
 # Research Documents
