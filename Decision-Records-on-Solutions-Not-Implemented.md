@@ -2,9 +2,10 @@
 
 ## Template:
 ```
+The title of the page should start with `DR:`. For example, see [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown).
+
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/website/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
-### [Replace with Name of the Issue]
 #### Issue 
 #### Problem Statement
 #### Potential Solution
@@ -15,6 +16,6 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 - [Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown)
 - [Implement a logging system for all HfLA GitHub actions](https://github.com/hackforla/website/wiki/DR:-Implement-a-logging-system-for-all-HfLA-GitHub-actions)
 - [Getting project updates from PM](https://github.com/hackforla/website/wiki/DR:-Getting-project-updates-from-PM)
-
+- [Maintaining the Design System webpages](https://github.com/hackforla/website/wiki/DR:-Maintaining-the-Design-System-webpages)
 ---
 
