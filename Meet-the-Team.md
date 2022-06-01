@@ -7,7 +7,7 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 
 **_Tech Leads_**
 - [Saumil Dhankar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02AG2K2BB3)
-- [Jessica Cheng - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02NWK24H3N)
+- Jessica Cheng - [Slack DM](https://hackforla.slack.com/app_redirect?channel=U02NWK24H3N), [GitHub Profile](https://github.com/JessicaLucindaCheng)
 
 **_Merge Team_**
 - [Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
