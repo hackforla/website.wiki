@@ -5,6 +5,9 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_UX Research Lead_**
 - [Simone Campbell - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0260MKR5EJ)
 
+**_Design Lead**
+- [Phuong Van - Slack DM](https://hackforla.slack.com/app_redirect?channel=U031MRNSLNS)
+
 **_Tech Leads_**
 - [Saumil Dhankar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02AG2K2BB3)
 - Jessica Cheng - [Slack DM](https://hackforla.slack.com/app_redirect?channel=U02NWK24H3N), [GitHub Profile](https://github.com/JessicaLucindaCheng)
