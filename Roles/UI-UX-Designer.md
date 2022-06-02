@@ -30,9 +30,17 @@ After the new site launches with improvements and pages in January we will then 
 ### Figma Housekeeping
 - [Current Pages](https://github.com/hackforla/website/wiki/Figma-Housekeeping#current-pages)
 
+### External Resources
+- [Creating a Design System Language](https://alpower81.medium.com/creating-a-design-system-158a2d832551#.7pbklz8i3)
+   - Why to create
+   - How to Audit
+   - Documentation
+- [What is a Design System?](https://www.forumone.com/insights/blog/what-is-design-system/)
+   - Great image that explains the time/money savings of having a design system
+   - Has links to major example design systems
+
 ### For Design Lead
 - Use this [Design Lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
-
 --- 
 Related Links
 * [UI/UX Research](UI-UX-Researcher)
