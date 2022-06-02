@@ -1,8 +1,12 @@
 Add text here.  Use this page as an example: https://github.com/hackforla/website/wiki/Decision-Records-on-Solutions-Not-Implemented
 
+## Instructions
+- The title of the page should start with `DR:`. For example, see [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown).
+
 ## Template:
 ```
-### [Replace with Name of the Issue]
+This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/website/wiki/Decision-Records-on-Solutions-Adopted).
+
 #### Issue 
 #### Problem Statement
 #### Potential Solution
