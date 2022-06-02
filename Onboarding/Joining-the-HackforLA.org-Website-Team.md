@@ -55,4 +55,4 @@ Title III of the Americans with Disabilities Act (ADA) requires that all website
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
 
-List of [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance.md)
+List of [WCAG 2.0 Compliance Checkers](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance-Checkers)
