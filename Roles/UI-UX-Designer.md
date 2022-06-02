@@ -31,6 +31,7 @@ After the new site launches with improvements and pages in January we will then 
 - [Current Pages](https://github.com/hackforla/website/wiki/Figma-Housekeeping#current-pages)
 
 ### External Resources
+- [Design Systems 101](https://www.nngroup.com/articles/design-systems-101/)
 - [Creating a Design System Language](https://alpower81.medium.com/creating-a-design-system-158a2d832551#.7pbklz8i3)
    - Why to create
    - How to Audit
@@ -39,6 +40,7 @@ After the new site launches with improvements and pages in January we will then 
    - Great image that explains the time/money savings of having a design system
    - Has links to major example design systems
 - [Everything you need to know about Design Systems](https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969) - not sure what the value of this article is
+- [Invision Design system](https://www.invisionapp.com/inside-design/guide-to-design-systems/) - not sure what the value of this article is
 
 ### For Design Lead
 - Use this [Design Lead Doc](https://docs.google.com/document/d/1htV6aEGzYtcc2rF1elTd560xTHowgUiPz_ziYGPk_-c/edit) that includes information on how to best lead the design team.
