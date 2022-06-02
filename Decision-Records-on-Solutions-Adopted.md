@@ -14,4 +14,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 ```
 
 ## Records
-- https://github.com/hackforla/website/wiki/DR:-How-to-pass-off-an-issue-that-needs-follow-up-by-a-lead
+- [DR: How to pass off an issue that needs follow up by a lead](https://github.com/hackforla/website/wiki/DR:-How-to-pass-off-an-issue-that-needs-follow-up-by-a-lead)
