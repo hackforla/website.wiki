@@ -18,5 +18,5 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 - [Implement a logging system for all HfLA GitHub actions](https://github.com/hackforla/website/wiki/DR:-Implement-a-logging-system-for-all-HfLA-GitHub-actions)
 - [Getting project updates from PM](https://github.com/hackforla/website/wiki/DR:-Getting-project-updates-from-PM)
 - [Maintaining the Design System webpages](https://github.com/hackforla/website/wiki/DR:-Maintaining-the-Design-System-webpages)
+- [Capitalization of menu items in nav bar and header](https://github.com/hackforla/website/wiki/DR:-Capitalization-of-menu-items-in-nav-bar-and-header)
 ---
-
