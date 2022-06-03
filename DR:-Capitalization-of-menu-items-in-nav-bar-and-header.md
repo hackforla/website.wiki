@@ -1,9 +1,9 @@
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/website/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue
-https://github.com/hackforla/website/issues/2481
-https://github.com/hackforla/website/issues/2455
-https://github.com/hackforla/website/issues/2554
+- https://github.com/hackforla/website/issues/2481
+- https://github.com/hackforla/website/issues/2455
+- https://github.com/hackforla/website/issues/2554
 
 #### Problem Statement
 From https://github.com/hackforla/website/issues/2481#issuecomment-1092100326:
