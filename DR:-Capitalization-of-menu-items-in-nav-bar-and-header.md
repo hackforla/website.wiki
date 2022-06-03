@@ -7,6 +7,7 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 
 #### Problem Statement
 From https://github.com/hackforla/website/issues/2481#issuecomment-1092100326:
+
 There are discrepancies in the capitalization of certain words in the menu design for our navigation bar header compared to the menu design for the footer.
 <details>
   <summary>Partial Screenshot of Header Nav Bar Design</summary>
