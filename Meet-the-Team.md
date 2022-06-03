@@ -9,11 +9,11 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Phuong Van - Slack DM](https://hackforla.slack.com/app_redirect?channel=U031MRNSLNS)
 
 **_Tech Leads_**
+- [Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
 - [Saumil Dhankar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02AG2K2BB3)
 - Jessica Cheng - [Slack DM](https://hackforla.slack.com/app_redirect?channel=U02NWK24H3N), [GitHub Profile](https://github.com/JessicaLucindaCheng)
 
 **_Merge Team_**
-- [Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
 - [Adolf Schmuck - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02U6J4DZ97)
 - [Devin Krizwold - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0328U1L7L2)
 - [Jaret Balba - Slack DM](https://hackforla.slack.com/app_redirect?channel=U031Q0F7TRU)
