@@ -17,7 +17,7 @@ This guide provides a description of the folders and files in the [Hack for LA W
     2. [Jekyll Folders](#jekyll-folders)
     3. [Collections Folders](#collections-folders)
     4. [Other Asset Folders](#other-asset-folders)
-    5. [Pages](#pages-files)
+    5. [Pages](#pages)
     6. [Redirections](#redirections)
 1. [Collections](#collections)
 2. [Includes](#includes)
