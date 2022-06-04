@@ -62,7 +62,8 @@ location:
   - South LA
   # must choose one of the above (closest)
 partner:
-tools: figma, photoshop, sketch, phone calls.
+# Examples of tools are Figma, Photoshop, Sketch, Phone calls
+tools:
 # Add the necessary program area on the next line after the '-'
 program-area:
   -
