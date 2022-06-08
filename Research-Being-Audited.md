@@ -3,10 +3,6 @@ once research audit is finished, it moves to either the
 - [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
 - [Research In Progress](https://github.com/hackforla/website/wiki/Research-In-Progress)
 
-### [User Persona Research](https://github.com/hackforla/website/wiki/Persona-Research)
-
-Contains research documents pertaining to creating user personas for volunteers, donors, partners and advisors.
-
 ### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
 
 Contains data, analysis and recommendations for next steps on improving the website homepage
