@@ -17,7 +17,7 @@
   * Updates 
   * Making a new issue/Closing this issue once scope is achieved
 
-# Research Documents
+# Research Projects
 - [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
 - [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
 - [Research Being Audited](https://github.com/hackforla/website/wiki/Research-Being-Audited)
