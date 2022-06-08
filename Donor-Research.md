@@ -3,10 +3,10 @@
 - End Date: September 2021
 
 ## Current Status
-- In Progress
+- Complete
 
 ## Outstanding task items
-- Need to make a list of Corporate Donors.
+- None.
 
 ## Assets
 
