@@ -18,7 +18,7 @@
   * Making a new issue/Closing this issue once scope is achieved
 
 # Research Documents
-- [Completed Research](research-completed)
+- [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
 - [In Progress Research](research-inprogress)
 - [Research being audited](research-audits)
 - [Research ready to work on](research-ready-to-work-on)
