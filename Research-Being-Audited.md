@@ -1,7 +1,7 @@
 # Research being audited
 once research audit is finished, it moves to either the 
-- [Completed Research](research-completed)
-- [In Progress Research](research-inprogress)
+- [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
+- [Research In Progress](https://github.com/hackforla/website/wiki/Research-In-Progress)
 
 ### [User Persona Research](https://github.com/hackforla/website/wiki/Persona-Research)
 
