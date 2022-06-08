@@ -19,7 +19,7 @@
 
 # Research Documents
 - [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
-- [In Progress Research](research-inprogress)
+- [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
 - [Research being audited](research-audits)
 - [Research ready to work on](research-ready-to-work-on)
 - [WIKI Template for Research](research-wiki-template)
