@@ -3,10 +3,6 @@ once research audit is finished, it moves to either the
 - [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
 - [Research In Progress](https://github.com/hackforla/website/wiki/Research-In-Progress)
 
-### [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
-
-Contains data, analysis and recommendations for next steps on improving the website homepage
-
 ### [Member Feature Page Research](https://github.com/hackforla/website/wiki/Member-Feature-Page-Research)
 
 Contains early research planning questions. 
