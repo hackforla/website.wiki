@@ -12,7 +12,7 @@
   [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
   [#s8-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-no-dependency
   [#s8-2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-dependency
-  [#s9]: 
+  [#s9]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-9-add-ready-for-role-lead-label-no-dependency
   [#s10]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-10-add-the-ready-for-milestone-label-team-leads-only
   [#sample]: https://github.com/hackforla/website/wiki/How-to-create-issues#sample-issues
 [#faq]: https://github.com/hackforla/website/wiki/How-to-create-issues#frequently-asked-questions
