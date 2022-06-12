@@ -46,6 +46,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 7: Move the issue into the project board][#s7]
   * [Step 8: Move the issue into the project board (no dependency)][#s8-1]
   * [Step 8: Move the issue into the project board (dependency)][#s8-2]
+  * [Step 9: Add `ready for [ROLE] lead` label (no dependency)](#s9)
   * [Step 10: Add the Ready for Milestone label (team leads only)][#s10]
   * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
@@ -185,6 +186,7 @@ Do note that a dependency is optional. In fact, most issues do not have dependen
 
 [Return to top][#toc]
 
+
 ## Step 8: Move the issue into the project board (no dependency)
 
 **Note:** SKIP to below if the issue has a dependency.
@@ -211,8 +213,15 @@ If the issue is not already in the Project Board, then click the gear symbol, an
 
 Issues with a dependency typically goes into the "Ice Box" column rather than "New Issue Approval" column. To do that, follow the [Step 8 from above][#s8-1], and rather than place the issue into "New Issue Approval", click the dropdown and pick "Ice Box" instead.
 
+[Return to top][#toc]
+
+
 ## Step 9: Add `ready for [ROLE] lead` label (no dependency)
+
 If the issue does not have a dependency, make sure to put a `ready for [ROLE] lead`, where [ROLE] is dev, design, research, etc. For example, if you are writing an issue for developers, put a `ready for dev lead` label, so that a dev lead can review the issue.
+
+[Return to top][#toc]
+
 
 ## Step 10: Add the `Ready for Milestone` label (team leads only)
 
