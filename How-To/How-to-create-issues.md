@@ -46,7 +46,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 7: Move the issue into the project board][#s7]
   * [Step 8: Move the issue into the project board (no dependency)][#s8-1]
   * [Step 8: Move the issue into the project board (dependency)][#s8-2]
-  * [Step 9: Add ready for [ROLE] lead label (no dependency)](#s9)
+  * [Step 9: Add ready for lead label (no dependency)](#s9)
   * [Step 10: Add the Ready for Milestone label (team leads only)][#s10]
   * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
