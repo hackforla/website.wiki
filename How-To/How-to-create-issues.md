@@ -12,7 +12,8 @@
   [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
   [#s8-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-no-dependency
   [#s8-2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-8-move-the-issue-into-the-project-board-dependency
-  [#s9]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-9-add-the-ready-for-milestone-label-team-leads-only
+  [#s9]: 
+  [#s10]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-10-add-the-ready-for-milestone-label-team-leads-only
   [#sample]: https://github.com/hackforla/website/wiki/How-to-create-issues#sample-issues
 [#faq]: https://github.com/hackforla/website/wiki/How-to-create-issues#frequently-asked-questions
   [#q1]: https://github.com/hackforla/website/wiki/How-to-create-issues#when-do-issues-with-dependencies-get-approved
@@ -45,7 +46,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 7: Move the issue into the project board][#s7]
   * [Step 8: Move the issue into the project board (no dependency)][#s8-1]
   * [Step 8: Move the issue into the project board (dependency)][#s8-2]
-  * [Step 9: Add the Ready for Milestone label (team leads only)][#s9]
+  * [Step 10: Add the Ready for Milestone label (team leads only)][#s10]
   * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
   * [What are dependencies and what are they about?][#q1]
@@ -210,8 +211,10 @@ If the issue is not already in the Project Board, then click the gear symbol, an
 
 Issues with a dependency typically goes into the "Ice Box" column rather than "New Issue Approval" column. To do that, follow the [Step 8 from above][#s8-1], and rather than place the issue into "New Issue Approval", click the dropdown and pick "Ice Box" instead.
 
+## Step 9: Add `ready for [ROLE] lead` label (no dependency)
+If the issue does not have a dependency, make sure to put a `ready for [ROLE] lead`, where [ROLE] is dev, design, research, etc. For example, if you are writing an issue for developers, put a `ready for dev lead` label, so that a dev lead can review the issue.
 
-## Step 9: Add the `Ready for Milestone` label (team leads only)
+## Step 10: Add the `Ready for Milestone` label (team leads only)
 
 **Note:** Only do this if you are a team lead.
 
@@ -238,7 +241,7 @@ Why do we not pre-approve it first? Issues with dependencies are liable to chang
 
 ## Should I still make an issue even if it is not ready to be worked on?
 
-Yes! An issue that is not ready to be worked is referred to as, "having a dependency". For an issue like this, make sure to put a dependency section and a `dependency` label.
+Yes! An issue that is not ready to be worked is referred to as, "having a dependency". For an issue like this, make sure to put a dependency section and a `dependency` label. Place the issue in the ["Ice Box" column][#icebox].
 
 [Return to top][#toc]
 
@@ -254,5 +257,7 @@ To release a dependency means to move an issue with a dependency back into the n
 Yes, you absolutely should! Because we rely on asynchronous communication, putting things in writing is the best way to make sure work happens. 
 
 Consider this, if you do not make an issue, what other options do you have? You can create a card for someone of X role to follow up on, but it is often too brief. You can also message someone of X role, but this is liable to be forgotten. The boon of creating an issue and writing down some notes is that it gives a space to follow up on and ask questions.
+
+When you are done writing the issue, make sure to put a `ready for [ROLE] lead`, where [ROLE] is dev, design, research, etc. For example, if you are writing an issue for developers, put a `ready for dev lead` label.
 
 [Return to top][#toc]
