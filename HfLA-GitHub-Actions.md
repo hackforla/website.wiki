@@ -86,10 +86,7 @@ Issue opened | Check if an issue has the three required labels. If not, add the 
 <!--StartFragment-->
 
 Pull request closed | An open script that could be triggered when a pull request is closed on the following branches 'gh-pages', 'feature-homepage-launch', 'feature-tech-dropdown'
-
 -- | --
-
-
 <!--EndFragment-->
 </body>
 </html>
