@@ -35,20 +35,6 @@ Scheduled to run everyday at 11:00 | Generates a new github-data.json and commit
 </body>
 </html>
 
-* ❓ Workflow: [linter.yml](https://github.com/hackforla/website/blob/9ed4f262d8a4abd4fbebe8ad31c63a35cb5a8013/.github/workflows/linter.yml)
-  * Supporting Files Folder: 
-<html>
-<body>
-<!--StartFragment-->
-
-PR opened, on push | Checks and lints modified scss files in PRs
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
-
 * ✔️ Workflow: [move-closed-issues.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/move-closed-issues.yaml)
   * Supporting Files Folder: [move-closed-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/move-closed-issues)
 <html>
