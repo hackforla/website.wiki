@@ -69,6 +69,17 @@ Issue opened | Check if an issue has the three required labels. If not, add the 
 </html>
 
 * ✔️ Workflow: [pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pull-request-trigger.yml)
+<html>
+<body>
+<!--StartFragment-->
+
+Pull request closed | An open script that should house all the other scripts that should be triggered when a pull request is closed
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 * Workflow: 
   * Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty
