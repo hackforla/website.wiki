@@ -200,4 +200,6 @@ Workflow [Add Linked Issue Labels to Pull Request] completed | An open script th
 --- 
 
 ### extra folders or files with unknown workflows
-* Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty
+* Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty - The .gitkeep was likely added as a way of forcing git to track the new empty directory when the person who created the GHA began working on it. This is not a supported feature of git and now that there is content in the directory, there is no real need for the .gitkeep file
+The commit message for the .gitkeep file is just “Create directory for gha refactor”
+
