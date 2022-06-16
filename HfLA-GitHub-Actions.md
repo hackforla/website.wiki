@@ -179,9 +179,18 @@ Pull request closed | An open script that should house all the other scripts (wo
 </html>
 
 * ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
-
   * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
+<html>
+<body>
+<!--StartFragment-->
 
+Workflow [Add Linked Issue Labels to Pull Request] completed | An open script that should house all the other scripts (workflows) that should be triggered when a Workflow [Add Linked Issue Labels to Pull Request] completed
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 --- 
 
 ### extra folders with unknown workflows
