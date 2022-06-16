@@ -96,6 +96,18 @@ PR opened, on push | Checks and lints modified scss files in PRs
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr
 
 * ✔️ Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
+<html>
+<body>
+<!--StartFragment-->
+
+Scheduled to run at 11:00 every Thursday | Trim inactive members from the write team
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data
 
 * ✔️ Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
