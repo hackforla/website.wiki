@@ -9,7 +9,8 @@
   * Supporting Files Folder: [add-update-label-weekly](https://github.com/hackforla/website/tree/gh-pages/github-actions/add-update-label-weekly)
 
 * ✔️ Workflow: [github-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/github-data.yml)
-  * Supporting Files Folder: [github-data](https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data)
+  * Supporting Files Folder 1: [github-data](https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data)
+  * Data: https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json
 
 * ✔️ Workflow: [move-closed-issues.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/move-closed-issues.yaml)
   * Supporting Files Folder: [move-closed-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/move-closed-issues)
