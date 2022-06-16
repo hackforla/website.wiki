@@ -142,6 +142,17 @@ Scheduled to run everyday at 10:00 | Generates a new vrms_data.json and commits 
 
 * ✔️ Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions
+<html>
+<body>
+<!--StartFragment-->
+
+Workflow [Add Pull Request Instructions] completed | Downloads artifact. Then get the PR and issue number from the artifact and make an API request to post the comment on github
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 * ✔️ Workflow: [wr-pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pull-request-trigger.yml)
 <html>
