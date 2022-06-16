@@ -52,6 +52,7 @@ GitHub Actions (GHAs) are pieces of code that run once a trigger...triggers. The
   * [Architecture Summary][#architecturesummary]
   * [.github/workflows Directory][#githubworkflowsdirectory]
   * [github-actions Directory][#githubactionsdirectory]
+* [HfLA GitHub Actions](HfLA-GitHub-Actions)
 * [Mini-guide][#miniguide]
   * [Step 1: Fill out the jobs yml template][#s1]
   * [Step 2: Fill out the steps yml template][#s2]
