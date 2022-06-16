@@ -18,11 +18,11 @@
 * ✔️ Workflow: [pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pr-instructions.yml)
   * Supporting Files Folder: [pr-instructions](https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions)
 
-* Workflow: [issue-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/issue-trigger.yml)
+* ✔️ Workflow: [issue-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/issue-trigger.yml)
   * Supporting Files Folder: [trigger-issue/add-missing-labels-to-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-issue/add-missing-labels-to-issues)
 
 * Workflow: [pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pull-request-trigger.yml)
-  * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
+
 
 * Workflow: 
   * Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule)
@@ -30,12 +30,22 @@
 * Workflow: 
   * Supporting Files Folder: [utils](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils)
 
+* Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
+  * Supporting Files Folder:
 
-1. [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
-1. [pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pr-instructions.yml)
-1. [set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/set-pr-labels.yaml)
-1. [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
-1. [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
-1. [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
-1. [wr-pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pull-request-trigger.yml)
-1. [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
+* Workflow: [pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pr-instructions.yml)
+
+* Workflow: [set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/set-pr-labels.yaml)
+
+* Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
+
+* Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
+
+* Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
+
+* Workflow: [wr-pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pull-request-trigger.yml)
+
+* Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
+
+
+  * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
