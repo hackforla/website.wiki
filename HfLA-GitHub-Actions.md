@@ -41,6 +41,18 @@ Scheduled to run everyday at 11:00 | Generates a new github-data.json and commit
 * ✔️ Workflow: [pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pr-instructions.yml)
   * Supporting Files Folder: [pr-instructions](https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions)
 
+<html>
+<body>
+<!--StartFragment-->
+
+PR opened | Creates an instruction on how to get a copy of a PR branch for review, then uploads the results into an artifact
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 * ✔️ Workflow: [issue-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/issue-trigger.yml)
   * Supporting Files Folder: [trigger-issue/add-missing-labels-to-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-issue/add-missing-labels-to-issues)
 
