@@ -91,13 +91,7 @@ Pull request closed | An open script that could be triggered when a pull request
 </body>
 </html>
 
-* Workflow: 
-  * Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty
-   
 
-
-* Workflow: 
-  * Supporting Files Folder: [utils](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils)
 
 * ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
   * Data: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
@@ -165,3 +159,9 @@ Pull request closed | An open script that should house all the other scripts (wo
 * ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
 
   * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
+
+--- 
+
+### extra folders with unknown workflows
+* Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty
+* Supporting Files Folder: [utils](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils)
