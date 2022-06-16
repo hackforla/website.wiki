@@ -80,6 +80,17 @@ Issue opened | Check if an issue has the three required labels. If not, add the 
 
 * ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
   * Data: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
+<html>
+<body>
+<!--StartFragment-->
+
+PR opened, on push | Checks and lints modified scss files in PRs
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 * ✔️ Workflow: [set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/set-pr-labels.yaml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr
