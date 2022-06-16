@@ -42,8 +42,8 @@
 * Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
   * Supporting Files Folder: 
 
-* Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
-  * Supporting Files Folder: 
+* ✔️ Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
+  * Supporting Files Folder: https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
 
 * Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
   * Supporting Files Folder: 
