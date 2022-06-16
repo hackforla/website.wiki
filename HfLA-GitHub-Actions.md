@@ -157,7 +157,7 @@ Scheduled to run everyday at 10:00 | Generates a new vrms_data.json and commits 
 <body>
 <!--StartFragment-->
 
-Trigger | Leaves a comment on new PRs with a link to the relevant documentation for reviewing PRs and the command line instructions for pulling down a new branch for review.
+Workflow [Add Pull Request Instructions] completed | Leaves a comment on new PRs with a link to the relevant documentation for reviewing PRs and the command line instructions for pulling down a new branch for review.
 -- | --
 
 
