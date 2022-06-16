@@ -37,6 +37,7 @@ Scheduled to run everyday at 11:00 | Generates a new github-data.json and commit
 
 * ✔️ Workflow: [issue-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/issue-trigger.yml)
   * Supporting Files Folder: [trigger-issue/add-missing-labels-to-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-issue/add-missing-labels-to-issues)
+  * Support File [obtain.js](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils/obtain.js) located in utils folder
 
 <html>
 <body>
