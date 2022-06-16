@@ -207,6 +207,6 @@ Workflow [Add Linked Issue Labels to Pull Request] completed | An open script th
 </html>
 --- 
 
-### extra folders with unknown workflows
+### extra folders or files with unknown workflows
 * Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty
-* Supporting Files Folder: [utils](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils)
+* [obtain.js](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils/obtain.js)
