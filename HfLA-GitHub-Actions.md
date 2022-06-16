@@ -46,7 +46,6 @@
 * ✔️ Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions
 
-
 * ✔️ Workflow: [wr-pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pull-request-trigger.yml)
 
 * ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
