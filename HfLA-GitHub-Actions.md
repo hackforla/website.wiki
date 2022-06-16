@@ -60,7 +60,7 @@ PR opened | Creates an instruction on how to get a copy of a PR branch for revie
 <body>
 <!--StartFragment-->
 
-Issue opened | Check if an issue has the three required labels. If not, add the 'missing' labels. If the issue has all, post a comment that congratulates and gives more details about the project board
+Issue opened | Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project board
 -- | --
 
 
