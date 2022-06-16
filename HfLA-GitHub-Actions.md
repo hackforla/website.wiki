@@ -50,6 +50,19 @@ Issue opened | Check if an issue has the three required labels. If not, add the 
 </body>
 </html>
 
+* ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
+<html>
+<body>
+<!--StartFragment-->
+
+PR opened, on push | Checks and lints modified scss files in PRs
+-- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 * ✔️ Workflow: [move-closed-issues.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/move-closed-issues.yaml)
   * Supporting Files Folder: [move-closed-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/move-closed-issues)
 <html>
@@ -82,18 +95,7 @@ PR opened | Creates an instruction on how to get a copy of a PR branch for revie
 
 
 
-* ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
-<html>
-<body>
-<!--StartFragment-->
 
-PR opened, on push | Checks and lints modified scss files in PRs
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 * ✔️ Workflow: [pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pull-request-trigger.yml)
 <html>
