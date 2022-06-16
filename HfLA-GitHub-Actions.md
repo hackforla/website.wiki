@@ -32,7 +32,7 @@
   * Supporting Files Folder: [utils](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils)
 
 * ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
-  * Supporting File: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
+  * Data: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
 
 * ✔️ Workflow: [set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/set-pr-labels.yaml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr
@@ -41,7 +41,7 @@
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data
 
 * ✔️ Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
-  * Supporting Files Folder: https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
+  * Data: https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
 
 * ✔️ Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions
