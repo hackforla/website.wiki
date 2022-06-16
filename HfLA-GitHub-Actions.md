@@ -31,7 +31,8 @@
   * Supporting Files Folder: [utils](https://github.com/hackforla/website/tree/gh-pages/github-actions/utils)
 
 * Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
-  * Supporting Files Folder:
+  * Supporting File: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
+
 
 * Workflow: [pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pr-instructions.yml)
 
