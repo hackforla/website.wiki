@@ -34,13 +34,11 @@
 * ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
   * Supporting File: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
 
-
 * ✔️ Workflow: [set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/set-pr-labels.yaml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr
 
-
-* Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
-  * Supporting Files Folder: 
+* ✔️ Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
+  * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data
 
 * ✔️ Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
   * Supporting Files Folder: https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
