@@ -7,6 +7,9 @@
 ### Hack for LA's GHAs
 * ✔️ Workflow: [add-update-label-weekly.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/add-update-label-weekly.yml)
   * Supporting Files Folder: [add-update-label-weekly](https://github.com/hackforla/website/tree/gh-pages/github-actions/add-update-label-weekly)
+    * File: https://github.com/hackforla/website/blob/gh-pages/github-actions/add-update-label-weekly/add-label.js references
+      * https://github.com/hackforla/website/blob/gh-pages/github-actions/utils/find-linked-issue.js
+      * https://github.com/hackforla/website/blob/gh-pages/github-actions/add-update-label-weekly/update-instructions-template.md
 
 * ✔️ Workflow: [github-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/github-data.yml)
   * Supporting Files Folder 1: [github-data](https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data)
