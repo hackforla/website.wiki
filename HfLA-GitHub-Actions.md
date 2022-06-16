@@ -149,8 +149,6 @@ Scheduled to run everyday at 10:00 | Generates a new vrms_data.json and commits 
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions
 
 * ✔️ Workflow: [wr-pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pull-request-trigger.yml)
-
-* ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
 <html>
 <body>
 <!--StartFragment-->
@@ -162,4 +160,7 @@ Pull request closed | An open script that should house all the other scripts (wo
 <!--EndFragment-->
 </body>
 </html>
+
+* ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
+
   * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
