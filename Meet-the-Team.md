@@ -10,7 +10,6 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 
 **_Tech Leads_**
 - [Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
-- [Saumil Dhankar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02AG2K2BB3)
 
 **_Merge Team_**
 - [Adolf Schmuck - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02U6J4DZ97)
