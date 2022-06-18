@@ -190,7 +190,7 @@ Pull request closed | An open script that should house all the other scripts (wo
 <body>
 <!--StartFragment-->
 
-Workflow [Add Linked Issue Labels to Pull Request] completed | An open script that should house all the other scripts (workflows) that should be triggered when a Workflow [Add Linked Issue Labels to Pull Request] completed
+Workflow [Set PR Labels] completed | This workflow is triggered when workflow [Set PR labels] is completed. Downloads artifact for the completed workflow. Then, gets the PR and issue number from the downloaded artifact and uses an API request to get the labels. Lastly, puts the same labels into the PR.
 -- | --
 
 
