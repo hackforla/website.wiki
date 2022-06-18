@@ -119,7 +119,7 @@ Pull request closed | An open script that could be triggered when a pull request
 <body>
 <!--StartFragment-->
 
-PR opened, PR edited | RegEx takes the issue number on the body of the PR, and uploads the results into an artifact
+PR opened, PR edited | RegEx takes the issue number on the body of the PR, and uploads the results (labels on an issue) into an artifact
 -- | --
 
 
