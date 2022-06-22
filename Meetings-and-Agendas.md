@@ -33,7 +33,7 @@
 ### Role based team meetings
 
 #### Website Dev Team Meeting
-- [Zoom](https://us02web.zoom.us/j/85991861240?pwd=bjJPSVpsY21JY1VUbGx0UVZySGRtdz09)
+- [Zoom](https://us02web.zoom.us/j/85014559207?pwd=VnM4eDBrTnpVNWgwYUhnNDc3d2oyUT09)
 - [Agenda](https://github.com/hackforla/website/issues/2010)
 - Day & Time: **Tuesday**
    - 7pm (PST)
