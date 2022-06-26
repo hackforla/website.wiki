@@ -11,6 +11,9 @@
       * If acceptable, mark true for show on website
       * If exceptional, mark true for showing on about page
       * If not acceptable, mark false for show on website
-* GitHub Actions checks spreadsheet daily and updates which rows should appear on website.
-* Next day win appears on website if approved
+* GitHub Actions checks spreadsheet monthly and updates which rows should appear on website.
+* Once a month, new wins appear on website if approved.
 
+## Automations related to the process
+* As soon as a user submits the survey form, an `On form submit` trigger in the Google Apps Script adds the information to a spreadsheet as well as creates an issue to be added to our project board
+* Another monthly trigger in the same Google Apps Script, creates a Pull Request which if merged adds the new row added to the spreadsheet to the Wins page on the website.
