@@ -1,6 +1,7 @@
 #### Workflows are yaml files
 #### Supporting files can be
-* js.json
+* js
+* json
 * md
 * gitkeep
 
