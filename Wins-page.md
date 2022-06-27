@@ -2,7 +2,7 @@
 
 ## Current process for wins to appear on the wins page
 - User fills out form
-  - Form answer goes onto a spreadsheet automatically
+  - Form answer goes onto the response tab of a spreadsheet automatically.
   - A Google Apps Script uses the access permissions of a bot account and creates an issue on the project board notifying us that the new submission needs to be reviewed
     <details>
     <summary>Screenshot of an issue created by the bot account</summary>
