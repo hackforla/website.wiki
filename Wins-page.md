@@ -10,8 +10,8 @@
     ![image](https://user-images.githubusercontent.com/37763229/158071517-0e074b14-11b1-4aa4-bb7a-d129d68cb6f1.png)
     </details>
 
-    - Submission is reviewed by product (in the spreadsheet)
     - An `On form submit` trigger runs a function which reformats a copy of the answer into the review sheet in the spreadsheet for review
+    - Submission is reviewed by product (in the spreadsheet)
     <details>
     <summary>Screenshot of user response in review sheet</summary>
 
@@ -22,6 +22,7 @@
       - If exceptional, PM marks true for showing on about page (this functionality hasn't been implemented yet)
       - If not acceptable, PM marks false for show on website
 - The Google Apps Script checks spreadsheet monthly and creates a pull request for rows that should appear on website.
+- When the pull request is merged, the data in [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file gets updated and the [wins.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/wins.js) file uses the json file to display the data on the [Wins page](https://www.hackforla.org/wins/). (Note: we are in the process of changing how the json files are generated, so this line item might need to be reviewed again)
 - Once a month, new wins might appear on the Wins page on website if the user entry is approved by PM and the related PR has been merged.
 
 ## Automations related to the process
@@ -32,3 +33,6 @@
 ## Resources
 **Note**: Permissions to these resources might be restricted due to sensitive user data, please reach out to leads for access requests.
 - [HfLA Website Admin Folder](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC)
+- [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file 
+- [wins.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/wins.js) 
+- [Wins page](https://www.hackforla.org/wins/)
