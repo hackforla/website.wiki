@@ -5,6 +5,14 @@
 * md
 * gitkeep
 
+### Template for GHA documentation
+```
+## Summary
+### Scheduled
+### Workflow: 
+### Supporting Files/Folder: 
+```
+
 ### Hack for LA's GHAs
 #### [add update label weekly](https://github.com/hackforla/website/wiki/GHA:-add-update-label-weekly)
 - Checks the in-progress column from the project board. Goes through each issue, and if there is an assignee, checks the timeline for the issue. If it is outdated, posts a comment to update the issue and ensures the label is changed to 'to update.' Else, change the label so it is 'updated'
