@@ -1,7 +1,7 @@
 # Wins page
 
 ## Current process for wins to appear on the wins page
-- User fills out [share your wins form](https://docs.google.com/forms/d/e/1FAIpQLSeTiFjtxKbYgrJHAdFUovXlE55BdwwUQ9NePOXRY2q-h-w1tg/viewform) available through share your wins button on the [Wins page](https://www.hackforla.org/wins/) 
+- User fills out [share your wins form](https://docs.google.com/forms/d/e/1FAIpQLSeTiFjtxKbYgrJHAdFUovXlE55BdwwUQ9NePOXRY2q-h-w1tg/viewform) available through the `Share your wins` button on the [Wins page](https://www.hackforla.org/wins/) 
   - Form answers go onto the response tab of a spreadsheet automatically.
   - A Google Apps Script uses the access permissions of elizabethhonest bot account and creates an issue on the project board notifying us that the new submission needs to be reviewed
     <details>
