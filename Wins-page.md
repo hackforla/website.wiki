@@ -6,6 +6,7 @@
   - A Google Apps Script creates an issue on the project board notifying us that the new submission needs to be reviewed
     <details>
     <summary>Screenshot of an issue created by the bot account</summary>
+
     ![image](https://user-images.githubusercontent.com/37763229/158071517-0e074b14-11b1-4aa4-bb7a-d129d68cb6f1.png)
     </details>
 
@@ -13,6 +14,7 @@
     - An `On form submit` trigger runs a function which reformats a copy of the answer into the review sheet in the spreadsheet for review
     <details>
     <summary>Screenshot of user response in review sheet</summary>
+
     ![image](https://user-images.githubusercontent.com/37763229/158071724-44f70f60-2a17-4daf-8b37-5617b90b4e6b.png)
     </details>
 
