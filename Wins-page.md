@@ -10,7 +10,7 @@
     ![image](https://user-images.githubusercontent.com/37763229/158071517-0e074b14-11b1-4aa4-bb7a-d129d68cb6f1.png)
     </details>
 
-    - An `On form submit` trigger runs a function which reformats a copy of the answer into the review sheet in the spreadsheet for review
+    - An `On form submit` trigger runs a function which reformats a copy of the answer from the response tab onto the review tab in the spreadsheet for review
     - Submission is reviewed by product (in the spreadsheet)
     <details>
     <summary>Screenshot of user response in review sheet</summary>
@@ -19,10 +19,10 @@
     </details>
 
       - If acceptable, PM marks true for show on website
-      - If exceptional, PM marks true for showing on about page (this functionality hasn't been implemented yet)
+      - If exceptional, PM marks true for showing on about page (this functionality might not be fully implemented yet)
       - If not acceptable, PM marks false for show on website
-- The Google Apps Script checks spreadsheet monthly and creates a pull request for rows that should appear on website.
-- When the pull request is merged, the data in [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file gets updated and the [wins.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/wins.js) file uses the json file to display the data on the [Wins page](https://www.hackforla.org/wins/). (Note: we are in the process of changing how the json files are generated, so this line item might need to be reviewed again)
+- The Google Apps Script checks the spreadsheet monthly and creates a pull request for rows that should appear on website.
+- When the pull request is merged, the data in [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file gets updated and the [wins.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/wins.js) file uses the json file to display the data on the [Wins page](https://www.hackforla.org/wins/). (Note: we are in the process of changing how the json files are generated, so this line item might need to be reviewed and updated again if required)
 - Once a month, new wins might appear on the Wins page on website if the user entry is approved by PM and the related PR has been merged.
 
 ## Automations related to the process
@@ -32,13 +32,13 @@
 
 ## Steps for developers working on issues related to wins page
 - Check if the issue requires you to gain access to the [HfLA Website Admin Folder](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC), if yes, reach out to the leads requesting appropriate access permissions.
-    - If you need to work on the how the data from json file is used by wins.js to display on the wins page, you might not need access to the HfLA Website Admin Folder, but if you need to work on anything related to how the json file is generated, you would probably need access to the folder. If you are not sure please check with the leads.
+    - If you need to work on the how the data from json file is used by wins.js to display on the wins page, you might not need access to the HfLA Website Admin Folder, but if you need to work on anything related to how the json file is generated, you will probably need access to the folder. If you are not sure, please check with the leads.
 - Go through the [Wins form admin guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit) for detailed information on how the workflow (up until generation of the json file) is set up.
 - Make copies of all the files needed (from the HfLA Website Admin Folder) in your own drive and test out the code changes. No code change should be made to the production script.
 - Once approved the leads would add the code changes to the production script.
 
 ## Resources
-**Note**: Permissions to these resources might be restricted due to involvement of user data, please reach out to leads for access requests.
+**Note**: Permissions to some of these resources might be restricted due to involvement of user data, please reach out to leads for access requests. Also, the list of resources is not comprehensive for security reasons, but the Wins form admin guide has detailed information on what resources you might need. 
 - [HfLA Website Admin Folder](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC)
 - [Wins form admin guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit)
 - [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file 
