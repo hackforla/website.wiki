@@ -25,26 +25,9 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 #### [github data](https://github.com/hackforla/website/wiki/GHA:-github-data)
 - Generates a new github-data.json and commits that to the repository
 
-### [issue trigger](https://github.com/hackforla/website/wiki/GHA:-issue-trigger)
+#### [issue trigger](https://github.com/hackforla/website/wiki/GHA:-issue-trigger)
+- Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project board
 ---
-
-
-* ✔️ Workflow: [issue-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/issue-trigger.yml)
-  * Supporting Files Folder: [trigger-issue/add-missing-labels-to-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-issue/add-missing-labels-to-issues)
-  * Support File [obtain-labels.js](https://github.com/hackforla/website/blob/gh-pages/github-actions/utils/obtain-labels.js) located in utils folder (Check if obtain-labels.js file is still being used in this workflow)
-
-<html>
-<body>
-<!--StartFragment-->
-
-Issue opened | Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project board
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
-
 
 * ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
   * Data: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
