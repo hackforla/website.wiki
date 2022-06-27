@@ -10,7 +10,7 @@
     </details>
 
     - Submission is reviewed by product (in the spreadsheet)
-    - An `On form submit` reformats a copy of the answer into the review sheet in the spreadsheet for review
+    - An `On form submit` trigger runs a function which reformats a copy of the answer into the review sheet in the spreadsheet for review
     <details>
     <summary>Screenshot of user response in review sheet</summary>
     ![image](https://user-images.githubusercontent.com/37763229/158071724-44f70f60-2a17-4daf-8b37-5617b90b4e6b.png)
