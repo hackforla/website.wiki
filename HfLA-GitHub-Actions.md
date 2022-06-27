@@ -27,22 +27,10 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 #### [issue trigger](https://github.com/hackforla/website/wiki/GHA:-issue-trigger)
 - Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project board
+
+#### [lint-scss](https://github.com/hackforla/website/wiki/GHA:-lint-scss)
+- Checks and lints modified scss files in PRs
 ---
-
-* ✔️ Workflow: [lint-scss.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/lint-scss.yml)
-  * Data: https://github.com/hackforla/website/blob/gh-pages/.stylelintrc.json
-<html>
-<body>
-<!--StartFragment-->
-
-PR opened, on push | Checks and lints modified scss files in PRs
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
-
 
 * ✔️ Workflow: [move-closed-issues.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/move-closed-issues.yaml)
   * Supporting Files Folder: [move-closed-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/move-closed-issues)
