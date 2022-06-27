@@ -21,9 +21,6 @@
 - Generates a new github-data.json and commits that to the repository
 ---
 
-<!--EndFragment-->
-</body>
-</html>
 
 * ✔️ Workflow: [issue-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/issue-trigger.yml)
   * Supporting Files Folder: [trigger-issue/add-missing-labels-to-issues](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-issue/add-missing-labels-to-issues)
