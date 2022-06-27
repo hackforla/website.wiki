@@ -23,8 +23,9 @@
 - Once a month, new wins might appear on the Wins page on website if the user entry is approved by PM and the related PR has been merged.
 
 ## Automations related to the process
-* As soon as a user submits the survey form, an `On form submit` trigger in the Google Apps Script adds the information to a spreadsheet and at the same time another `On form summit` trigger creates an issue to be added to our project board.
-* Next a `time-based trigger` which triggers monthly, in the same Google Apps Script, creates a Pull Request which if merged adds the new row (in the spreadsheet with a True value in the Display column) to the Wins page on the website.
+- As soon as a user submits the survey form, an `On form submit` trigger in the Google Apps Script adds the information from the response tab to the review tab in a spreadsheet in a specified format.
+- At the same time another `On form summit` trigger creates an issue to be added to our project board.
+- Next a `time-based trigger` which triggers monthly, in the same Google Apps Script, creates a Pull Request which if merged adds the new row (in the spreadsheet with a True value in the Display column) to the Wins page on the website.
 
 ## Resources
 **Note**: Permissions to these resources might be restricted due to sensitive user data, please reach out to leads for access requests.
