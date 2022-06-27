@@ -37,8 +37,8 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 #### [pr instructions](https://github.com/hackforla/website/wiki/GHA:-pr-instructions)
 - Creates an instruction on how to get a copy of a PR branch for review, then uploads the results into an artifact
 
-#### [pull request trigger]()
-- 
+#### [pull request trigger](https://github.com/hackforla/website/wiki/GHA:-pull-request-trigger)
+- An open script that could be triggered when a pull request is closed on the following branches 'gh-pages', 'feature-homepage-launch', 'feature-tech-dropdown'
 
 #### []()
 - 
@@ -48,17 +48,6 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 ---
 
 
-
-* ✔️ Workflow: [pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/pull-request-trigger.yml)
-<html>
-<body>
-<!--StartFragment-->
-
-Pull request closed | An open script that could be triggered when a pull request is closed on the following branches 'gh-pages', 'feature-homepage-launch', 'feature-tech-dropdown'
--- | --
-<!--EndFragment-->
-</body>
-</html>
 
 
 * ✔️ Workflow: [set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/set-pr-labels.yaml)
