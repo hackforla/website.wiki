@@ -3,7 +3,7 @@
 ## Current process for wins to appear on the wins page
 - User fills out form
   - Form answer goes onto a spreadsheet automatically
-  - A Google Apps Script creates an issue on the project board notifying us that the new submission needs to be reviewed
+  - A Google Apps Script uses the access permissions of a bot account and creates an issue on the project board notifying us that the new submission needs to be reviewed
     <details>
     <summary>Screenshot of an issue created by the bot account</summary>
 
@@ -30,9 +30,16 @@
 - At the same time another `On form summit` trigger creates an issue to be added to our project board.
 - Next a `time-based trigger` which triggers monthly, in the same Google Apps Script, creates a Pull Request which if merged adds the new row (in the spreadsheet with a True value in the Display column) to the Wins page on the website.
 
+## Steps for developers working on issues related to wins page
+- Check if the issue requires you to gain access to the [HfLA Website Admin Folder](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC), if yes, reach out to the leads requesting appropriate access permissions.
+- Go through the [Wins form admin guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit) for detailed information on how the workflow is set up.
+- Make copies of all the files needed in your own drive and test out the code changes. No code change should be made to the production script.
+- Once approved the leads would add the code changes to the production script.
+
 ## Resources
-**Note**: Permissions to these resources might be restricted due to sensitive user data, please reach out to leads for access requests.
+**Note**: Permissions to these resources might be restricted due to involvement of user data, please reach out to leads for access requests.
 - [HfLA Website Admin Folder](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC)
+- [Wins form admin guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit)
 - [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file 
 - [wins.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/wins.js) 
 - [Wins page](https://www.hackforla.org/wins/)
