@@ -9,8 +9,11 @@
 ```
 ## Summary
 ### Scheduled
+-
 ### Workflow
+-
 ### Supporting Files/Folders
+-
 ---
 Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 ```
@@ -21,6 +24,8 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 #### [github data](https://github.com/hackforla/website/wiki/GHA:-github-data)
 - Generates a new github-data.json and commits that to the repository
+
+### [issue trigger](https://github.com/hackforla/website/wiki/GHA:-issue-trigger)
 ---
 
 
