@@ -43,8 +43,8 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 #### [set pr labels](https://github.com/hackforla/website/wiki/GHA:-set-pr-labels)
 - RegEx takes the issue number on the body of the PR, and uploads the results (including labels on the issue) into an artifact
 
-#### []()
-- 
+#### [update team members](https://github.com/hackforla/website/wiki/GHA:-update-team-members)
+- Trim inactive members from the write team
 ---
 
 * ✔️ Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
