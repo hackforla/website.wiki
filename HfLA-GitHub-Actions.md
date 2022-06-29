@@ -48,23 +48,12 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 #### [vrms data](https://github.com/hackforla/website/wiki/GHA:-vrms-data)
 - Generates a new vrms_data.json and commits that to the repository
+
+#### [wr pr instructions](https://github.com/hackforla/website/wiki/GHA:-wr-pr-instructions)
+- Leaves a comment on new PRs with a link to the relevant documentation for reviewing PRs and the command line instructions for pulling down a new branch for review.
 ---
 
 
-
-* ✔️ Workflow: [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
-  * Data: https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
-<html>
-<body>
-<!--StartFragment-->
-
-Scheduled to run everyday at 10:00 | Generates a new vrms_data.json and commits that to the repository
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 * ✔️ Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
   * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions
