@@ -8,6 +8,6 @@ Generates a new vrms_data.json and commits that to the repository
 - [vrms-data.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/vrms-data.yml)
 
 ### Supporting Files/Folders
-- https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
+- Data: https://github.com/hackforla/website/blob/gh-pages/_data/external/vrms_data.json
 ---
 Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
