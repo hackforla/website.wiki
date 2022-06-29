@@ -1,5 +1,16 @@
-Update your gh-pages on your forked remote repository
-In the terminal area in VS Code, use the following commands to update your local gh-pages:
+1. Update your gh-pages on your forked remote repository by
+  i. Going to your forked repository and make sure you are on the gh-pages branch
+  ii. Check your forked remote gh-pages branch is "...behind hackforla:gh-pages" or "This branch is up to date with hackforla/website:gh-pages." If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch or re-fork hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
+    <details>
+      <summary>Example of a forked remote gh-pages branch that is "...behind hackforla:gh-pages"</summary>
+      <img width="960" src="https://user-images.githubusercontent.com/31293603/176553513-399f220a-5654-4714-8253-ce8e4f8cbaed.png">
+    </details>
+    <details>
+      <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:gh-pages."</summary>
+      <img src="https://user-images.githubusercontent.com/31293603/176553592-34310d50-fb6d-45b1-84d5-66b1cab22dce.png">
+    </details>
+  iii. Click "Fetch upstream" and then the "Fetch and merge" button.
+2.In the terminal area in VS Code, use the following commands to update your local gh-pages:
 `git checkout gh-pages`
 git status → to check their isn’t any stashed files or other files on your local gh-pages branch
 git pull
