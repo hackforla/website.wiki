@@ -45,21 +45,10 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 #### [update team members](https://github.com/hackforla/website/wiki/GHA:-update-team-members)
 - Trim inactive members from the write team
+
+#### [vrms data](https://github.com/hackforla/website/wiki/GHA:-vrms-data)
+- Generates a new vrms_data.json and commits that to the repository
 ---
-
-* ✔️ Workflow: [update-team-members.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/update-team-members.yml)
-  * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/github-data
-<html>
-<body>
-<!--StartFragment-->
-
-Scheduled to run at 11:00 every Thursday | Trim inactive members from the write team
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 
 
