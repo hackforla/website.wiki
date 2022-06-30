@@ -75,9 +75,9 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-4. 
+4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website looks in the feature branch in various views (mobile, tablet, desktop) using developer tools. 
 
-docker-compose up and check out how the website looks currently in the feature-homepage-launch branch in various views (mobile, tablet, desktop) using developer tools
+5. 
 
 git merge gh-pages
 
