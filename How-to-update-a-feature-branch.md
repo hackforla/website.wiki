@@ -72,7 +72,7 @@
               <li>head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is JessicaLucindaCheng.</li>
               <li>compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch update-feature-homepage-launch-on-June-29-2022.</li>
             </ul>
-            <img src="https://user-images.githubusercontent.com/31293603/176591815-089214bd-16b9-4354-a049-1914c66df60b.png">
+            <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
 4. 
