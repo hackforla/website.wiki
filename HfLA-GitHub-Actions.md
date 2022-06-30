@@ -51,6 +51,9 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 #### [wr pr instructions](https://github.com/hackforla/website/wiki/GHA:-wr-pr-instructions)
 - Leaves a comment on new PRs with a link to the relevant documentation for reviewing PRs and the command line instructions for pulling down a new branch for review.
+
+#### [wr pull request trigger](https://github.com/hackforla/website/wiki/GHA:-wr-pull-request-trigger)
+- An open script that should house all the other scripts (workflows) that should be triggered when a pull request is closed.
 ---
 
 
