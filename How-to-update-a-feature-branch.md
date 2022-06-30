@@ -64,7 +64,7 @@
 
        <br>
        <details>
-          <summary>Click here for an example of the settings and the result</summary>
+          <summary>Click here for an example of the settings and the desired result of the comparison</summary>
             This example uses
             <ul>
               <li>base repository: hackforla/website</li>
