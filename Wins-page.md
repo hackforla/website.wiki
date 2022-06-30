@@ -26,9 +26,6 @@
 - Once a month, new wins might appear on the Wins page on website if the user entry is approved by PM and the related PR has been merged.
 
 ### [Automations for Wins page using Google Apps Script](https://github.com/hackforla/website/wiki/Automations-for-Wins-page-using-Google-Apps-Script)
-- As soon as a user submits the survey form, an `On form submit` trigger in the Google Apps Script adds the information from the response tab to the review tab in a spreadsheet in a specified format.
-- At the same time another `On form summit` trigger creates an issue to be added to our project board.
-- Next a `time-based trigger` which triggers monthly, in the same Google Apps Script, creates a Pull Request which if merged adds the new row (in the spreadsheet with a True value in the Display column) to the Wins page on the website.
 
 ## Steps for developers working on issues related to wins page
 - Check if the issue requires you to gain access to the [HfLA Website Admin Folder](https://drive.google.com/drive/folders/19ZHh3MTf4vmU9NPW1OViRQ4wvb8oGOoC), if yes, reach out to the leads requesting appropriate access permissions.
