@@ -35,22 +35,46 @@
    - Create the local feature branch off of the upstream remote feature branch
      ```bash
      # example: git checkout -b feature-homepage-launch upstream/feature-homepage-launch
-     # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
-     git checkout -b {FEATURE BRANCH NAME} upstream/{FEATURE BRANCH NAME}
+     # {FEATURE-BRANCH-NAME} needs to be identical to the feature branch name on the upstream remote repo
+     git checkout -b {FEATURE-BRANCH-NAME} upstream/{FEATURE-BRANCH-NAME}
      ```
    - Create your new branch off of the new feature branch that you just created
      ```bash
      # example: git checkout -b update-feature-homepage-launch-on-June-29-2022
      # Make sure your branch name includes what feature branch you are updating and the date you are doing the update
-     git checkout -b {YOUR BRANCH}
+     git checkout -b {YOUR-BRANCH}
      ```
+   - Push your local branch to your remote repo.
+     ```
+     # {YOUR-BRANCH} is the name of the branch you just created
+     git push --set-upstream origin {YOUR-BRANCH}
+     ```
+   - On your forked remote repo, compare the branch you made and the branch on hackforla/website and they should be the same. To do this, 
+     - Go to your forked remote repo
+     - Click on "Pull requests"
 
+     - Click on "New pull request" button. (We are not going to actually make a pull request. Just use the comparison feature.)
 
-git checkout -b update-homepage-branch-[Mmm-DD-YYYY] feature-homepage-launch → Where [Mmm-DD-YYYY] is the Month-Day-Year. For example,  if today is June 28, 2022, the branch would be named update-homepage-branch-Jun-28-2022
+     - To do the comparison, set the following:
+       - base repository: hackforla/website
+       - base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
+       - head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is your GitHub handle.
+       - compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you just created.
+       The result should be "There isn’t anything to compare".
 
-git push --set-upstream origin update-homepage-branch-Jun-28-2022
-
-compare the branch you made and the feature-homepage-branch on hackforla/website → they should be the same currently
+       <details>
+          <summary>Click here for an example of the settings and the result</summary>
+            This example uses
+            <ul>
+              <li>base repository: hackforla/website</li>
+              <li>base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the feature-homepage-launch.</li>
+              <li>head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is JessicaLucindaCheng.</li>
+              <li>compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch update-feature-homepage-launch-on-June-29-2022.</li>
+            </ul>
+            <img src="https://user-images.githubusercontent.com/31293603/176591815-089214bd-16b9-4354-a049-1914c66df60b.png">
+       </details>
+     
+4. 
 
 docker-compose up and check out how the website looks currently in the feature-homepage-launch branch in various views (mobile, tablet, desktop) using developer tools
 
