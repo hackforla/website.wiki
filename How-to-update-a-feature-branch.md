@@ -68,7 +68,7 @@
             This example uses
             <ul>
               <li>base repository: hackforla/website</li>
-              <li>base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the feature-homepage-launch.</li>
+              <li>base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is feature-homepage-launch.</li>
               <li>head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is JessicaLucindaCheng.</li>
               <li>compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch update-feature-homepage-launch-on-June-29-2022.</li>
             </ul>
