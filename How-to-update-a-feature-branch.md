@@ -75,12 +75,32 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website looks in the feature branch in various views (mobile, tablet, desktop) using developer tools. 
+4. (Optional but highly recommended) In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website looks in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
 
-5. 
-
-git merge gh-pages
-
+5. Update the branch you just created with gh-pages using the commands below:
+   - ```bash
+     git merge gh-pages # This merges gh-pages into your branch
+     ```
+   - If there are any merge conflicts, you will see a warning message of "Automatic merge failed; fix conflicts and then commit the result." INSERT IMAGE
+     <details>
+        <summary>Click here to see an example of a merge conflict warning</summary>
+        
+     </details>
+     If you have never resolved a merge conflict before, here are some tips:
+     - With the warning message, it should tell you which file(s) have merge conflicts. INSERT IMAGE
+       <details>
+         <summary>Click here to see an example of a file indicated with a merge conflict</summary>
+        
+       </details>
+     - After opening the file(s) with merge conflicts in VS Code, you will see merge conflicts highlighted in green and blue. Note: While there are default options to select all of the green highlighted code, all of the blue highlighted code to resolve the merge conflict, or accepting both, sometimes it's none of those options. In other words, sometimes to resolve the merge conflict correctly, it can be a mix of some of the code highlighted in green and some of the code highlighted in blue. INSERT IMAGE
+       <details>
+          <summary>Click here to see an example of the green and blue merge conflict highlighting in VS Code</summary>
+      
+       </details>
+        - To help resolve the merge conflict and figure what code is the correct code, 
+     ```bash
+     
+     ```
 resolve merge conflicts
 
 git add .
