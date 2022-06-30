@@ -62,6 +62,7 @@
        - compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you just created.
        The result should be "There isn’t anything to compare".
 
+       <br>
        <details>
           <summary>Click here for an example of the settings and the result</summary>
             This example uses
