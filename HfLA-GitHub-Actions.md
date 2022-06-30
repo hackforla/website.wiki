@@ -54,25 +54,11 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 #### [wr pull request trigger](https://github.com/hackforla/website/wiki/GHA:-wr-pull-request-trigger)
 - An open script that should house all the other scripts (workflows) that should be triggered when a pull request is closed.
+
+#### [wr set pr labels](https://github.com/hackforla/website/wiki/GHA:-wr-set-pr-labels)
+- This workflow is triggered when workflow [Set PR labels] is completed. Downloads artifact for the completed workflow. Then, gets the PR and issue number from the downloaded artifact and uses an API request to get the labels. Lastly, puts the same labels into the PR.
 ---
 
-
-
-
-* ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
-  * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
-<html>
-<body>
-<!--StartFragment-->
-
-Workflow [Set PR Labels] completed | This workflow is triggered when workflow [Set PR labels] is completed. Downloads artifact for the completed workflow. Then, gets the PR and issue number from the downloaded artifact and uses an API request to get the labels. Lastly, puts the same labels into the PR.
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
---- 
 
 ### extra folders or files with unknown workflows
 * Supporting Files Folder: [trigger-schedule](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule) - folder has one file ```.gitkeep``` and its empty - The .gitkeep was likely added as a way of forcing git to track the new empty directory when the person who created the GHA began working on it. This is not a supported feature of git and now that there is content in the directory, there is no real need for the .gitkeep file
