@@ -58,32 +58,6 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 
 
 
-* ✔️ Workflow: [wr-pr-instructions.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pr-instructions.yml)
-  * Supporting Files Folder: https://github.com/hackforla/website/tree/gh-pages/github-actions/pr-instructions
-<html>
-<body>
-<!--StartFragment-->
-
-Workflow [Add Pull Request Instructions] completed | Leaves a comment on new PRs with a link to the relevant documentation for reviewing PRs and the command line instructions for pulling down a new branch for review.
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
-
-* ✔️ Workflow: [wr-pull-request-trigger.yml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-pull-request-trigger.yml)
-<html>
-<body>
-<!--StartFragment-->
-
-Pull request closed | An open script that should house all the other scripts (workflows) that should be triggered when a pull request is closed
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 * ✔️ Workflow: [wr-set-pr-labels.yaml](https://github.com/hackforla/website/blob/gh-pages/.github/workflows/wr-set-pr-labels.yaml)
   * Supporting Files Folder: [trigger-pr](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-pr)
