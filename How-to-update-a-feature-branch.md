@@ -17,26 +17,33 @@
     </details>
 
 2. In the terminal area in VS Code, navigate to the correct directory on your computer and then use the following commands to update your local gh-pages branch:
-   - `git checkout gh-pages`
-   - `git status # To check there are no uncommited files in your local gh-pages, so it should say, "nothing to commit, working tree clean"`
-   - `git pull # To update your local gh-pages branch`
+   - ```
+     git checkout gh-pages
+     ```
+   - ```
+     git status # To check there are no uncommited files in your local gh-pages, so it should say, "nothing to commit, working tree clean"
+     ```
+   - ```
+     git pull # To update your local gh-pages branch
+     ```
 
-3. Create a new branch based off of `feature-homepage-launch` branch
-- Fetch the most recent changes on the upstream remote
-    ```bash
-    git fetch upstream
-    ```
-- Create the local branch off of the upstream remote branch
-    ```bash
-    # example: git checkout -b wins-feature-1 upstream/wins-feature-1
-    # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
-    git checkout -b {FEATURE BRANCH NAME} upstream/{FEATURE BRANCH NAME}
-    ```
-
-- Create your new branch off of the new feature branch that you just created!!
-    ```bash
-    git checkout -b {YOUR BRANCH}
-    ```
+3. Create a new branch based on the feature branch
+   - Fetch the most recent changes on the upstream remote
+     ```
+     git fetch upstream
+     ```
+   - Create the local feature branch off of the upstream remote feature branch
+     ```
+     # example: git checkout -b feature-homepage-launch upstream/feature-homepage-launch
+     # {FEATURE BRANCH NAME} needs to be identical to the feature branch name on the upstream remote repo
+     git checkout -b {FEATURE BRANCH NAME} upstream/{FEATURE BRANCH NAME}
+     ```
+   - Create your new branch off of the new feature branch that you just created
+     ```
+     # example: git checkout -b update-feature-homepage-launch-on-June-29-2022
+     # Make sure your branch name includes what feature branch you are updating and the date you are updating on
+     git checkout -b {YOUR BRANCH}
+     ```
 
 
 git checkout -b update-homepage-branch-[Mmm-DD-YYYY] feature-homepage-launch → Where [Mmm-DD-YYYY] is the Month-Day-Year. For example,  if today is June 28, 2022, the branch would be named update-homepage-branch-Jun-28-2022
