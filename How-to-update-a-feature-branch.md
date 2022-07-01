@@ -97,10 +97,17 @@
           <summary>Click here to see an example of the green and blue merge conflict highlighting in VS Code</summary>
       
        </details>
-        - To help resolve the merge conflict and figure what code is the correct code, 
-     ```bash
-     
-     ```
+        - To help resolve the merge conflict and figure out what code is the correct code, you can
+          - In GitHub, take a look at the commit history of each file on
+            - gh-pages branch and
+            - the feature branch
+          - Do a comparison of the feature branch with gh-pages branch to see what prs are specific to the feature branch. To do this here are the recommended settings:
+            - EDIT THIS     - To do the comparison, set the following:
+       - base repository: hackforla/website
+       - base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
+       - head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is your GitHub handle.
+       - compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you just created.
+       The result should be "There isn’t anything to compare".  
 resolve merge conflicts
 
 git add .
