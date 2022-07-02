@@ -153,6 +153,6 @@ ADD IMAGES BELOW
 ## C. Reviewing the pull request
 7. For people reviewing the pull request, review the 
 
-### D. (TECH LEADS ONLY) Merge the pull request with "Create a Merge Commit"
+## D. (TECH LEADS ONLY) Merge the pull request with "Create a Merge Commit"
 8. To merge the pull request into the feature branch,
 
