@@ -128,6 +128,7 @@ ADD IMAGES BELOW
                </ul>
            </ul>
      </details>
+
      - Once done with resolving the merge conflict(s), follow these steps:
        - Make sure to save each file you edited that had merge conflicts
        - In the terminal section of VS Code, `docker-compose up`and check how the website looks in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. 
