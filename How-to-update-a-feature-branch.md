@@ -1,3 +1,4 @@
+## A. Updating a feature branch
 ### 1. Update your gh-pages on your forked remote repository by
    - Going to your forked repository and make sure you are on the gh-pages branch
    - Check your forked remote gh-pages branch is "...behind hackforla:gh-pages" or "This branch is up to date with hackforla/website:gh-pages."
@@ -141,11 +142,17 @@ ADD IMAGES BELOW
          - ```bash
            git push # To push your forked remote repo
            ``` 
-EDIT CONTENT HERE
-6. Open a pull request with
-  -
+## B. Opening a pull request
+6. Open a pull request with the following settings:
+   - **base repository:** hackforla/website
+   - **base:** {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
+   - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
+   - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step 5.
+   Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
 
+## C. Reviewing the pull request
 7. For people reviewing the pull request, review the 
 
-8. (FOR TECH LEADS ONLY) To merge the pull request into the feature branch,
+### D. (TECH LEADS ONLY) Merge the pull request with "Create a Merge Commit"
+8. To merge the pull request into the feature branch,
 
