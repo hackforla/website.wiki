@@ -1,4 +1,4 @@
-1. Update your gh-pages on your forked remote repository by
+### 1. Update your gh-pages on your forked remote repository by
    - Going to your forked repository and make sure you are on the gh-pages branch
    - Check your forked remote gh-pages branch is "...behind hackforla:gh-pages" or "This branch is up to date with hackforla/website:gh-pages."
      <details>
@@ -16,7 +16,7 @@
        <img src="https://user-images.githubusercontent.com/31293603/176555221-84265c73-6717-4c92-8580-319384daddca.gif")
     </details>
 
-2. In the terminal area in VS Code, navigate to the correct directory on your computer and then use the following commands to update your local gh-pages branch:
+### 2. In the terminal area in VS Code, navigate to the correct directory on your computer and then use the following commands to update your local gh-pages branch:
    - ```bash
      git checkout gh-pages
      ```
@@ -27,7 +27,7 @@
      git pull # To update your local gh-pages branch
      ```
 
-3. Create a new branch based on the feature branch
+### 3. Create a new branch based on the feature branch
    - Fetch the most recent changes on the upstream remote
      ```bash
      git fetch upstream
@@ -75,13 +75,18 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-4. (Optional but highly recommended) In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website looks in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website looks in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
 
-5. Update the branch you just created with gh-pages using the commands below:
+ADD IMAGES BELOW
+### 5. Update the branch you just created with gh-pages using the commands below:
    - ```bash
      git merge gh-pages # This merges gh-pages into your branch
      ```
-   - If there are any merge conflicts, you will see a warning message of "Automatic merge failed; fix conflicts and then commit the result." You will need to resolve these merge conflicts before continuing with the rest of the steps. INSERT IMAGE
+   - If there are **no** merge conflicts, then you can push the updates to your remote forked repo using this command:
+     ```bash
+     git push
+     ``` 
+   - If there **are** any merge conflicts, you will see a warning message of "Automatic merge failed; fix conflicts and then commit the result." You will need to resolve these merge conflicts before continuing with the rest of the steps. INSERT IMAGE
      <details>
         <summary>Click here to see an example of a merge conflict warning</summary>
      </details>  
@@ -99,14 +104,14 @@
            <b>Note:</b> While there are default options to select all of the green highlighted code, all of the blue highlighted code to resolve the merge conflict, or accept both, sometimes it's none of those options. In other words, sometimes to resolve the merge conflict correctly, it can be a mix of some of the code highlighted in green and some of the code highlighted in blue.
          <li>To help resolve the merge conflict and figure out what code is the correct code, you can</li>
            <ul>
-             <li>In GitHub, take a look at the commit history of each file on</li>
+             <li>On the GitHub website, go to the [hackforla/website](https://github.com/hackforla/website) repo and take a look at the files with merge conflicts and the commit history of each file on both</li>
              <ul>
-               <li>gh-pages branch and</li>
+               <li>the gh-pages branch and</li>
                <li>the feature branch</li>
              </ul>
-             <li>Do a comparison of the feature branch with gh-pages branch to see what prs are specific to the feature branch. To do this, here are the instructions:
+             <li>Do a comparison of the feature branch with gh-pages branch to see what prs are specific to the feature branch. To do this, here are the instructions:</li>
                <ul>
-                 <li>Go to the [hackforla/website](https://github.com/hackforla/website) repo</li>
+                 <li>On the GitHub website, go to the [hackforla/website](https://github.com/hackforla/website) repo</li>
                  <li>Click on "Pull requests"</li>
                  <li>Click on "New pull request" button. (We are not going to actually make a pull request. Just use the comparison feature.)</li>
                  <li>To do the comparison, set the following:<li>
@@ -121,18 +126,26 @@
                  </details>
                </ul>
            </ul>
-       </ul>      
+     - Once done with resolving the merge conflict(s), follow these steps:
+       - Make sure to save each file you edited that had merge conflicts
+       - In the terminal section of VS Code, `docker-compose up`and check how the website looks in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. 
+       - Then, use the following commands in the terminal section in VS Code to push changes to your remote forked repo:
+         - ```bash
+           git add . # To add all files 
+           ``` 
+         - ```bash
+           git commit # To commit your files.
+           ```
+         - A window will pop up with the default merge commit message. Close the window to accept the commit message as is.      
      </details>
+         - ```bash
+           git push # To push your forked remote repo
+           ``` 
+EDIT CONTENT HERE
+6. Open a pull request with
+  -
 
-git add .
+7. For people reviewing the pull request, review the 
 
-git commit
-
-git push
-
-
-docker-compose up and check how the website looks in various views (mobile, tablet, desktop) using developer tools
-→ I usually do a compare between gh-pages and feature-homepage-launch branch to see what prs are unique to the feature-homepage-launch branch (see https://github.com/hackforla/website/compare/gh-pages...feature-homepage-launch ). You can ignore any prs and commits that are just updating the feature-homepage-launch branch.
-
-
+8. (FOR TECH LEADS ONLY) To merge the pull request into the feature branch,
 
