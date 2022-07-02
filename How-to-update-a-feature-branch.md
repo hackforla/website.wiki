@@ -76,7 +76,7 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website looks in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
 
 ADD IMAGES BELOW
 ### 5. Update the branch you just created with gh-pages using the commands below:
@@ -130,8 +130,8 @@ ADD IMAGES BELOW
      </details>
 
      - Once done with resolving the merge conflict(s), follow these steps:
-       - Make sure to save each file you edited that had merge conflicts
-       - In the terminal section of VS Code, `docker-compose up`and check how the website looks in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. 
+       - Save each file you had to resolve the merge conflicts in
+       - In the terminal section of VS Code, `docker-compose up`and check how the website's various pages look in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. 
        - Then, use the following commands in the terminal section in VS Code to push changes to your remote forked repo:
          - ```bash
            git add . # To add all files 
