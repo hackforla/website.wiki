@@ -14,7 +14,7 @@
      <details>
        <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
        <img src="https://user-images.githubusercontent.com/31293603/176555221-84265c73-6717-4c92-8580-319384daddca.gif")
-    </details>
+     </details>
 
 ### 2. In the terminal area in VS Code, navigate to the correct directory on your computer and then use the following commands to update your local gh-pages branch:
    - ```bash
