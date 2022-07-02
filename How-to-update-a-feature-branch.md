@@ -87,31 +87,42 @@
      </details>  
      <details>
        <summary>Click here for some tips for resolving merge conflicts:</summary>
-         <ul>
-           <li>With the warning message, it should tell you which file(s) have merge conflicts.</li> INSERT IMAGE
-           <details>
-             <summary>Click here to see an example of a file indicated with a merge conflict</summary>
-           </details>
-         - After opening the file(s) with merge conflicts in VS Code, you will see merge conflicts highlighted in green and blue. Note: While there are default options to select all of the green highlighted code, all of the blue highlighted code to resolve the merge conflict, or accepting both, sometimes it's none of those options. In other words, sometimes to resolve the merge conflict correctly, it can be a mix of some of the code highlighted in green and some of the code highlighted in blue. INSERT IMAGE
+       <ul>
+         <li>With the warning message, it should tell you which file(s) have merge conflicts.</li> INSERT IMAGE
+         <details>
+           <summary>Click here to see an example of a file indicated with a merge conflict</summary>
+         </details>
+         <li>After opening the file(s) with merge conflicts in VS Code, you will see merge conflicts highlighted in green and blue. INSERT IMAGE
            <details>
              <summary>Click here to see an example of the green and blue merge conflict highlighting in VS Code</summary>
            </details>
-         - To help resolve the merge conflict and figure out what code is the correct code, you can
-           - In GitHub, take a look at the commit history of each file on
-             - gh-pages branch and
-             - the feature branch
-           - Do a comparison of the feature branch with gh-pages branch to see what prs are specific to the feature branch. To do this here are the recommended settings:
-             - Go to the [hackforla/website](https://github.com/hackforla/website) repo
-             - Click on "Pull requests"
-             - Click on "New pull request" button. (We are not going to actually make a pull request. Just use the comparison feature.)
-             - To do the comparison, set the following:
-               - base: gh-pages
-               - compare: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
-               The result should be all the commits and changed files on the feature branch that are different from gh-pages. This can help with figuring out which pull requests/commits are specific to the feature branch. **Note:** Any commits that start with "Merge branch `gh-pages` into..." or "Merge pull request #..." are from updating the feature branch with the latest changes from the gh-pages branch. INSERT IMAGE
-               <details>
-                 <summary>Click here to see an example of a comparison between gh-pages and a feature branch</summary>
-               </details>
-           </details>
+           <b>Note:</b> While there are default options to select all of the green highlighted code, all of the blue highlighted code to resolve the merge conflict, or accept both, sometimes it's none of those options. In other words, sometimes to resolve the merge conflict correctly, it can be a mix of some of the code highlighted in green and some of the code highlighted in blue.
+         <li>To help resolve the merge conflict and figure out what code is the correct code, you can</li>
+           <ul>
+             <li>In GitHub, take a look at the commit history of each file on</li>
+             <ul>
+               <li>gh-pages branch and</li>
+               <li>the feature branch</li>
+             </ul>
+             <li>Do a comparison of the feature branch with gh-pages branch to see what prs are specific to the feature branch. To do this, here are the instructions:
+               <ul>
+                 <li>Go to the [hackforla/website](https://github.com/hackforla/website) repo</li>
+                 <li>Click on "Pull requests"</li>
+                 <li>Click on "New pull request" button. (We are not going to actually make a pull request. Just use the comparison feature.)</li>
+                 <li>To do the comparison, set the following:<li>
+                   <ul>
+                     <li>base: gh-pages</li>
+                     <li>compare: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.</li>
+                   </ul>
+                 <li>The results should show all the commits and changed files on the feature branch that are different from gh-pages. This can help with figuring out which pull requests/commits are specific to the feature branch.</li>
+                 <li><b>Note:</b> Any commits that start with "Merge branch `gh-pages` into..." or "Merge pull request #..." are from updating the feature branch with the latest changes from the gh-pages branch.</li> INSERT IMAGE
+                 <details>
+                   <summary>Click here to see an example of a comparison between gh-pages and a feature branch</summary>
+                 </details>
+               </ul>
+           </ul>
+       </ul>      
+     </details>
 
 git add .
 
