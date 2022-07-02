@@ -127,6 +127,7 @@ ADD IMAGES BELOW
                  </details>
                </ul>
            </ul>
+     </details>
      - Once done with resolving the merge conflict(s), follow these steps:
        - Make sure to save each file you edited that had merge conflicts
        - In the terminal section of VS Code, `docker-compose up`and check how the website looks in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. 
@@ -137,11 +138,10 @@ ADD IMAGES BELOW
          - ```bash
            git commit # To commit your files.
            ```
-         - A window will pop up with the default merge commit message. Close the window to accept the commit message as is.      
-     </details>
+         - A window will pop up with the default merge commit message. Close the window to accept the commit message as is.
          - ```bash
            git push # To push your forked remote repo
-           ``` 
+           ```  
 ## B. Opening a pull request
 6. Open a pull request with the following settings:
    - **base repository:** hackforla/website
