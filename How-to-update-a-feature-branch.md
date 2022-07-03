@@ -145,15 +145,18 @@ ADD IMAGES BELOW
            ```  
 ## B. Opening a pull request
 6. Open a pull request with the following settings:
-   - **base repository:** hackforla/website
-   - **base:** {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
-   - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
-   - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step 5.
+     - **base repository:** hackforla/website
+     - **base:** {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
+     - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
+     - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step 5.
    Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
 
 ## C. Reviewing the pull request
 7. For people reviewing the pull request, review the 
 
-## D. (TECH LEADS ONLY) Merge the pull request with "Create a Merge Commit"
-8. To merge the pull request into the feature branch,
-
+## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
+8. Read the [INSERT DECISION RECORD]
+9. To merge the pull request into the feature branch,
+   - Go to https://github.com/hackforla/website
+   - Click "Settings"
+   - Then, scroll down
