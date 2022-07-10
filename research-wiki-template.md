@@ -36,7 +36,11 @@
 
 ---
 The last review was completed by _name_____ on ___date____ on issue [#](https://github.com/hackforla/website/issues/____)
-```
+
 ---
+### Related Wiki Pages
+- [Research Home page](Research)
+
+```
 ### Related Wiki Pages
 - [Research Home page](Research)
