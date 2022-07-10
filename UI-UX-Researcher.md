@@ -17,7 +17,7 @@ We are at the end of the Hack for LA Home page relaunch. We are making sure all 
 After the new site launches with improvements we will then be able to greatly start improving the user experience for all user demographics.
 
 ### Major Research Team Initiatives
-
+- [Research for HfLA website spreadsheet - audit](https://docs.google.com/spreadsheets/d/1ZdUOlFx0DrM6jUfjcIwGw42Fpgba_pQVlaKPL-DBy38/edit#gid=0)
 
 ### Tools for researchers
 
