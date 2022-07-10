@@ -14,7 +14,7 @@
 ### [Research Templates](https://github.com/hackforla/website/wiki/Research-Templates)
   - Contains templates for research plans, interview guides, and usability testing.
 ### [Research Being Audited](https://github.com/hackforla/website/wiki/Research-Being-Audited)
-###[Research Ready for Work](https://github.com/hackforla/website/wiki/Research-Ready-for-Work)
+### [Research Ready for Work](https://github.com/hackforla/website/wiki/Research-Ready-for-Work)
 ### [Wiki Template for Research](research-wiki-template)
 
 ---
