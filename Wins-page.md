@@ -20,7 +20,7 @@
 
       - If acceptable, PM marks true for show on website
       - If exceptional, PM marks true for showing on about page (this functionality might not be fully implemented yet)
-      - If not acceptable, PM marks false for show on website
+      - If not acceptable, PM marks false for show on website, so that it does not show on the website.  This is good for any spam.
 - The Google Apps Script uses a `time-based trigger` to check the spreadsheet monthly and uses the access permissions of the elizabethhonest bot account to create a pull request for rows that should be added to the data in the json file.
 - When the pull request is merged, the data in [_wins-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/_wins-data.json) file gets updated and the [wins.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/wins.js) file uses the json file to display the data on the [Wins page](https://www.hackforla.org/wins/). (Note: we are in the process of changing how the json files are generated, so this line item might need to be reviewed and updated again if required)
 - Once a month, new wins might appear on the Wins page on website if the user entry is approved by PM and the related PR has been merged.
