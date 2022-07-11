@@ -7,7 +7,7 @@
     <details>
     <summary>Screenshot of an issue created by the elizabethhonest bot account</summary>
 
-    ![image](https://user-images.githubusercontent.com/37763229/158071517-0e074b14-11b1-4aa4-bb7a-d129d68cb6f1.png)
+    <img src="https://user-images.githubusercontent.com/37763229/158071517-0e074b14-11b1-4aa4-bb7a-d129d68cb6f1.png" width=450px>
     </details>
 
     - An `On form submit` trigger runs a function which reformats a copy of the answer from the response tab onto the review tab in the spreadsheet for review
