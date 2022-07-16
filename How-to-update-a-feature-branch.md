@@ -71,9 +71,9 @@
 
 ### 4. Create your new branch off of the feature branch
    - ```bash
-     # example: git checkout -b update-feature-homepage-launch-on-June-29-2022
+     # example: git checkout -b update-feature-homepage-launch-on-June-29-2022 feature-homepage-launch
      # Make sure your branch name includes what feature branch you are updating and the date you are doing the update
-     git checkout -b {YOUR-BRANCH}
+     git checkout -b {YOUR-BRANCH} {FEATURE-BRANCH-NAME} # {FEATURE-BRANCH-NAME} should be the name of the feature branch from step 3 above
      ```
    - Push your local branch to your remote repo.
      ```
