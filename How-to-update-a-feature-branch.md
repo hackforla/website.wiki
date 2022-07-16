@@ -69,7 +69,9 @@
      git pull # To update your local feature branch
      ```
 
-### 4. Create your new branch off of the feature branch
+### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+
+### 5. Create your new branch off of the feature branch
    - ```bash
      # example: git checkout -b update-feature-homepage-launch-on-June-29-2022 feature-homepage-launch
      # Make sure your branch name includes what feature branch you are updating and the date you are doing the update
@@ -106,7 +108,7 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-### 5. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+
 
 ADD IMAGES BELOW
 ### 6. Update the branch you just created with gh-pages using the commands below:
@@ -182,7 +184,9 @@ ADD IMAGES BELOW
    Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
 
 ## C. Reviewing the pull request
-8. For people reviewing the pull request, review the 
+8. For people reviewing the pull request, here are some tips:
+  - If you do not know what the website on the feature branch looks like or it has been a while since you have viewed changes to the feature branch, you need to follow steps 1-4 to familiarize yourself with what is on the feature branch.
+  - After pulling the code from the pull request into your local computer, remember to `docker-compose up` to view the site. Note: Before you `docker-compose up`, I recommend deleting the `_site` directory in the root folder (website), deleting the `.jekyll-metadata` file in the root folder (website), and then clearing the cache in your browser. The reason is it makes sure that what you see visually when you `docker-compose up` is the updates/code from the pull request and not from some previous code you were viewing.
 
 ## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
 9. Read the [INSERT DECISION RECORD]
