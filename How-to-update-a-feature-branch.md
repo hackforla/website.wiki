@@ -28,7 +28,7 @@
      git pull # To update your local gh-pages branch
      ```
 
-### 3.a. If you **don't** have the branch, create the current feature branch 
+### 3.a. If you **don't** have the feature branch, create the feature branch locally and push to your remote forked repo
    - Fetch the most recent changes on the upstream remote
      ```bash
      git fetch upstream
@@ -40,20 +40,18 @@
      git checkout -b {FEATURE-BRANCH-NAME} upstream/{FEATURE-BRANCH-NAME}
      git push --set-upstream origin {FEATURE-BRANCH-NAME}
      ```
-### 3.b. If you already have the feature branch locally, then you need to update your feature branch before proceeding to the next step.
 
-
-
-
-   - Going to your forked repository and make sure you are on the gh-pages branch
-   - Check your forked remote gh-pages branch is "...behind hackforla:gh-pages" or "This branch is up to date with hackforla/website:gh-pages."
+### 3.b. If you already have the feature branch locally, then you need to update your feature branch before proceeding to the next step by
+   - Going to your forked repository and make sure you are on the feature branch
+   - Check your forked remote feature branch is "...behind hackforla:{FEATURE-BRANCH-NAME}" or "This branch is up to date with hackforla/website:{FEATURE-BRANCH-NAME}", where {FEATURE-BRANCH-NAME} is the name of the feature branch
+ADD IMAGES BELOW
      <details>
-       <summary>Example of a forked remote gh-pages branch that is "...behind hackforla:gh-pages"</summary>
-       <img width="960" src="https://user-images.githubusercontent.com/31293603/176553513-399f220a-5654-4714-8253-ce8e4f8cbaed.png">
+       <summary>Example of a forked remote feature branch that is "...behind hackforla:..."</summary>
+
      </details>
      <details>
-       <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:gh-pages."</summary>
-       <img src="https://user-images.githubusercontent.com/31293603/176553592-34310d50-fb6d-45b1-84d5-66b1cab22dce.png">
+       <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:..."</summary>
+
      </details>
      If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch or re-fork hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
    - Click "Fetch upstream" and then the "Fetch and merge" button.
