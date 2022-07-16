@@ -29,7 +29,7 @@
      ```
 
 ### 3. The feature branch
-### 3.a. If you **don't** have the feature branch, create the feature branch locally and push it to your remote forked repo
+#### 3.a. If you **don't** have the feature branch, create the feature branch locally and push it to your remote forked repo
    - Fetch the most recent changes on the upstream remote
      ```bash
      git fetch upstream
@@ -42,7 +42,7 @@
      git push --set-upstream origin {FEATURE-BRANCH-NAME}
      ```
 
-### 3.b. If you already have the feature branch, then you need to make sure your forked feature branch is in sync before proceeding to the next step by
+#### 3.b. If you already have the feature branch, then you need to make sure your forked feature branch is in sync before proceeding to the next step by
    - Going to your forked repository and make sure you are on the feature branch
    - Check your forked remote feature branch is "...behind hackforla:{FEATURE-BRANCH-NAME}" or "This branch is up to date with hackforla/website:{FEATURE-BRANCH-NAME}", where {FEATURE-BRANCH-NAME} is the name of the feature branch
      <details>
