@@ -180,7 +180,7 @@ ADD IMAGES BELOW
      - **base repository:** hackforla/website
      - **base:** {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
      - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
-     - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step [6. Update the branch you just created with gh-pages]().
+     - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step [6. Update the branch you just created with gh-pages](https://github.com/hackforla/website/wiki/How-to-update-a-feature-branch#6-update-the-branch-you-just-created-with-gh-pages-using-the-commands-below).
    <details>
      <summary>INSERT IMAGE HERE Screenshot of an example where the feature branch is feature-homepage-launch</summary>
    </details>
