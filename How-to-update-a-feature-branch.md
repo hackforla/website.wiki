@@ -70,7 +70,7 @@
      ```
 
 ### 4. Create your new branch off of the feature branch
-     ```bash
+   - ```bash
      # example: git checkout -b update-feature-homepage-launch-on-June-29-2022
      # Make sure your branch name includes what feature branch you are updating and the date you are doing the update
      git checkout -b {YOUR-BRANCH}
