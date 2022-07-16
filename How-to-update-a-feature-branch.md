@@ -10,7 +10,7 @@
        <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:gh-pages."</summary>
        <img src="https://user-images.githubusercontent.com/31293603/176553592-34310d50-fb6d-45b1-84d5-66b1cab22dce.png">
      </details>
-     If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch or re-fork hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
+     If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch by re-forking hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
    - Click "Fetch upstream" and then the "Fetch and merge" button.
      <details>
        <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
@@ -41,26 +41,23 @@
      git push --set-upstream origin {FEATURE-BRANCH-NAME}
      ```
 
-### 3.b. If you already have the feature branch locally, then you need to update your feature branch before proceeding to the next step by
+### 3.b. If you already have the feature branch, then you need to update your feature branch before proceeding to the next step by
    - Going to your forked repository and make sure you are on the feature branch
    - Check your forked remote feature branch is "...behind hackforla:{FEATURE-BRANCH-NAME}" or "This branch is up to date with hackforla/website:{FEATURE-BRANCH-NAME}", where {FEATURE-BRANCH-NAME} is the name of the feature branch
-ADD IMAGES BELOW
      <details>
        <summary>Example of a forked remote feature branch that is "...behind hackforla:..."</summary>
 
      </details>
      <details>
-       <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:..."</summary>
+       <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:...."</summary>
 
      </details>
-     If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch or re-fork hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
+   - If it is "...ahead hackforla:{FEATURE-BRANCH-NAME}, you need to fix this problem by deleting the feature branch on your forked remote repo and locally on your computer, then do step 3.a above to create the feature branch again locally and push to your forked remote repo. **You cannot proceed with the rest of the steps below until you fix the feature branch.**
    - Click "Fetch upstream" and then the "Fetch and merge" button.
      <details>
        <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
        <img src="https://user-images.githubusercontent.com/31293603/176555221-84265c73-6717-4c92-8580-319384daddca.gif")
      </details>
-
-
 
 ### 4. Create your new branch off of the feature branch
      ```bash
