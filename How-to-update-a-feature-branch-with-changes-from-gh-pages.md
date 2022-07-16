@@ -70,7 +70,7 @@
      git pull # To make your local feature branch in sync with the one in your remote forked repo
      ```
 
-### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then `docker-compose down`.
    - Note: Before you `docker-compose up`, I recommend deleting the `_site` directory in the root folder (website), deleting the `.jekyll-metadata` file in the root folder (website), and then clearing the cache in your browser. The reason is it makes sure that what you see visually when you `docker-compose up` is from the code from the feature branch and not from some previous code you were viewing.
 
 ### 5. Create your new branch off of the feature branch
