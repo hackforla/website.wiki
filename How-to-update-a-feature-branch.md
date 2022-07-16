@@ -60,7 +60,7 @@
      </details>
    - In the terminal area in VS Code, navigate to the correct directory on your computer and then use the following commands to update your local feature branch:
    - ```bash
-     git checkout {FEATURE-BRANCH-NAME} # {FEATURE-BRANCH-NAME} is the name of the feature branch
+     git checkout {FEATURE-BRANCH-NAME} # where {FEATURE-BRANCH-NAME} is the name of the feature branch
      ```
    - ```bash
      git status # To check there are no uncommited files in your local feature branch, so it should say, "nothing to commit, working tree clean"
