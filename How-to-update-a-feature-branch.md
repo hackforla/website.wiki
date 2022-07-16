@@ -45,12 +45,12 @@
    - Going to your forked repository and make sure you are on the feature branch
    - Check your forked remote feature branch is "...behind hackforla:{FEATURE-BRANCH-NAME}" or "This branch is up to date with hackforla/website:{FEATURE-BRANCH-NAME}", where {FEATURE-BRANCH-NAME} is the name of the feature branch
      <details>
-       <summary>Example of a forked remote feature branch that is "...behind hackforla:..."</summary>
+       <summary>ADD IMAGE FOR THIS Example of a forked remote feature branch that is "...behind hackforla:..."</summary>
 
      </details>
      <details>
-       <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:...."</summary>
-
+       <summary>Example of a forked remote feature branch that is "This branch is up to date with hackforla/website:...."</summary>
+       <img alt="" src="https://user-images.githubusercontent.com/31293603/179347257-de390c5e-fa35-4d66-9e5e-b2735a3b815e.png">
      </details>
    - If it is "...ahead hackforla:{FEATURE-BRANCH-NAME}, you need to fix this problem by deleting the feature branch on your forked remote repo and locally on your computer, then do step 3.a above to create the feature branch again locally and push to your forked remote repo. **You cannot proceed with the rest of the steps below until you fix the feature branch.**
    - Click "Fetch upstream" and then the "Fetch and merge" button.
@@ -58,6 +58,16 @@
        <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
        <img src="https://user-images.githubusercontent.com/31293603/176555221-84265c73-6717-4c92-8580-319384daddca.gif")
      </details>
+   - In the terminal area in VS Code, navigate to the correct directory on your computer and then use the following commands to update your local feature branch:
+   - ```bash
+     git checkout {FEATURE-BRANCH-NAME} # {FEATURE-BRANCH-NAME} is the name of the feature branch
+     ```
+   - ```bash
+     git status # To check there are no uncommited files in your local feature branch, so it should say, "nothing to commit, working tree clean"
+     ```
+   - ```bash
+     git pull # To update your local feature branch
+     ```
 
 ### 4. Create your new branch off of the feature branch
      ```bash
