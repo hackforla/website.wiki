@@ -28,18 +28,43 @@
      git pull # To update your local gh-pages branch
      ```
 
-### 3. Create a new branch based on the feature branch
+### 3.a. If you **don't** have the branch, create the current feature branch 
    - Fetch the most recent changes on the upstream remote
      ```bash
      git fetch upstream
      ```
-   - Create the local feature branch off of the upstream remote feature branch
+   - Then you need to create the local feature branch off of the upstream remote feature branch and then push to your forked repo
      ```bash
      # example: git checkout -b feature-homepage-launch upstream/feature-homepage-launch
      # {FEATURE-BRANCH-NAME} needs to be identical to the feature branch name on the upstream remote repo
      git checkout -b {FEATURE-BRANCH-NAME} upstream/{FEATURE-BRANCH-NAME}
+     git push --set-upstream origin {FEATURE-BRANCH-NAME}
      ```
-   - Create your new branch off of the new feature branch that you just created
+### 3.b. If you already have the feature branch locally, then you need to update your feature branch before proceeding to the next step.
+
+
+
+
+   - Going to your forked repository and make sure you are on the gh-pages branch
+   - Check your forked remote gh-pages branch is "...behind hackforla:gh-pages" or "This branch is up to date with hackforla/website:gh-pages."
+     <details>
+       <summary>Example of a forked remote gh-pages branch that is "...behind hackforla:gh-pages"</summary>
+       <img width="960" src="https://user-images.githubusercontent.com/31293603/176553513-399f220a-5654-4714-8253-ce8e4f8cbaed.png">
+     </details>
+     <details>
+       <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:gh-pages."</summary>
+       <img src="https://user-images.githubusercontent.com/31293603/176553592-34310d50-fb6d-45b1-84d5-66b1cab22dce.png">
+     </details>
+     If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch or re-fork hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
+   - Click "Fetch upstream" and then the "Fetch and merge" button.
+     <details>
+       <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
+       <img src="https://user-images.githubusercontent.com/31293603/176555221-84265c73-6717-4c92-8580-319384daddca.gif")
+     </details>
+
+
+
+### 4. Create your new branch off of the feature branch
      ```bash
      # example: git checkout -b update-feature-homepage-launch-on-June-29-2022
      # Make sure your branch name includes what feature branch you are updating and the date you are doing the update
@@ -76,10 +101,10 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+### 5. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
 
 ADD IMAGES BELOW
-### 5. Update the branch you just created with gh-pages using the commands below:
+### 6. Update the branch you just created with gh-pages using the commands below:
    - ```bash
      git merge gh-pages # This merges gh-pages into your branch
      ```
@@ -144,7 +169,7 @@ ADD IMAGES BELOW
            git push # To push your forked remote repo
            ```  
 ## B. Opening a pull request
-6. Open a pull request with the following settings:
+7. Open a pull request with the following settings:
      - **base repository:** hackforla/website
      - **base:** {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
      - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
@@ -152,11 +177,11 @@ ADD IMAGES BELOW
    Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
 
 ## C. Reviewing the pull request
-7. For people reviewing the pull request, review the 
+8. For people reviewing the pull request, review the 
 
 ## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
-8. Read the [INSERT DECISION RECORD]
-9. To merge the pull request into the feature branch,
+9. Read the [INSERT DECISION RECORD]
+10. To merge the pull request into the feature branch,
    - Go to https://github.com/hackforla/website
    - Click "Settings"
    - Then, scroll down
