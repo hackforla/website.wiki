@@ -1,4 +1,4 @@
-## A. Updating a feature branch
+## A. Updating a feature branch with changes from gh-pages
 ### 1. Update your gh-pages on your forked remote repository by
    - Going to your forked repository and make sure you are on the gh-pages branch
    - Check your forked remote gh-pages branch is "...behind hackforla:gh-pages" or "This branch is up to date with hackforla/website:gh-pages."
@@ -22,18 +22,19 @@
      git checkout gh-pages
      ```
    - ```bash
-     git status # To check there are no uncommited files in your local gh-pages, so it should say, "nothing to commit, working tree clean"
+     git status # To check there are no uncommitted files in your local gh-pages, so it should say, "nothing to commit, working tree clean"
      ```
    - ```bash
      git pull # To update your local gh-pages branch
      ```
 
-### 3.a. If you **don't** have the feature branch, create the feature branch locally and push to your remote forked repo
+### 3. The feature branch
+### 3.a. If you **don't** have the feature branch, create the feature branch locally and push it to your remote forked repo
    - Fetch the most recent changes on the upstream remote
      ```bash
      git fetch upstream
      ```
-   - Then you need to create the local feature branch off of the upstream remote feature branch and then push to your forked repo
+   - Then you need to create the local feature branch off of the upstream remote feature branch and then push it to your forked repo
      ```bash
      # example: git checkout -b feature-homepage-launch upstream/feature-homepage-launch
      # {FEATURE-BRANCH-NAME} needs to be identical to the feature branch name on the upstream remote repo
@@ -41,7 +42,7 @@
      git push --set-upstream origin {FEATURE-BRANCH-NAME}
      ```
 
-### 3.b. If you already have the feature branch, then you need to update your feature branch before proceeding to the next step by
+### 3.b. If you already have the feature branch, then you need to make sure your forked feature branch is in sync before proceeding to the next step by
    - Going to your forked repository and make sure you are on the feature branch
    - Check your forked remote feature branch is "...behind hackforla:{FEATURE-BRANCH-NAME}" or "This branch is up to date with hackforla/website:{FEATURE-BRANCH-NAME}", where {FEATURE-BRANCH-NAME} is the name of the feature branch
      <details>
@@ -52,7 +53,7 @@
        <summary>Example of a forked remote feature branch that is "This branch is up to date with hackforla/website:...."</summary>
        <img alt="" src="https://user-images.githubusercontent.com/31293603/179347257-de390c5e-fa35-4d66-9e5e-b2735a3b815e.png">
      </details>
-   - If it is "...ahead hackforla:{FEATURE-BRANCH-NAME}, you need to fix this problem by deleting the feature branch on your forked remote repo and locally on your computer, then do step 3.a above to create the feature branch again locally and push to your forked remote repo. **You cannot proceed with the rest of the steps below until you fix the feature branch.**
+   - If it is "...ahead hackforla:{FEATURE-BRANCH-NAME}, you need to fix this problem by deleting the feature branch on your forked remote repo and locally on your computer, then do step [3.a If you **don't** have the feature branch, create the feature branch locally and push to your remote forked repo]() above to create the feature branch again locally and push to your forked remote repo. **You cannot proceed with the rest of the steps below until you fix the feature branch.**
    - Click "Fetch upstream" and then the "Fetch and merge" button.
      <details>
        <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
@@ -63,13 +64,14 @@
      git checkout {FEATURE-BRANCH-NAME} # where {FEATURE-BRANCH-NAME} is the name of the feature branch
      ```
    - ```bash
-     git status # To check there are no uncommited files in your local feature branch, so it should say, "nothing to commit, working tree clean"
+     git status # To check there are no uncommitted files in your local feature branch, so it should say, "nothing to commit, working tree clean"
      ```
    - ```bash
-     git pull # To update your local feature branch
+     git pull # To make your local feature branch in sync with the one in your remote forked repo
      ```
 
 ### 4. In VS Code on your computer, `docker-compose up` and familiarize yourself with how the website's various webpages look in the feature branch in various views (mobile, tablet, desktop) using developer tools. When done viewing the website using Docker, stop Docker using ctrl-c and then docker-compose down.
+   - Note: Before you `docker-compose up`, I recommend deleting the `_site` directory in the root folder (website), deleting the `.jekyll-metadata` file in the root folder (website), and then clearing the cache in your browser. The reason is it makes sure that what you see visually when you `docker-compose up` is from the code from the feature branch and not from some previous code you were viewing.
 
 ### 5. Create your new branch off of the feature branch
    - ```bash
@@ -82,11 +84,11 @@
      # {YOUR-BRANCH} is the name of the branch you just created
      git push --set-upstream origin {YOUR-BRANCH}
      ```
-   - On your forked remote repo, compare the branch you made and the branch on hackforla/website and they should be the same. To do this, 
+   - On your forked remote repo, compare the branch you just made and the feature branch on hackforla/website and they should be the same. To do this, 
      - Go to your forked remote repo
      - Click on "Pull requests"
 
-     - Click on "New pull request" button. (We are not going to actually make a pull request. Just use the comparison feature.)
+     - Click on the "New pull request" button. (We are not going to make a pull request; we are just using the comparison feature.)
 
      - To do the comparison, set the following:
        - base repository: hackforla/website
@@ -192,7 +194,7 @@ ADD IMAGES BELOW
 ## C. Reviewing the pull request
 ### 8. For people reviewing the pull request, here are some tips:
   - It is recommended that you have updated a feature branch yourself in a previous issue before reviewing this pull request. If you haven't ever updated a feature branch before, then please do steps 1-6 above to familiarize yourself with how to do it, and then just read step 7 (because you don't  need to open a pull request but should know how it's done and what the settings are for it.)  
-  - If you do not know what the website on the feature branch looks like or it has been a while since you have viewed changes to the feature branch, you need to follow steps 1-4 to familiarize yourself with what is on the feature branch.
+  - If you do not know what the website on the feature branch looks like or it has been a while since you have viewed changes to the feature branch, you need to follow steps 3-4 to familiarize yourself with what is on the feature branch.
   - After pulling the code from the pull request into your local computer, remember to `docker-compose up` to view the site. Note: Before you `docker-compose up`, I recommend deleting the `_site` directory in the root folder (website), deleting the `.jekyll-metadata` file in the root folder (website), and then clearing the cache in your browser. The reason is it makes sure that what you see visually when you `docker-compose up` is the updates/code from the pull request and not from some previous code you were viewing.
 
 ## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
