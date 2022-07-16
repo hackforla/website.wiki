@@ -176,15 +176,22 @@ ADD IMAGES BELOW
            git push # To push your forked remote repo
            ```  
 ## B. Opening a pull request
-7. Open a pull request with the following settings:
+### 7. Open a pull request with the following settings:
      - **base repository:** hackforla/website
      - **base:** {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
      - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
-     - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step 5.
+     - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step [6. Update the branch you just created with gh-pages]().
+   <details>
+     <summary>INSERT IMAGE HERE Screenshot of an example where the feature branch is feature-homepage-launch</summary>
+   </details>
    Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
+   <details>
+     <summary>INSERT IMAGE HERE Screenshot of an example of a pull request opened for updating the feature branch feature-homepage-launch</summary>
+   </details>
 
 ## C. Reviewing the pull request
-8. For people reviewing the pull request, here are some tips:
+### 8. For people reviewing the pull request, here are some tips:
+  - It is recommended that you have updated a feature branch yourself in a previous issue before reviewing this pull request. If you haven't ever updated a feature branch before, then please do steps 1-6 above to familiarize yourself with how to do it, and then just read step 7 (because you don't  need to open a pull request but should know how it's done and what the settings are for it.)  
   - If you do not know what the website on the feature branch looks like or it has been a while since you have viewed changes to the feature branch, you need to follow steps 1-4 to familiarize yourself with what is on the feature branch.
   - After pulling the code from the pull request into your local computer, remember to `docker-compose up` to view the site. Note: Before you `docker-compose up`, I recommend deleting the `_site` directory in the root folder (website), deleting the `.jekyll-metadata` file in the root folder (website), and then clearing the cache in your browser. The reason is it makes sure that what you see visually when you `docker-compose up` is the updates/code from the pull request and not from some previous code you were viewing.
 
