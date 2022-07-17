@@ -165,13 +165,15 @@
      </details>
 
      - Once done with resolving the merge conflict(s), follow these steps:
-       - Save each file you had to resolve the merge conflicts in
-       - In the terminal section of VS Code, `docker-compose up`and check how the website's various pages look in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. 
+       - Save each file you had to resolve a the merge conflict in
+       - In the terminal section of VS Code, `docker-compose up`and check how the website's various pages look in various views (mobile, tablet, desktop) using developer tools to make sure everything looks okay. Pay special attention to any areas where you had to resolve merge conflicts. For example, if you had to resolve a merge conflict in a SCSS class, you should do a search of every HTML and other files that use that class and pay special attention to those webpages. 
        - Then, use the following commands in the terminal section in VS Code to push changes to your remote forked repo:
-         - ```bash
-           git add . # To add all files 
+         - For each file that you had to resolve a merge conflict in,
+           ```bash
+           git add {NAME-OF-FILE} #{NAME-OF-FILE} is the name of each file that you had to resolve a merge conflict in
            ``` 
-         - ```bash
+         - After adding each file that had a merge conflict,
+           ```bash
            git commit # To commit your files.
            ```
          - A window will pop up with the default merge commit message. Close the window to accept the commit message as is.
