@@ -184,7 +184,8 @@ ADD IMAGES BELOW
      - **head repository:** {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANLDE} is your GitHub handle
      - **compare:** {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you created before and just pushed to changes to in step [6. Update the branch you just created with gh-pages](https://github.com/hackforla/website/wiki/How-to-update-a-feature-branch#6-update-the-branch-you-just-created-with-gh-pages-using-the-commands-below).
    <details>
-     <summary>INSERT IMAGE HERE Screenshot of an example where the feature branch is feature-homepage-launch</summary>
+     <summary>Screenshot of an example where the feature branch is feature-homepage-launch</summary>
+     <img alt="" src="https://user-images.githubusercontent.com/31293603/179375637-6ec839bc-b62e-4908-a370-d3e686a71724.png">
    </details>
    Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
    <details>
