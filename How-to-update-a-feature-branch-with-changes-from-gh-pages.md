@@ -187,6 +187,7 @@ ADD IMAGES BELOW
      <summary>Screenshot of an example where the feature branch is feature-homepage-launch</summary>
      <img alt="" src="https://user-images.githubusercontent.com/31293603/179375637-6ec839bc-b62e-4908-a370-d3e686a71724.png">
    </details>
+
    - Then, fill in the rest of pull request template (Fixes #, changes made, etc) as usual and click "Create Pull Request"
      <details>
        <summary>INSERT IMAGE HERE Screenshot of an example of a pull request opened for updating the feature branch feature-homepage-launch</summary>
