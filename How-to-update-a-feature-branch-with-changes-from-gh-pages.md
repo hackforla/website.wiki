@@ -123,8 +123,9 @@ ADD IMAGES BELOW
      ``` 
    - If there **are** any merge conflicts, you will see a warning message of "Automatic merge failed; fix conflicts and then commit the result." You will need to resolve these merge conflicts before continuing with the rest of the steps. INSERT IMAGE
      <details>
-        <summary>Click here to see an example of a merge conflict warning</summary>
-        <img alt="" src="https://user-images.githubusercontent.com/31293603/179381130-3c023a5c-c67a-4e64-86e4-dc919f587e01.png">
+        <summary
+        <img alt="" src="https://user-images.githubusercontent.com/31293603/179381325-9e6da323-9fca-4514-beab-56c5aa1fe08b.png">
+>Click here to see an example of a merge conflict warning</summary>
      </details>  
      <details>
        <summary>Click here for some tips for resolving merge conflicts:</summary>
