@@ -1,4 +1,4 @@
-# [Name of Research]
+# RP005: Homepage Redesign Research, Individual Donors
 
 ## Research Date: 
 - Start Date: July 2021 
