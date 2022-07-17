@@ -37,7 +37,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI/UX Designer](UI-UX-Designer)
 
-[UI/UX Researcher](UI-UX-Researcher)
+[UI/UX Researcher](Research)
 
 [Data Scientist](Data-Scientist)
 
