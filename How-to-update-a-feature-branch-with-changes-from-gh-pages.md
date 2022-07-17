@@ -110,9 +110,6 @@
             <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
        </details>
      
-
-
-ADD IMAGES BELOW
 ### 6. Update the branch you just created with gh-pages using the commands below:
    - ```bash
      git merge gh-pages # This merges gh-pages into your branch
