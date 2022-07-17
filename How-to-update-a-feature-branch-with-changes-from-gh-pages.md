@@ -142,14 +142,14 @@ ADD IMAGES BELOW
            <b>Note:</b> While there are default options to select all of the green highlighted code, all of the blue highlighted code to resolve the merge conflict, or accept both, sometimes it's none of those options. In other words, sometimes to resolve the merge conflict correctly, it can be a mix of some of the code highlighted in green and some of the code highlighted in blue.
          <li>To help resolve the merge conflict and figure out what code is the correct code, you can</li>
            <ul>
-             <li>On the GitHub website, go to the [hackforla/website](https://github.com/hackforla/website) repo and take a look at the files with merge conflicts and the commit history of each file on both</li>
+             <li>On the GitHub website, go to the <a href="https://github.com/hackforla/website">hackforla/website</a> repo and take a look at the files with merge conflicts and the commit history of each file on both</li>
              <ul>
                <li>the gh-pages branch and</li>
                <li>the feature branch</li>
              </ul>
              <li>Do a comparison of the feature branch with gh-pages branch to see what prs are specific to the feature branch. To do this, here are the instructions:</li>
                <ul>
-                 <li>On the GitHub website, go to the [hackforla/website](https://github.com/hackforla/website) repo</li>
+                 <li>On the GitHub website, go to the <a href="https://github.com/hackforla/website">hackforla/website</a> repo</li>
                  <li>Click on "Pull requests"</li>
                  <li>Click on "New pull request" button. (We are not going to actually make a pull request. Just use the comparison feature.)</li>
                  <li>To do the comparison, set the following:<li>
