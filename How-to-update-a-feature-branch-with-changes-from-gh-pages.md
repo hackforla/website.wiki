@@ -129,14 +129,15 @@ ADD IMAGES BELOW
      <details>
        <summary>Click here for some tips for resolving merge conflicts:</summary>
        <ul>
-         <li>With the warning message, it should tell you which file(s) have merge conflicts.</li> INSERT IMAGE
+         <li>With the warning message, it should tell you which file(s) have merge conflicts.</li>
          <details>
            <summary>Click here to see an example of a file indicated with a merge conflict. (<b>Note:</b> Your merge conflict may list multiple files.)</summary>
-           <img alt="" src="https://user-images.githubusercontent.com/31293603/179381240-a7015f88-bace-4b71-a046-7888111f2236.png">
+           <img alt="" src="https://user-images.githubusercontent.com/31293603/179381384-2d84e6a2-8ba3-48f9-8193-c95d52367b48.png">
          </details>
-         <li>After opening the file(s) with merge conflicts in VS Code, you will see merge conflicts highlighted in green and blue. INSERT IMAGE
+         <li>After opening the file(s) with merge conflicts in VS Code, you will see merge conflicts highlighted in green and blue.
            <details>
              <summary>Click here to see an example of the green and blue merge conflict highlighting in VS Code</summary>
+             <img alt="" src="https://user-images.githubusercontent.com/31293603/179381435-a832548c-f351-4882-a09a-031eff576ebb.png">
            </details>
            <b>Note:</b> While there are default options to select all of the green highlighted code, all of the blue highlighted code to resolve the merge conflict, or accept both, sometimes it's none of those options. In other words, sometimes to resolve the merge conflict correctly, it can be a mix of some of the code highlighted in green and some of the code highlighted in blue.
          <li>To help resolve the merge conflict and figure out what code is the correct code, you can</li>
