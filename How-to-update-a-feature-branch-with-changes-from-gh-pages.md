@@ -158,9 +158,10 @@ ADD IMAGES BELOW
                      <li>compare: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.</li>
                    </ul>
                  <li>The results should show all the commits and changed files on the feature branch that are different from gh-pages. This can help with figuring out which pull requests/commits are specific to the feature branch.</li>
-                 <li><b>Note:</b> Any commits that start with "Merge branch `gh-pages` into..." or "Merge pull request #..." are from updating the feature branch with the latest changes from the gh-pages branch.</li> INSERT IMAGE
+                 <li><b>Note:</b> Any commits that start with "Merge branch `gh-pages` into..." or "Merge pull request #..." are from updating the feature branch with the latest changes from the gh-pages branch.</li>
                  <details>
                    <summary>Click here to see an example of a comparison between gh-pages and a feature branch</summary>
+                   <img src="https://user-images.githubusercontent.com/31293603/179381683-f7e6c5c0-bd97-4960-a241-4234fff02a90.png" alt="">
                  </details>
                </ul>
            </ul>
