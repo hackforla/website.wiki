@@ -124,13 +124,15 @@ ADD IMAGES BELOW
    - If there **are** any merge conflicts, you will see a warning message of "Automatic merge failed; fix conflicts and then commit the result." You will need to resolve these merge conflicts before continuing with the rest of the steps. INSERT IMAGE
      <details>
         <summary>Click here to see an example of a merge conflict warning</summary>
+        <img alt="" src="https://user-images.githubusercontent.com/31293603/179381130-3c023a5c-c67a-4e64-86e4-dc919f587e01.png">
      </details>  
      <details>
        <summary>Click here for some tips for resolving merge conflicts:</summary>
        <ul>
          <li>With the warning message, it should tell you which file(s) have merge conflicts.</li> INSERT IMAGE
          <details>
-           <summary>Click here to see an example of a file indicated with a merge conflict</summary>
+           <summary>Click here to see an example of a file indicated with a merge conflict. (<b>Note:</b> Your merge conflict may list multiple files.)</summary>
+           <img alt="" src="https://user-images.githubusercontent.com/31293603/179381240-a7015f88-bace-4b71-a046-7888111f2236.png">
          </details>
          <li>After opening the file(s) with merge conflicts in VS Code, you will see merge conflicts highlighted in green and blue. INSERT IMAGE
            <details>
