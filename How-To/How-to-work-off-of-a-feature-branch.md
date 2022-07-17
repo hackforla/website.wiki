@@ -35,7 +35,13 @@ This guide describes how to set up a local branch while working off of a feature
     # this is the same as always
     git push origin {YOUR BRANCH}
     ```
-- Create a pull request that is comparing across forks, from your branch to the feature branch
-  - The into branch should be the feature branch you based your local branch off in [Step 1: Create your branch](https://github.com/hackforla/website/wiki/How-to-update-a-feature-branch#1-update-your-gh-pages-on-your-forked-remote-repository-by). As an example, continuing from the example given in step 1, the "into" for that pull request would be set to `hackforla:wins-feature-1`. 
-
+- Create a pull request that is comparing across forks, from your branch to the feature branch with the following settings:
+  - **base repository:** hackforla/website
+  - **base:** {FEATURE BRANCH NAME}, where {FEATURE BRANCH NAME} is the name of the feature branch you want to update.
+  - **head repository:** {YOUR GITHUB HANDLE}/website, where {YOUR GITHUB HANLDE} is your GitHub handle
+  - **compare:** {YOUR BRANCH}, where {YOUR BRANCH} is the branch you created in step 1
+  <details>
+    <summary>Screenshot of an example where the feature branch is feature-homepage-launch</summary>
+    <img alt="" src="https://user-images.githubusercontent.com/31293603/179375637-6ec839bc-b62e-4908-a370-d3e686a71724.png">
+  </details>
 
