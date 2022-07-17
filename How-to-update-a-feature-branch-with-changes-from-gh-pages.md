@@ -10,7 +10,7 @@
        <summary>Example of a forked remote gh-pages branch that is "This branch is up to date with hackforla/website:gh-pages."</summary>
        <img src="https://user-images.githubusercontent.com/31293603/176553592-34310d50-fb6d-45b1-84d5-66b1cab22dce.png">
      </details>
-     If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch by re-forking hackforla/website repo. **You cannot proceed with the rest of the steps below until you fix your gh-pages branch.**
+     If it is "...ahead hackforla:gh-pages, you need to fix your forked remote gh-pages branch by re-forking hackforla/website repo. <b>You cannot proceed with the rest of the steps below until you fix your gh-pages branch.</b>
    - Click "Fetch upstream" and then the "Fetch and merge" button.
      <details>
        <summary>Animation showing clicking "Fetch upstream" and then the "Fetch and merge" button</summary>
