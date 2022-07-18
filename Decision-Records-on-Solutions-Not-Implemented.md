@@ -20,4 +20,5 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 - [Maintaining the Design System webpages](https://github.com/hackforla/website/wiki/DR:-Maintaining-the-Design-System-webpages)
 - [Capitalization of menu items in nav bar and header](https://github.com/hackforla/website/wiki/DR:-Capitalization-of-menu-items-in-nav-bar-and-header)
 - [Sanitize project markdown to prevent Liquid Injection attacks](https://github.com/hackforla/website/wiki/DR:-Sanitize-project-markdown-to-prevent-Liquid-Injection-attacks)
+- [Squashing PR GitHub Actions bug, not adding labels or instructions](https://github.com/hackforla/website/wiki/DR:-Squashing-PR-GitHub-Actions-bug,-not-adding-labels-or-instructions)
 ---
