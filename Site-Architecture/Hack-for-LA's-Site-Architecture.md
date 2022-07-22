@@ -9,7 +9,7 @@ This guide provides a description of the folders and files in the [Hack for LA W
 * [Sass](https://sass-lang.com/documentation) - a stylesheet language used in .scss files, which Jekyll compiles into CSS
 
 **If you're ready to skip to creating a page:**
-[Creating a page for Hack for LA](How-to-create-a-page-on-the-HfLA-website.md) 
+[How to create a page on the HfLA website](https://github.com/hackforla/website/wiki/How-to-create-a-page-on-the-HfLA-website) 
 
 ### Contents: 
 1. [Repository Overview](#repository-overview)
