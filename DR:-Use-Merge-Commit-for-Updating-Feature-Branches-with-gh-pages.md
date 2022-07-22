@@ -8,6 +8,7 @@ Feature branches become out of date with the code in the gh-pages branch. After 
 
 #### Potential Solution
 Merging the pull request for updating the branch into the feature branch using "**Create a merge commit"** option.
+---> Copy and paste info here about how to do this or maybe just link to step D in the how to wiki article
 
 #### Feasibility Determination
 The proposed solution above is feasible and the desired 
