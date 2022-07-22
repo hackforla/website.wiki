@@ -1,3 +1,17 @@
+
+#  Research Output Overview
+This page will house all the research done by the Website team. It's currently a work in progress; help us get all the current research onto the Wiki.
+
+## Steps:
+1. Copy template
+2. Create a new wiki page
+3. Paste in Template
+4. Name page Research Label number: [replace brackets and this text with name of your research]
+5. Fill out the new page
+6. Link the new page under the relevant section of Research Documents
+
+## Research Documents
+
 ### [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
 - Personas
   - [RP005: Homepage Redesign Research, Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
