@@ -8,7 +8,7 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_Design Lead_**
 - [Phuong Van - Slack DM](https://hackforla.slack.com/app_redirect?channel=U031MRNSLNS)
 
-**_Tech Leads_**
+**_Tech Lead_**
 - [Kathryn Silva Conway - Slack DM](https://hackforla.slack.com/app_redirect?channel=U037LRF8QC9)
 
 **_Merge Team_**
