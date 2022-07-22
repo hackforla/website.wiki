@@ -9,13 +9,8 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Phuong Van - Slack DM](https://hackforla.slack.com/app_redirect?channel=U031MRNSLNS)
 
 **_Tech Leads_**
-- [Tamara Snyder - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02SQV06ARZ)
+- [Kathryn Silva Conway - Slack DM](https://hackforla.slack.com/app_redirect?channel=U037LRF8QC9)
 
 **_Merge Team_**
-- [Devin Krizwold - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0328U1L7L2)
-- [Kathryn Silva Conway - Slack DM](https://hackforla.slack.com/app_redirect?channel=U037LRF8QC9)
 - [Wilny Duong - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02RYCEV1PS)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
-
-**_Product Managers_**
-- [Providence Onyenekwe - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02TECJJ3R7)
