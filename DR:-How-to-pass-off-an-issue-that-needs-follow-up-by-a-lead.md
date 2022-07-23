@@ -11,4 +11,4 @@ How to pass off an issue that needs follow-up by a lead? Also, how to keep track
 - Then, the respective leads will check the `ready for [INSERT ROLE] lead` for their role and follow up with the issue.
 
 #### Feasibility Determination
-This is feasible. Also, it allows a way to pass off an issue that needs follow-up by a lead and it keeps track of issues that still need follow-up. 
+This is feasible. Also, it allows a way to pass off an issue that needs follow-up by a lead and it keeps track of issues that still need follow-up by just filtering by the label. 
