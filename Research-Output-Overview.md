@@ -16,7 +16,7 @@ This page will house all the research done by the Website team. It's currently a
 * Research 3 - Open Roles Page Research 
 * Research 4 - Member Feature Page Research
 * Research 5 - Homepage Redesign Research: New Hero Image
-* Research 6 - User Persona Research
+* [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
 * Research 7 - Impact Page Research
 * Research 8 - Navigation Tab Research
 * [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
@@ -26,12 +26,12 @@ This page will house all the research done by the Website team. It's currently a
 ### [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
 - Personas
   - [RP005: Homepage Redesign Research, Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
-- [Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
+- [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
 
 ### [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
 - [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
   - Contains data, analysis and recommendations for next steps on improving the onboarding process.
-- [User Persona Research](https://github.com/hackforla/website/wiki/Persona-Research)
+- [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
   - Contains list of HfLA target users and the status of their respective personas.
 - [Homepage Redesign Research](https://github.com/hackforla/website/wiki/Homepage-redesign-research)
   - Contains data, analysis and recommendations for next steps for the HfLA homepage redesign.
