@@ -23,12 +23,12 @@ This page will house all the research done by the Website team. It's currently a
 
 
 
-### [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
+### Completed Research
 -  User Personas
-  > [Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
+     > [Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
 - [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
 
-### [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
+### In-Progress Research
 - [Research 1 - Volunteer Onboarding Process Research](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research)
   - Contains data, analysis and recommendations for next steps on improving the onboarding process.
 - [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
@@ -37,23 +37,19 @@ This page will house all the research done by the Website team. It's currently a
   - Contains data, analysis and recommendations for next steps for the HfLA homepage redesign.
 
 ### [Research Being Audited](https://github.com/hackforla/website/wiki/Research-Being-Audited)
-- [Member Feature Page Research](https://github.com/hackforla/website/wiki/Member-Feature-Page-Research)
-  - Contains early research planning questions. 
-- [Impact Page Research](https://github.com/hackforla/website/wiki/Impact-Page-Research)
-  - Contains early research planning questions. 
-- [General Website Research](https://github.com/hackforla/website/wiki/General-Website-Research)
-  - Contains research pertaining to general website interests such as best practices for nonprofits, analytics, and true intent surveys.
-- [Research Templates](https://github.com/hackforla/website/wiki/Research-Templates)
-  - Contains templates for research plans, interview guides, and usability testing.
-
-### [Research Ready for Work](https://github.com/hackforla/website/wiki/Research-Ready-for-Work)
-- Personas
-  - [Advisor Research](https://github.com/hackforla/website/wiki/Advisor-Research)
+- All Research Wiki pages are currently being audited and updated
 
 
-## [Research Templates](https://github.com/hackforla/website/wiki/Research-Templates)
-  - Contains templates for research plans, interview guides, and usability testing.
+### [Research yet to be started](https://github.com/hackforla/website/wiki/Research-Ready-for-Work)
+- 
 
+
+## Research Resources
+* [Homepage redesign research plan (Contains interview guide example)](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
+
+* [Research Plan Template](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
+
+* [Usability Testing Template](https://docs.google.com/document/d/1sxi1VPx1pkMdgRwLjsAOjRY-hHV3IIXejpILW1Pebv8/edit)
 
 ## Template
 [Wiki Template for Research](research-wiki-template)
