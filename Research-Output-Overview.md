@@ -24,8 +24,8 @@ This page will house all the research done by the Website team. It's currently a
 
 
 ### [Completed Research](https://github.com/hackforla/website/wiki/Completed-Research)
-- Personas
-  - [RP005: Homepage Redesign Research, Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
+-  User Personas
+  - [Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
 - [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
 
 ### [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
