@@ -27,7 +27,7 @@ This page will house all the research done by the Website team. It's currently a
 - Personas
   - [RP005: Homepage Redesign Research, Individual Donors](https://github.com/hackforla/website/wiki/Donor-Research) 
 - Wins Page
-  - [Wins Page Submission Process Research](https://github.com/hackforla/website/wiki/Wins-submission-process-research)
+  - [Wins Page Submission Process Research](https://github.com/hackforla/website/wiki/Resaerch-9:Wins-Page-Research)
 
 ### [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
 - [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
