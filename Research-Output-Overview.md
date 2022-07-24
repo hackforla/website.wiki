@@ -29,7 +29,7 @@ This page will house all the research done by the Website team. It's currently a
 - [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
 
 ### [In Progress Research](https://github.com/hackforla/website/wiki/Research-In-Progress)
-- [HfLA Onboarding Research](https://github.com/hackforla/website/wiki/Onboarding-Research)
+- [Research 1 - Volunteer Onboarding Process Research](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research)
   - Contains data, analysis and recommendations for next steps on improving the onboarding process.
 - [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
   - Contains list of HfLA target users and the status of their respective personas.
