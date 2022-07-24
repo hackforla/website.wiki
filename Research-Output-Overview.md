@@ -12,7 +12,7 @@ This page will house all the research done by the Website team. It's currently a
 
 ## Research Documents
 * [Research 1 - Volunteer Onboarding Process Research ](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research) 
-* [Research 2 - Overall Website Research: Usability Testing ](https://drive.google.com/drive/folders/1iCokyrebdGHlk7hU1WR3zM86-IN_nNJ_)
+* [Research 2 - Overall Website Research: Usability Testing ](https://github.com/hackforla/website/wiki/Research-2-:-Overall-Website-Research-,-Usability-Testing)
 * [Research 3 - Open Roles Page Research](https://github.com/hackforla/website/wiki/Research-3-:-Open-Roles-Page-Research)
 * [Research 4 - Member Feature Page Research](https://github.com/hackforla/website/wiki/Research-4-:-Member-Feature-Page-Research)
 * [Research 5 - Homepage Redesign Research: New Hero Image](https://github.com/hackforla/website/wiki/Research-5-:-Homepage-Redesign-Research--New-Hero-Image)
