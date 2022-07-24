@@ -36,11 +36,11 @@ This page will house all the research done by the Website team. It's currently a
 - [Research 5 - Homepage Redesign Research: New Hero Image](https://github.com/hackforla/website/wiki/Research-5-:-Homepage-Redesign-Research--New-Hero-Image)
   - Contains data, analysis and recommendations for next steps for the HfLA homepage redesign.
 
-### [Research Being Audited](https://github.com/hackforla/website/wiki/Research-Being-Audited)
+### Research Being Audited
 - All Research Wiki pages are currently being audited and updated
 
 
-### [Research yet to be started](https://github.com/hackforla/website/wiki/Research-Ready-for-Work)
+### Research yet to be started
 - 
 
 
