@@ -51,6 +51,10 @@ This page will house all the research done by the Website team. It's currently a
 
 * [Usability Testing Template](https://docs.google.com/document/d/1sxi1VPx1pkMdgRwLjsAOjRY-hHV3IIXejpILW1Pebv8/edit)
 
+* [Figma File](https://www.figma.com/files/team/1066782455571373430/hackforla.org-website?fuid=879938009331310331)
+
+* [Miro board](https://miro.com/app/board/uXjVO8mpdzI=/)
+
 ## Template
 [Wiki Template for Research](research-wiki-template)
 
