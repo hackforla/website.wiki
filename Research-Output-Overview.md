@@ -16,12 +16,10 @@ This page will house all the research done by the Website team. It's currently a
 * Research 3 - Open Roles Page Research 
 * Research 4 - Member Feature Page Research
 * Research 5 - Homepage Redesign Research: New Hero Image
-* Research 6 - Homepage Redesign Research: Individual Donor
-* Research 7 - Homepage Redesign Research: Corporate Donor
-* Research 8 - Homepage Redesign Research: Advisor
-* Research 9 - Impact Page Research
-* Research 10 - Navigation Tab Research
-* Research 11 - Wins Page Research
+* Research 6 - User Persona Research
+* Research 7 - Impact Page Research
+* Research 8 - Navigation Tab Research
+* Research 9 - Wins Page Research
 
 
 
