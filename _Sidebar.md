@@ -65,6 +65,7 @@
 + **[Credits yml file template for Tools](https://github.com/hackforla/website/wiki/Credits-yml-file-template-for-Tools)**
 + **[New webpage file template](How-to-create-a-page-on-the-HfLA-website)**
 + **[Project.md file template](project.md-file-template)**
++ **[guide.html file template](guide.html-file-template)**
 
 </details>
 
