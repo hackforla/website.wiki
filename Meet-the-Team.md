@@ -14,3 +14,5 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_Merge Team_**
 - [Wilny Duong - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02RYCEV1PS)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
+- [Sakari Salminiitty - Slack DM](https://hackforla.slack.com/app_redirect?channel=U01UMFCKKT5)
+
