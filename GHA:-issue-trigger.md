@@ -1,5 +1,5 @@
 ## Summary
-- Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project boa
+- Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project board
 ### Scheduled
 - Issue opened 
 ### Workflow
