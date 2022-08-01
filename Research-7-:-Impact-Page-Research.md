@@ -1,4 +1,4 @@
-# [Name of Research]
+# Impact Page Research
 
 ## Research Date: 
 Start date January 2022 
