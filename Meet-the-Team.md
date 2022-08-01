@@ -3,7 +3,7 @@
 Feel free to Slack DM anyone on this list in case you have any questions.
 
 **_UX Research Lead_**
-- [Simone Campbell - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0260MKR5EJ)
+- [Vaisali Krishna Kumar] - Slack DM](https://hackforla.slack.com/app_redirect?channel=U028RCG9Z44)
 
 **_Design Lead_**
 - [Phuong Van - Slack DM](https://hackforla.slack.com/app_redirect?channel=U031MRNSLNS)
