@@ -2,7 +2,9 @@
 
 ## Research Date: 
 - Start Date: July 2021 
-- End Date: September 2021## Summary of Research 
+- End Date: September 2021
+
+## Summary of Research 
 
 ### Question
 
