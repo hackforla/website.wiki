@@ -45,7 +45,7 @@ Ensure mobile users are able to access website content using the top navigation 
 ### Action Items Spreadsheet
 
 ---
-The last review was completed by _name_____ on ___date____ on issue [#2686](https://github.com/hackforla/website/issues/2686)
+The last review was completed by Vaisali Krishna Kumar on 2022-08-01 on issue [#2686](https://github.com/hackforla/website/issues/2686)
 
 ---
 ### Related Wiki Pages
