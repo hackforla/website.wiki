@@ -201,6 +201,25 @@
   - It is recommended that you have updated a feature branch yourself in a previous issue before reviewing this pull request. If you haven't ever updated a feature branch before, then please do steps 1-6 above to familiarize yourself with how to do it, and then just read step 7 (because you don't  need to open a pull request but should know how it's done and what the settings are for it.)  
   - If you do not know what the website on the feature branch looks like or it has been a while since you have viewed changes to the feature branch, you need to follow steps 3-4 to familiarize yourself with what is on the feature branch.
   - After pulling the code from the pull request into your local computer, remember to `docker-compose up` to view the site. **Note:** Before you `docker-compose up`, I recommend deleting the `_site` directory in the root folder (website), deleting the `.jekyll-metadata` file in the root folder (website), and then clearing the cache in your browser. The reason is it makes sure that what you see visually when you `docker-compose up` is the updates/code from the pull request and not from some previous code you were viewing.
+- UPDATE THIS SECTION FOR HOW TO USE THIS FOR REVIEWS !!!!!!!!!!!!!!!!!!! To do the comparison, set the following:
+       - base repository: hackforla/website
+       - base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is the name of the feature branch you want to update.
+       - head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is your GitHub handle.
+       - compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch you just created.
+       The result should be "There isn’t anything to compare".
+
+       <br>
+       <details>
+          <summary>Click here for an example of the settings and the desired result of the comparison</summary>
+            This example uses
+            <ul>
+              <li>base repository: hackforla/website</li>
+              <li>base: {FEATURE-BRANCH-NAME}, where {FEATURE-BRANCH-NAME} is feature-homepage-launch.</li>
+              <li>head repository: {YOUR-GITHUB-HANDLE}/website, where {YOUR-GITHUB-HANDLE} is JessicaLucindaCheng.</li>
+              <li>compare: {YOUR-BRANCH}, where {YOUR-BRANCH} is the branch update-feature-homepage-launch-on-June-29-2022.</li>
+            </ul>
+            <img src="https://user-images.githubusercontent.com/31293603/176592071-67147132-1b4c-40ef-bfd5-cee9f0589a81.png">
+       </details>
 
 ## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
 9. Read the [INSERT DECISION RECORD]
