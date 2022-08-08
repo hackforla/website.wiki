@@ -204,7 +204,18 @@
 
 ## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
 9. Read the [INSERT DECISION RECORD]
-10. To merge the pull request into the feature branch,
+10. After the "update a feature branch" pull request has been reviewed, to merge the pull request into the feature branch,
    - Go to https://github.com/hackforla/website
    - Click "Settings"
-   - Then, scroll down
+   - Then, scroll down to the "Pull Requests" section and check the box next to "Allow merge commits". Note: We are only enabling this temporarily for merging "update a feature branch" pull requests.
+   - Navigate to the "update a feature branch" pull request and scroll down to the bottom of the pull request
+   - Click on the dropdown arrow and select "Create a merge commit" option.
+     <details>
+       <summary>Click here to see a screenshot of how to select "Create a merge commit" option</summary>
+       <img width="243" alt="create-a-commit-merge" src="https://user-images.githubusercontent.com/31293603/183454460-682c8a3a-6c90-46ec-bf2c-6e3277f15929.png">
+     </details>
+   - Then click "Merge pull request".
+   - (Optional) Edit the commit message.
+   - Then click "Confirm merge"
+   - Once done merging the pull request, go back to "Settings"
+   - Then, scroll down to the "Pull Requests" section and **uncheck** the box next to "Allow merge commits" because we want to make sure that most pull requests are not merged using that option.
