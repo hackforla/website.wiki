@@ -15,3 +15,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 
 ## Records
 - [DR: How to pass off an issue that needs follow up by a lead](https://github.com/hackforla/website/wiki/DR:-How-to-pass-off-an-issue-that-needs-follow-up-by-a-lead)
+- [DR: Use Merge Commit for Updating Feature Branches with gh pages](https://github.com/hackforla/website/wiki/DR:-Use-Merge-Commit-for-Updating-Feature-Branches-with-gh-pages)
