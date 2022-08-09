@@ -222,7 +222,7 @@
        </details>
 
 ## D. (TECH LEADS ONLY) Merge the pull request into the feature branch with "Create a Merge Commit"
-9. Read the [INSERT DECISION RECORD]
+9. Read the [DR: Use merge commit for updating a feature branch with gh pages](https://github.com/hackforla/website/wiki/DR:-Use-merge-commit-for-updating-a-feature-branch-with-gh-pages) wiki page.
 10. After the "update a feature branch" pull request has been reviewed, to merge the pull request into the feature branch,
    - Go to https://github.com/hackforla/website
    - Click "Settings"
