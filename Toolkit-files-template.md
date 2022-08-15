@@ -12,7 +12,9 @@ Entries are placed in the _guide-pages. Jekyll pulls them into the cards on the 
 #name file as guide-name.html
 
 title: 
+#if description is >210 characters, short description will be used. Keep the short description under 210 characters.
 description: 
+short-description:
 card-type: guide-page
 #types of status: work-in-progress, depreciated, completed
 status: 
@@ -28,13 +30,16 @@ source:
 recommended-by: 
 #default svg is 'svg/default.svg'
 svg: 
-resource-url: ''
+resource-url-completed: 
+resource-url-wip:
+resource-url-depreciated:
 ---
 ```
 ### Links
 On the project card on Toolkit homepage:
 
-* Title will be linked to resource-url if guide status is 'completed'
+* Title will be linked to resource-url-completed if guide status is 'completed'
+* The "work in progress" text on the bottom right of the card will be linked to resource-url-wip if guide status is 'work-in-progress'
 
 
 ***
