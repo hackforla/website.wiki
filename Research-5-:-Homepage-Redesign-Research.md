@@ -1,4 +1,4 @@
-# Homepage Redesign Research -New Hero Image
+# Homepage Redesign Research 
 
 ## Research Date: 
 
