@@ -12,6 +12,7 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Kathryn Silva Conway - Slack DM](https://hackforla.slack.com/app_redirect?channel=U037LRF8QC9)
 
 **_Merge Team_**
+- [Arpita Pandya - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02LQ20MEDU)
 - [Wilny Duong - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02RYCEV1PS)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
 - [Sakari Salminiitty - Slack DM](https://hackforla.slack.com/app_redirect?channel=U01UMFCKKT5)
