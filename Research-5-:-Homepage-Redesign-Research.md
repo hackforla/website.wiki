@@ -25,10 +25,12 @@
 
 ### Scripts
 [A script to recruit participants-individual and corporate donors](https://docs.google.com/document/d/1Vxn0QV8bfk6yk3J91-aQ3PqANMHF7_0XCkwuaCtdjs4/edit)
+[Interview Questions Volunteers](https://docs.google.com/document/d/17i4677WENNcuQ-e0FBiIgbdiXuptaigo5B4NhP1xBTU/edit)
 
 ### Interview recordings & Transcripts
+Individual Donors
 * Participant 1:
-   [Interview, Homepage review and Preference Testing_001](https://docs.google.com/document/d/1rttQ6WoEketV9LN6PKDvApgyld61TBgHO3fBOILcPPY/edit), [Demographic Survey_001](https://docs.google.com/document/d/1EZ9mcp8BmaNvk-wsxmfYUEnX_vruYm-Nu1GHu0FBwVg/edit)
+   [Interview, Homepage review and Preference Testing_001](https://docs.google.com/document/d/1rttQ6WoEketV9LN6PKDvApgyld61TBgHO3fBOILcPPY/edit), [Demographic Survey_001](https://docs.google.com/document/d/1EZ9mcp8BmaNvk-wsxmfYUEnX_vruYm-Nu1GHu0FBwVg/edit),
 [Video](https://drive.google.com/drive/folders/1dI1RX4A5dgYE7xRdLJjay_XMypWDdsNS)
 
 * Participant 2: 
@@ -38,12 +40,21 @@
 [Interview notes_003](https://docs.google.com/document/d/1KKQKI8we0zTmkGug1Tbbq4KmRzFYG1suCesBJUnLCW8/edit), [Demographic survey_003](https://docs.google.com/document/d/15R7jPhzx1s2JTvRSV2xWpbAVYTvBnz-H/edit), [Video](https://drive.google.com/file/d/19fBYShr26gKSd7oHPqtqouY_v2mwTNYb/view?usp=sharing)
 
 * Participant 4:
-[Interview, Homepage review and Preference Testing_004](https://docs.google.com/document/d/1r6ECNXqHqR3C9NFinHduHb35Wph7mrvX8uiksmTeOQA/edit), [Demographic Survey_004](https://docs.google.com/document/d/1WAAzwjbya5w-mDjiGpg9jFbKvybIYtP9M1T_s8E2bCA/edit)
+[Interview, Homepage review and Preference Testing_004](https://docs.google.com/document/d/1r6ECNXqHqR3C9NFinHduHb35Wph7mrvX8uiksmTeOQA/edit), [Demographic Survey_004](https://docs.google.com/document/d/1WAAzwjbya5w-mDjiGpg9jFbKvybIYtP9M1T_s8E2bCA/edit),
 [Video](https://drive.google.com/file/d/18q0wJDVh5D2MfmkBfPUNrKBsBxgpwzId/view?usp=sharing)
 
+Volunteers
+* [Participant 1 and 2](https://docs.google.com/document/d/1hbxF3qwiz9_zZd5idMQ9eOM30kq8jPPXD6jE3wR4dYQ/edit)
+* [Participants 3](https://docs.google.com/document/d/1I2hiSXYFZJG61SzrVKuL6r9rJiVn1X8mgDSxlwUVSI8/edit)
+* [Participant 4](https://docs.google.com/document/d/11MhdWy-Mco-a7txy9x4cY5O_LRoSdp1AuWdRqaLhReQ/edit)
+
+
 ### Synthesis (Miro or Figjam)
+[Research Synthesis](https://miro.com/app/board/o9J_l6zD0JA=/)
 
 ### Presentation of Findings	
+[Individual Donor Research Findings](https://docs.google.com/presentation/d/1qJZMH92gPwCt3d34Ba5RFvw4ZnH-NAqej2wQRPn5yXE/edit#slide=id.gfaa3405fc3_0_25)
+
 
 ### Action Items Spreadsheet
 
