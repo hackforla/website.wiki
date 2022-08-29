@@ -3,12 +3,22 @@
 ## Research Date: 
 
 ## Summary of Research 
+We started the new homepage mockups from scratch because most of the current homepage is being moved to a dedicated Projects page. 
+We based the mockups off of standards on other nonprofits’ websites, as well as our needs for the HfLA homepage. Then we conducted research to validate and iterate the designs based on our findings.
 
 ### Question
 
 ### Purpose
+The main goal of this study is to guide the redesign of HfLA’s homepage so that it will:
+* Attract volunteers, donors, partners, and advisors to HfLA
+* Improve upon the current homepage, which is dominated by a very long scroll of projects
+
 
 ### Methods
+C&C Analysis,
+Interview,
+Preference testing.
+
 
 ## Current Status
 
@@ -54,10 +64,11 @@ Volunteers
 
 ### Presentation of Findings	
 [Individual Donor Research Findings](https://docs.google.com/presentation/d/1qJZMH92gPwCt3d34Ba5RFvw4ZnH-NAqej2wQRPn5yXE/edit#slide=id.gfaa3405fc3_0_25)
-
+[Volunteer Research Findings](https://docs.google.com/presentation/d/1xqTZ_iR0erUF39E83Ron1qdvCY_iBIVmn-eRmL-S4YM/edit#slide=id.ge5a3ace329_0_6)
+[C&C Analysis](https://docs.google.com/spreadsheets/d/1FoVsrC26B2jmKaWfahf4hZ9Lwg5vwhyzrg4Ep0yK3LA/edit#gid=0)
 
 ### Action Items Spreadsheet
-
+[Homepage Action Items](https://docs.google.com/spreadsheets/d/1NsFusedaaqZLtCejj2s3ere0zkTO_rrssBVfplc8fKs/edit#gid=0)
 ---
 The last review was completed by _name_____ on ___date____ on issue [#](https://github.com/hackforla/website/issues/____)
 
