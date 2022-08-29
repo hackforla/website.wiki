@@ -69,6 +69,8 @@ Volunteers
 
 ### Action Items Spreadsheet
 [Homepage Action Items](https://docs.google.com/spreadsheets/d/1NsFusedaaqZLtCejj2s3ere0zkTO_rrssBVfplc8fKs/edit#gid=0)
+
+
 ---
 The last review was completed by _name_____ on ___date____ on issue [#](https://github.com/hackforla/website/issues/____)
 
