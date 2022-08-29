@@ -10,7 +10,18 @@ This page will house all the research done by the Website team. It's currently a
 5. Fill out the new page
 6. Link the new page under the relevant section of Research Documents
 
-## Research Documents
+## Research Documents by Page Name
+1. Homepage 
+2. Wins Page
+3. Projects Page
+4. Join Us Page
+5. Toolkits Page
+6. Member Feature Page
+7. Impact Page
+
+
+
+## Research Documents by research conducted
 * [Research 1 - Volunteer Onboarding Process Research ](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research) 
 * [Research 2 - Overall Website Research: Usability Testing ](https://github.com/hackforla/website/wiki/Research-2-:-Overall-Website-Research-,-Usability-Testing)
 * [Research 3 - Open Roles Page Research: Usability Testing](https://github.com/hackforla/website/wiki/Research-3-:-Open-Roles-Page-Research)
