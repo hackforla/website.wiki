@@ -8,7 +8,7 @@
 
 [Volunteer Research - Org rep](https://github.com/hackforla/website/wiki/Volunteer-Research-Org) (Status: In Progress)
 
-[Partner Research]() (Status: Research not started)
+[Partner Research](https://github.com/hackforla/website/wiki/Partner-Persona-Research) (Status: Research not started)
 
 This [user groups document](https://docs.google.com/document/d/18FnLUCApXPzMB_hdtMmNrLwPcC0dsStwT___IsHWgcU/edit) contains summaries of HfLA's targeted user groups which require research.
 
