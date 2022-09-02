@@ -1,10 +1,10 @@
-[Advisor Research](https://github.com/hackforla/website/wiki/Advisor-Research) (Status: Ready for Work)
+[Advisor Research](https://github.com/hackforla/website/wiki/Advisor-Research) (Status: In Progress)
 
 [Individual Donor Research](https://github.com/hackforla/website/wiki/Donor-Research) (Status: Complete)
 
 [Corporate Donor Research](https://github.com/hackforla/website/wiki/Corporate-Donor-Research) (Status: In Progress)
 
-[Volunteer Research](https://github.com/hackforla/website/wiki/Volunteer-Research) (Status: Ready for Work)
+[Volunteer Research](https://github.com/hackforla/website/wiki/Volunteer-Research) (Status: In Progress)
 
 [Volunteer Research - Org rep](https://github.com/hackforla/website/wiki/Volunteer-Research-Org) (Status: In Progress)
 
