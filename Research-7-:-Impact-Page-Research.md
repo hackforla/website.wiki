@@ -41,7 +41,7 @@ The following documents were used to gather insight to direct research efforts:
 ### Action Items Spreadsheet
 
 ---
-The last review was completed by _name_____ on ___date____ on issue [#](https://github.com/hackforla/website/issues/____)
+The last review was completed by Vaisali Krishna Kumar on 08/01/2022 on issue [#2949](https://github.com/hackforla/website/issues/2949)
 
 ---
 ### Related Wiki Pages
