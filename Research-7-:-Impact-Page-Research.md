@@ -15,7 +15,7 @@ Start date January 2022
 - paused, not being worked on 
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Feature: RP007](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3ARP007)
 
 ## Outstanding task items
 - complete the research plan
