@@ -19,7 +19,7 @@ Semi-structured interviews
 Members of partner organizations have been identified and recruiting emails have been sent requesting interviews. 
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Feature: RP ](https://github.com/hackforla/website/issues/2705)
 
 ## Outstanding task items
 * Conduct interviews
@@ -32,8 +32,8 @@ Members of partner organizations have been identified and recruiting emails have
 [Research Plan](https://docs.google.com/document/d/1obc3S5mbcDMcqdlFYkQ9dIZz47bgAZC-NYhGeJ5RE6Q/edit?skip_itp2_check=true)
 
 ### Scripts
-[Email Recruitment Text](https://docs.google.com/document/d/1oxeB15PexGHO3ctMh39vEPu9ZtB_APy8tky5xyuSYQg/edit)
-[Interview Script](https://docs.google.com/document/d/1yrzWdByztrxHNxvVMyYkitoyxBi0WoK3d1KXOWbsV6c/edit)
+* [Email Recruitment Text](https://docs.google.com/document/d/1oxeB15PexGHO3ctMh39vEPu9ZtB_APy8tky5xyuSYQg/edit)
+* [Interview Script](https://docs.google.com/document/d/1yrzWdByztrxHNxvVMyYkitoyxBi0WoK3d1KXOWbsV6c/edit)
 
 ### Interview recordings & Transcripts
 
