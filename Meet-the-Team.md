@@ -11,7 +11,7 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_Tech Lead_**
 - [Kathryn Silva Conway - Slack DM](https://hackforla.slack.com/app_redirect?channel=U037LRF8QC9)
 
-**_Merge Team_**
+**_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
 - [Arpita Pandya - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02LQ20MEDU)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
 - [Sakari Salminiitty - Slack DM](https://hackforla.slack.com/app_redirect?channel=U01UMFCKKT5)
