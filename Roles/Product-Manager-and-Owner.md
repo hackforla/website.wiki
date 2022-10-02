@@ -17,3 +17,7 @@ Each of the resources below can be considered a work-in-progress. These resource
 ---
 ### Documents for Product Managers
 - [Product Growth Strategy](https://docs.google.com/document/d/1kKcRSo3vPPkHCpjvR75j8D_GMOHpYkENvSlEMra8hN8/edit#)
+
+### Dashboard
+#### Project Board by
+- [Ready for Milestone](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+milestone%22)
