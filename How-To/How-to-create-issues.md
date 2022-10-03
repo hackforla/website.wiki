@@ -110,7 +110,8 @@ At Hack For LA, we have several templates to choose from, but regardless of whic
 
 The Overview is the first part of any issue. It serves as a two sentence summary of what the issue is about. The goal is for anyone--developers, designers, and project managers--reading it to immediately understand the issue. Remember, to keep it at two sentences, because anything too long should be placed further down in the Resources/Instruction sections instead. Below is a good two sentence fill-in-the-blank that you can use to quickly summarize an issue.
 
->```As a [developer/programmer/designer/member of the team/etc], we need to [insert some sort of standard, such as "keep out code clean" or "fix bugs" or "make sure website appears welcoming"]. For this issue, we will [do something to fulfill our standard, such as "edit the code in the data folder" or "correct a bug in out components" or "increase the title size on the homepage"].```
+``` We need to do X for Y reason```
+Example: We need to change the alt text for an element on the Wins page so that the website is WCAG compliant.
 
 Do not worry too much about getting this right, as you will only get better with practice!
 
