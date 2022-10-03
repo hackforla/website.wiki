@@ -152,7 +152,7 @@ Just like with the action items, the amount of information provided in the Resou
 When making issues, there always need to be at minimum, 3 labels. These labels are:
 
 * 1 from the [`role` series][#roleseries]
-* 1 from the [`size` series][#sizeseries]
+* 2 from the [`size` series][#sizeseries] (one of the sizes is t-shirt and the other is points).  T-shirt is really complexity and will be changing in the future.
 * 1 from the [`Feature` series][#featureseries] **or** [`P-Feature` series][#pfeatureseries]
 
 More information about what each of these labels mean can be found in our wiki on labels. 
