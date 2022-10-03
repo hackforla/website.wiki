@@ -114,7 +114,7 @@ The Overview is the first part of any issue. It serves as a two sentence summary
 
 - Example: We need to change the alt text for an element on the Wins page so that the website is WCAG compliant.
 
-- Special note: If the sentence in the overview is not enough to understand the issue, add a details section and write a longer summary there. Do not repeat the information in the title, or the overview, or the action items below.  The detail section should be there if it's required, but used sparingly.
+- Special note: If the sentence in the Overview is not enough to understand the issue, add a Details section and write a longer summary there. Do not repeat the information in the title, or the Overview, or the Action Items below.  The Details section should be there if it's required, but used sparingly.
 
 ```
 ### Details
