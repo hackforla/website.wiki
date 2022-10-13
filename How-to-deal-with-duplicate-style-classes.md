@@ -52,7 +52,7 @@ Consider creating a reusable component if you've found a duplicate style while w
 Your code should look something similar to the image below.
 <br/>
 
-   <img width="400" alt="Screen Shot 2022-10-13 at 2 43 22 PM" src="https://user-images.githubusercontent.com/101952500/195716753-eadd2d30-bb87-41ac-9b48-3135497fc9ef.png"><img width="400" alt="Screen Shot 2022-10-13 at 2 43 04 PM" src="https://user-images.githubusercontent.com/101952500/195716762-ffe0b61c-522e-4961-abde-8717e83847b9.png">
+  <img width="400" alt="Screen Shot 2022-10-13 at 2 43 22 PM" src="https://user-images.githubusercontent.com/101952500/195716753-eadd2d30-bb87-41ac-9b48-3135497fc9ef.png"><img width="400" alt="Screen Shot 2022-10-13 at 2 43 04 PM" src="https://user-images.githubusercontent.com/101952500/195716762-ffe0b61c-522e-4961-abde-8717e83847b9.png">
 
 
    5. Once you've successfully created your styles, you may begin using them in your HTML.
