@@ -18,6 +18,7 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 - [Styling with reusable components](Standardized-Components) 
 - [How to read and interpret issue labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
 - [How to work off of a feature branch](https://github.com/hackforla/website/wiki/How-to-work-off-of-a-feature-branch)
+- [How to deal with duplicate style classes](https://github.com/hackforla/website/wiki/How-to-deal-with-duplicate-style-classes)
 
 ### Taking it to the next level:
 - [Being a Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA-Team)
