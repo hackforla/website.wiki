@@ -14,4 +14,6 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
 - [Arpita Pandya - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02LQ20MEDU)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
+- [Justin Dingeman - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03P33YE2PQ
+)
 
