@@ -4,6 +4,9 @@
 - [Software Lifecycle Diagram](https://drive.google.com/file/d/1uZ5QG0N4--nQ-jMy1BfKuZSe7Wumhtb3/view?usp=sharing)  
 - [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit)
 
+### Everyone
+- [Screen recording Software](https://www.cockos.com/licecap/) -good for making animated gifs
+
 ### Web Developer
 - [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
 - [Development Project Board](https://github.com/hackforla/website/projects/2)  
