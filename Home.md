@@ -16,6 +16,7 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 - [Hack for LA's GitHub Actions](Hack-for-LA's-GitHub-Actions)
 - [How to create a page on the website](How-to-create-a-page-on-the-HfLA-website)
 - [Styling with reusable components](Standardized-Components) 
+- [Styling a sticky sidebar nav for accessibility](https://github.com/hackforla/website/issues/2173#issuecomment-1279768721)
 - [How to read and interpret issue labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels)
 - [How to work off of a feature branch](https://github.com/hackforla/website/wiki/How-to-work-off-of-a-feature-branch)
 - [How to deal with duplicate style classes](https://github.com/hackforla/website/wiki/How-to-deal-with-duplicate-style-classes)
