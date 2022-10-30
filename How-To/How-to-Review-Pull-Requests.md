@@ -96,6 +96,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 | [Step 4: Take a look at the source code.](#Step4) |
 | [Step 5: Check for anything else.](#Step5) |
 | [Step 6: Approve the pull request.](#Step6) |
+| [Step 7: Clean up your working repo.](#Step7) |
 
 | Supplementary Materials | 
 | ------------- |
@@ -279,7 +280,18 @@ If after reading the linked issue, you find yourself confused, do not panic! Thi
 
 ## Step 3: View the changes in the browser.
 
-The easiest way to view the collaborator's changes is to see them for yourself! Outlined below are steps to download the collaborator's branch into your own version of the website.
+The easiest way to view the collaborator's changes is to see them for yourself! Outlined below are steps to download the collaborator's branch into your own version of the website. Before creating a new branch in your repository, always sync your forked repo to the main repo. From your personal website fork on GitHub, click "Sync fork" at the right of the screen, then click "Update branch." You can also update your <code>gh-pages</code> branch by running <code>git pull</code> from the command line.
+
+<details>
+<summary>Example of how to sync your forked repo to the main repo</summary>
+
+<br>
+
+> <img src="images/how-to-review-pull-requests/step3-sync-demo.gif" width="" height="" />
+
+<br>
+
+</details>
 
 <details>
 <summary>Commandline instructions for Development Team</summary>
@@ -412,6 +424,18 @@ If after going through all the steps, and you find all the changes passes the AB
 
 [Return to top](#Top)
 
+<a name="Step7"/>
+
+## Step 7: Clean up your working repo.
+
+In order to keep your working repo as clean as possible, it is best practice to delete the collaborator's branch after you submit your review. If you haven't already, return to your local branch using <code>git checkout gh-pages</code>, then run:
+```
+git branch -D name-of-collaborators-branch
+```
+This will help to reduce the likelihood of unwanted commits appearing in the future. Always delete the collaborator's branch as soon as your review is submitted. If you need to re-review the same PR later, create a new branch at that time.
+
+[Return to top](#Top)
+
 <a name="Reminders"/>
 
 ## The Do's and Don'ts when Reviewing Pull Requests
@@ -478,6 +502,7 @@ If after going through all the steps, and you find all the changes passes the AB
 - [ ] Step 4: Take a look at files changed tab.
 - [ ] Step 5: Check for anything else.
 - [ ] Step 6: Approve the pull request.
+- [ ] Step 7: Clean up your working repo.
 
 [Return to top](#Top)
 
