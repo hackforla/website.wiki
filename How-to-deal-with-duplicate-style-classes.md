@@ -22,9 +22,12 @@ Begin by checking to see if the duplicated style has a reusable styling componen
 
    <img src='https://user-images.githubusercontent.com/101952500/195283854-33980af3-ada3-49e6-b80f-8421d6fa1054.png' alt='elements folder' width='200px' />
 
-- If there is a reusable styling component, then jump down to [Step 2 - Create a reusable component to replace the duplicate style](#step-2---create-a-reusable-component-to-replace-the-duplicate-style)
+- If there is a reusable styling component, then jump down to [Step 3 - How to use a reusable styling component](#step-3---how-to-use-a-reusable-styling-component)
 
-- If there is **NOT** a reusable styling component, then continue below to create one. [Step 3 - How to use a reusable styling component](#step-3---how-to-use-a-reusable-styling-component)
+- If there is **NOT** a reusable styling component, then continue below to create one. [Step 2 - Create a reusable component to replace the duplicate style](#step-2---create-a-reusable-component-to-replace-the-duplicate-style)
+
+
+
 
 
 <br/>
