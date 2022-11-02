@@ -12,12 +12,14 @@ This page will house all the research done by the Website team. It's currently a
 
 ## Research Documents by Page Name
 1. Homepage 
-2. Wins Page
-3. Projects Page
-4. Join Us Page
-5. Toolkits Page
-6. Member Feature Page
-7. Impact Page
+1. Wins
+1. Projects
+1. Join Us
+  1. Getting Started
+1. Toolkits
+1. Member Feature
+1. Impact
+
 
 
 
