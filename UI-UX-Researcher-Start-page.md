@@ -11,7 +11,12 @@
 Improve the website and user flows of Donors, Partners, and Volunteers, to make their tasks easier, more intuitive and enjoyable.  At the same time we need to have content that educates and gets all user demographics excited about what Hack for LA has to offer.
 
 ### Current Status of website
-We are at the end of the Hack for LA Home page relaunch. We are making sure all pages that are navigable and linked from the homepage are accounted for and built properly. We are also working to make sure that the design system can be more effectively and efficiently used.
+We are at the tail end of the Hack for LA Home page relaunch. We are making sure all pages that are navigable and linked from the homepage are accounted for and built properly. We are also working to make sure that the design system can be more effectively and efficiently used.
+#### Pages that are built but currently not available to user via the menu (putting last finishing touches on them)
+- https://www.hackforla.org/citizen-engagement
+- https://www.hackforla.org/about/
+- [Figma prototype of new homepage design](https://www.figma.com/proto/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=24582%3A285152&scaling=min-zoom&page-id=19750%3A127095)
+
 
 ### Future Direction
 After the new site launches with improvements, we will then be able to greatly start improving the user experience for all user demographics.
