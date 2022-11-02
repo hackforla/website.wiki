@@ -14,7 +14,7 @@ This page will house all the research done by the Website team. It's currently a
 1. Homepage 
 1. Wins
 1. Projects
-1. [Join Us/ Getting Started](research: page: join us)
+1. [Join Us/ Getting Started](https://github.com/hackforla/website/wiki/research:-page:-join-us)
 1. Toolkits
 1. Member Feature
 1. Impact
