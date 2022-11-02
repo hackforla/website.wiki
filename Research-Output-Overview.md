@@ -10,14 +10,18 @@ This page will house all the research done by the Website team. It's currently a
 5. Fill out the new page
 6. Link the new page under the relevant section of Research Documents
 
-## Research Documents by Page Name
-1. Homepage 
-1. Wins
-1. Projects
-1. [Join Us/ Getting Started](https://github.com/hackforla/website/wiki/research:-page:-join-us)
-1. Toolkits
-1. Member Feature
-1. Impact
+## Research Documents by Page Name or Experience
+1. Page Name
+   1. Homepage 
+   1. Wins
+   1. Projects
+   1. [Join Us/ Getting Started](https://github.com/hackforla/website/wiki/research:-page:-join-us)
+   1. Toolkits
+   1. Member Feature
+   1. Impact
+1. Experience
+   1. Onboarding over Zoom
+
 
 
 
