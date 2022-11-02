@@ -73,9 +73,6 @@ This page will house all the research done by the Website team. It's currently a
 
 * [Miro board](https://miro.com/app/board/uXjVO8mpdzI=/)
 
-## Template
-[Wiki Template for Research](research-wiki-template)
-
-
 ---
 - [Research homepage](https://github.com/hackforla/website/wiki/Research)
+- [Research Team Templates](https://github.com/hackforla/website/wiki/Research:-Templates)
