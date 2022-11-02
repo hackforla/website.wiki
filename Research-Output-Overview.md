@@ -15,7 +15,7 @@ This page will house all the research done by the Website team. It's currently a
 1. Wins
 1. Projects
 1. Join Us
-  1. Getting Started
+   1. Getting Started
 1. Toolkits
 1. Member Feature
 1. Impact
