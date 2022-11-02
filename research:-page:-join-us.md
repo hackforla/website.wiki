@@ -6,7 +6,7 @@
 
 #### Individual research plans
 * [Research 1 - Volunteer Onboarding Process Research](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research)
-* Placeholder for Research Plan Wiki Page
+
 
 ### Related but under a different overview
 - [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
