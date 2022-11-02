@@ -5,7 +5,7 @@
 * Placeholder for roadmap link
 
 #### Individual research plans
-* Placeholder for Research Plan Wiki Page
+* [Research 1 - Volunteer Onboarding Process Research](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research)
 * Placeholder for Research Plan Wiki Page
 
 ### Related but under a different overview
