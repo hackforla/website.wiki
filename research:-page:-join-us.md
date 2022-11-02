@@ -10,6 +10,7 @@
 
 ### Related but under a different overview
 - [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
+- [Research 8 - Navigation Tab Research: Usability Testing](https://github.com/hackforla/website/wiki/Research-8-:-Navigation-Tab-Research)
 
 
 ---
