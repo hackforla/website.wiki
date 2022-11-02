@@ -13,9 +13,12 @@ Improve the website and user flows of Donors, Partners, and Volunteers, to make 
 ### Current Status of website
 We are at the tail end of the Hack for LA Home page relaunch. We are making sure all pages that are navigable and linked from the homepage are accounted for and built properly. We are also working to make sure that the design system can be more effectively and efficiently used.
 #### Pages that are built but currently not available to user via the menu (putting last finishing touches on them)
-- https://www.hackforla.org/citizen-engagement
+- [Figma prototype of new homepage design](https://www.figma.com/proto/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=24582%3A285152&scaling=min-zoom&page-id=19750%3A127095) (this page has the old menu, it will be changing)
+- [Figma prototype of new top menu](https://www.figma.com/proto/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=17368%3A107075&scaling=min-zoom&page-id=14120%3A92883&starting-point-node-id=20125%3A127379)
+- https://www.hackforla.org/program-areas
+  - https://www.hackforla.org/citizen-engagement (each program area will have its own subpage)
 - https://www.hackforla.org/about/
-- [Figma prototype of new homepage design](https://www.figma.com/proto/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=24582%3A285152&scaling=min-zoom&page-id=19750%3A127095)
+
 
 
 ### Future Direction
