@@ -14,13 +14,13 @@ Improve the website and user flows of Donors, Partners, and Volunteers, to make 
 We are at the end of the Hack for LA Home page relaunch. We are making sure all pages that are navigable and linked from the homepage are accounted for and built properly. We are also working to make sure that the design system can be more effectively and efficiently used.
 
 ### Future Direction
-After the new site launches with improvements we will then be able to greatly start improving the user experience for all user demographics.
+After the new site launches with improvements, we will then be able to greatly start improving the user experience for all user demographics.
 
 ### Major Research Team Initiatives
 - [Research for HfLA website spreadsheet - audit](https://docs.google.com/spreadsheets/d/1ZdUOlFx0DrM6jUfjcIwGw42Fpgba_pQVlaKPL-DBy38/edit#gid=0)
 
 ### Tools for researchers
-
+- [Research Team Templates](https://github.com/hackforla/website/wiki/Research:-Templates)
 
 
 # Research Projects
