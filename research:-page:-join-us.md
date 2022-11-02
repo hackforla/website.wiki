@@ -9,7 +9,7 @@
 * Placeholder for Research Plan Wiki Page
 
 ### Related but under a different overview
-- Research Plan Wiki Page
+- [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
 
 
 ---
