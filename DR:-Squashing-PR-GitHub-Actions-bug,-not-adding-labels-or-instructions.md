@@ -17,7 +17,7 @@ Here's a summary of my findings.
 - There are other reasons that labels aren't added by github-actions:
   - merge conflict (any on: pull_request workflows will not be triggered)
   - not merging into the specified branches (this can be found in the workflows .yml file)
-    - for PR labels, it must be merging into gh-pages, feature-homepage-launch, or feature-tech-dropdown (Figure 1)
+    - for PR labels, it must be merging into gh-pages or feature-homepage-launch (Figure 1)
   - the PR creator added them during the creation of the PR
 - In order to test GHA in your forked repository, you need to change your default branch to the branch you're working on (Figure 2)
   - because GHA only runs from the default branch
@@ -33,7 +33,7 @@ If the bug comes up again, start to find the bug ASAP! Here are some tests to do
 
 <details><summary>Figure 1</summary>
 
-![image](https://user-images.githubusercontent.com/86996158/179137247-ed1b04a0-5c34-4300-bf5e-d72bb8329dfa.png)
+![image](https://user-images.githubusercontent.com/31293603/199852407-56a82546-7a13-47ca-9253-b68fe618c487.png)
 </details>
 <details><summary>Figure 2</summary>
 
