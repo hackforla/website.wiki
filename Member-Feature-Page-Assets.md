@@ -4,7 +4,7 @@
 
 
 #### Individual research plans
-
+- [[Research 4 - Member Feature Page Research](https://github.com/hackforla/website/wiki/Research-4-:-Member-Feature-Page-Research)](https://github.com/hackforla/website/wiki/Research-4-:-Member-Feature-Page-Research)
 
 
 ### Related but under a different overview
