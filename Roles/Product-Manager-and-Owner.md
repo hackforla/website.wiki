@@ -22,3 +22,17 @@ Each of the resources below can be considered a work-in-progress. These resource
 - [Meeting Times and Agendas](https://github.com/hackforla/website/wiki/Meetings-and-Agendas)
 #### Project Board by
 - [Ready for Milestone](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+milestone%22)
+### Ongoing Tasks
+- Label Check
+- Check the following columns to see if there are any issues that are assigned to people:
+  - New issue approval column
+  - Prioritized backlog column
+  - Ice box
+- Check the status of new Pre-work issues in the new issue approval column
+- Check the Questions & Review Column  for new or not documented items
+- Process the items in the QA column
+- 
+
+
+
+
