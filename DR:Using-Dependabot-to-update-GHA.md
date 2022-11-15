@@ -18,14 +18,19 @@ Pull requests raised by Dependabot to update dependencies is in accordance with 
  
 #### Feasibility Determination
 Advantages for using GHA Dependabot:
-- As Github Advisory Database powers Dependabot alerts for the impacted GH repository, so no additional action needs to be performed after Dependabot is enabled.
-- Dependabot alert makes it easier to stay up-to-date and can be managed similar to other PRs and thus eliminating the need for issue [#2065](https://github.com/hackforla/website/pull/3414).
+- As Github Advisory Database powers Dependabot alerts for the impacted GH repository, so no additional action needs to be performed after Dependabot is enabled wich has been done .
+- Dependabot alert makes it easier to stay up-to-date and can be managed similar to other PRs ,thus eliminating the need for issue [#2065](https://github.com/hackforla/website/pull/3414).
+
+Notes:
+We need to configure a dependabot.yml file to have dependabot create pull requests. [Link to this](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuring-dependabot-version-updates).
 
 Related Links:
 
 - [Configuring dependabot version updates](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuring-dependabot-version-updates)
 - [Managing pull requests for dependency updates](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/managing-pull-requests-for-dependency-updates)
 - [About dependabot alerts](https://github.blog/2022-08-09-dependabot-now-alerts-for-vulnerable-github-actions/#dependabot-alerts-for-github-actions)
+
+
 
 ***
 
