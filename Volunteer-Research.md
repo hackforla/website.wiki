@@ -21,7 +21,7 @@
 - [Homepage Volunteer Interviews](https://drive.google.com/drive/folders/16r6CDd7lcek5RQhAwcGegqwB0rSpry-J?usp=sharing)
 
 ### Synthesis (Miro or Figjam):
-- [Synthesis for Short-term Volunteers and Stakeholders, with particular focus on onboarding] (https://miro.com/app/board/uXjVO8mpdzI=/)
+- [Synthesis for Short-term Volunteers and Stakeholders, with particular focus on onboarding](https://miro.com/app/board/uXjVO8mpdzI=/)
 
 ### Presentation of Findings:
 - TBD
