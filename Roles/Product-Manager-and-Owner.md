@@ -31,7 +31,7 @@ Each of the resources below can be considered a work-in-progress. These resource
 - Check the status of new Pre-work issues in the new issue approval column (3 minutes per issue)
 - Check the Questions & Review Column  for new or not documented items
 - Process the items in the QA column (3 minutes per issue)
-- Review all items in the icebox to see if any dependencies are completed (5 minutes per issue).
+- Review all items in the icebox to see if any dependencies are completed (3 minutes per issue).
 
 
 
