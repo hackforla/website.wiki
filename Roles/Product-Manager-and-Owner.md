@@ -23,6 +23,14 @@ Each of the resources below can be considered a work-in-progress. These resource
 #### Project Board by
 - [Ready for Milestone](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+milestone%22)
 ### Ongoing Tasks
+Current estimate is 5 hours
+1. 20
+2. 87
+3. 48
+4. 39
+5. 75
+6. 100
+
 1. Label Check (15-20 minutes)
 1. Check the issues in following columns to see if they are assigned and find out why/take action: (3 minutes per issue) [Search is:open NOT prework or ignore](https://github.com/hackforla/website/projects/7?card_filter_query=is%3Aopen+-label%3Aprework+-label%3A%22ignore%3A+demo%22+-label%3A%22ignore%3A+duplicate%22+-label%3A%22ignore%3A+no+longer+a+problem%22+-label%3A%22ignore%3A+no+longer+planned%22+-label%3A%22ignore%3A+test%22#card-86291626)
    1. Ice box
@@ -34,6 +42,8 @@ Each of the resources below can be considered a work-in-progress. These resource
 1. Review items in the icebox to see if any dependencies are completed (3 minutes per issue).
    1. Issues with Issues Numbers as their dependencies (10 issues per min)
    1. Issues that need review to see if they need other issues made or judgement calls on if the criteria have been met (3-5 per issue)
+
+
 
 
 
