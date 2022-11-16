@@ -1,10 +1,13 @@
 ## Research Date:
-- Start Date:
+- Current: 4/20/22 - Present
 
 ## Current Status
 - In Progress
 
 ## Outstanding task items
+- Long Term Volunteer Interviews
+- Synthesis and Analysis of Interviews
+- Long Term Volunteer Persona
 
 ## Assets
 
