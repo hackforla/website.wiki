@@ -23,15 +23,15 @@ Each of the resources below can be considered a work-in-progress. These resource
 #### Project Board by
 - [Ready for Milestone](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+milestone%22)
 ### Ongoing Tasks
-- Label Check
-- Check the following columns to see if there are any issues that are assigned to people:
+- Label Check (15-20 minutes)
+- Check the following columns to see if there are any issues that are assigned to people: (3 minutes per issue)
   - New issue approval column
   - Prioritized backlog column
   - Ice box
-- Check the status of new Pre-work issues in the new issue approval column
+- Check the status of new Pre-work issues in the new issue approval column (3 minutes per issue)
 - Check the Questions & Review Column  for new or not documented items
-- Process the items in the QA column (5 minutes per issue)
-- Review all items in the icebox to see if any dependencies are completed.
+- Process the items in the QA column (3 minutes per issue)
+- Review all items in the icebox to see if any dependencies are completed (5 minutes per issue).
 
 
 
