@@ -25,9 +25,9 @@ Each of the resources below can be considered a work-in-progress. These resource
 ### Ongoing Tasks
 1. Label Check (15-20 minutes)
 1. Check the issues in following columns to see if they are assigned and find out why/take action: (3 minutes per issue)
-  - New issue approval column
-  - Prioritized backlog column
-  - Ice box
+   1. Ice box
+   1. New issue approval column
+   1. Prioritized backlog column
 1. Check the status of new Pre-work issues in the new issue approval column (3 minutes per issue)
 1. Check the Questions & Review Column  for new or not documented items (3 minutes per issue)
 1. Process the items in the QA column (3-5 minutes per issue)
