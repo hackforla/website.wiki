@@ -24,7 +24,7 @@ Each of the resources below can be considered a work-in-progress. These resource
 - [Ready for Milestone](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+milestone%22)
 ### Ongoing Tasks
 - Label Check (15-20 minutes)
-- Check the following columns to see if there are any issues that are assigned to people: (3 minutes per issue)
+- Check the issues in following columns to see if they are assigned and find out why/take action: (3 minutes per issue)
   - New issue approval column
   - Prioritized backlog column
   - Ice box
