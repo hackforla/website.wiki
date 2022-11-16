@@ -15,7 +15,8 @@
 - [Volunteer Research Plan](https://docs.google.com/document/d/1KHB--ZPGS0lVliD3BlqRS22u-WDzAr4nzg4jxOpsADc/edit)
 
 ### Scripts:
-- Contained in research plan
+- Contained in research plan (for short term volunteers)
+- [Long Term Volunteer Interview Script](https://docs.google.com/document/d/1UMHfZmZSGSKCwHk2bZhTb2A2prWGlKIHidW-IwbC46s/edit?usp=sharing)
 
 ## Interviews recordings & Transcripts:
 - [Homepage Volunteer Interviews](https://drive.google.com/drive/folders/16r6CDd7lcek5RQhAwcGegqwB0rSpry-J?usp=sharing)
