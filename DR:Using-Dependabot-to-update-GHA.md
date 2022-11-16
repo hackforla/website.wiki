@@ -18,7 +18,7 @@ Pull requests raised by Dependabot to update dependencies is in accordance with 
  
 #### Feasibility Determination
 Advantages for using GHA Dependabot:
-- As Github Advisory Database powers Dependabot alerts for the impacted GH repository, so no additional action needs to be performed after Dependabot is enabled wich has been done .
+- As Github Advisory Database powers Dependabot alerts for the impacted GH repository, so no additional action needs to be performed after Dependabot is enabled which has been done .
 - Dependabot alert makes it easier to stay up-to-date and can be managed similar to other PRs ,thus eliminating the need for issue [#2065](https://github.com/hackforla/website/pull/3414).
 
 Notes:
