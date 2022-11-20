@@ -14,7 +14,7 @@
 [#leads]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-for-team-leads
   [#2weeks]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#2-weeks-inactive
   [#collab]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#collaborative-work
-  [#fun]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#fun-third-issue
+  [#fun]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#fun
   [#newwin]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#new-win-submission
   [#milestone]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#ready-for-milestone
   [#sensitive]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#time-sensitive
@@ -63,7 +63,7 @@ The rest of this wiki will divide the labels into broad groups: labels for new m
 * [Labels for team leads][#leads]
   * [`2 weeks inactive`][#2weeks]
   * [`Collaborative Work`][#collab]
-  * [`Fun: Third Issue`][#fun]
+  * [`Fun`][#fun]
   * [`new-win-submission`][#newwin]
   * [`Ready for Milestone`][#milestone]
   * [`time sensitive`][#sensitive]
@@ -481,11 +481,11 @@ This label is used chiefly to allow a team member to work on multiple issues at 
 [Return to top][#toc]
 
 
-## `Fun: Third Issue`
+## `Fun`
 
-The `Fun: Third Issue` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused outside of internship season. Note: this is not part of the `Size` series--it is just a fun, optional label.
+The `Fun` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused outside of internship season. Note: this is not part of the `Size` series--it is just a fun, optional label.
 
-* **Name**: `Fun: Third Issue`
+* **Name**: `Fun`
 * **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
 * **Default**: no
 * **Usage**: To be added on `Size: Small` or `Size: Medium` issues that ease new team members into the team. Usually only used during internship season.
