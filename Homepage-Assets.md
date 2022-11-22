@@ -4,11 +4,15 @@
 
 
 #### Individual research plans
-
-
+* [Research 2 - Overall Website Research: Usability Testing ](https://github.com/hackforla/website/wiki/Research-2-:-Overall-Website-Research-,-Usability-Testing)
+* [Research 5 - Homepage Redesign Research](https://github.com/hackforla/website/wiki/Research-5-:-Homepage-Redesign-Research)
+* [Research 6 - User Persona Research](https://github.com/hackforla/website/wiki/Research-6-:-User-Persona-Research)
+* [Research 8 - Navigation Tab Research: Usability Testing](https://github.com/hackforla/website/wiki/Research-8-:-Navigation-Tab-Research)
+* [Research 11 - Homepage Research: New Hero Image](https://github.com/hackforla/website/wiki/Research-11---Homepage-Research:-New-Hero-Image)
 
 ### Related but under a different overview
-
+* [Research 12 - UX Self-Test](https://github.com/hackforla/website/wiki/Research-12---UX-Self-Test)
+* [Research 13 - Zoom Onboarding Experience Survey](https://github.com/hackforla/website/wiki/Research-13:-Zoom-Onboarding-Experience-Survey)
 
 
 ---
