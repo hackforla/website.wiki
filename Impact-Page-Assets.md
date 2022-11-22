@@ -4,6 +4,7 @@
 
 
 #### Individual research plans
+* [Research 7 - Impact Page Research](https://github.com/hackforla/website/wiki/Research-7-:-Impact-Page-Research)
 
 
 
