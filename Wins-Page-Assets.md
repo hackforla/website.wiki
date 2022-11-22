@@ -4,8 +4,7 @@
 
 
 #### Individual research plans
-
-
+* [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
 
 ### Related but under a different overview
 
