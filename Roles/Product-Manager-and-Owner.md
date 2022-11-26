@@ -42,6 +42,7 @@ Current estimate is 5 hours
 1. Review items in the icebox to see if any dependencies are completed (3 minutes per issue).
    1. Issues with Issues Numbers as their dependencies (10 issues per min)
    1. Issues that need review to see if they need other issues made or judgement calls on if the criteria have been met (3-5 per issue)
+1. Check to see if there are any overlap between technology and languages https://www.hackforla.org/projects-check/ (5 min)
 
 
 
