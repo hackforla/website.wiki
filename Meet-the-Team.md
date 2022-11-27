@@ -14,5 +14,5 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Justin Dingeman - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03P33YE2PQ
 )
 - [Matt Pereira - Slack DM](https://hackforla.slack.com/app_redirect?channel=U045XKKB5DH)
-- [Philip Sanchez - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03UG3VCRK6)
+- [Phillip Sanchez - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03UG3VCRK6)
 
