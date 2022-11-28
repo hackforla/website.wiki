@@ -20,7 +20,7 @@
   * [On Project Board](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22p-feature%3A+citizen+engagement%22)
 
 ### Content (sections and features)
-*
+* Current Projects
 
 ### Page screenshot (current version)
 - Date Updated: 2022-11-28
