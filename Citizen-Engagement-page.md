@@ -1,0 +1,25 @@
+# Citizen Engagement
+
+### Purpose of page
+* Allow volunteers to find projects based on the program area(s) they are interested in
+
+### Technical details
+* URL: https://www.hackforla.org/citizen-engagement
+* GitHub locations (includes any relevant html, css, yml, md, js files)
+  <!-- Format of links: [directory(s) and page](https://github.com/hackforla/website/blob/gh-pages/[directory(s) and page]) -->
+  * [pages/citizen-engagement.html](https://github.com/hackforla/website/blob/gh-pages/pages/citizen-engagement.html)
+  * [_includes/citizen-engagement-cards.html](https://github.com/hackforla/website/blob/gh-pages/_includes/citizen-engagement-cards.html)
+  * [_sass/components/_citizen_engagement.scss](https://github.com/hackforla/website/blob/gh-pages/_sass/components/_citizen_engagement.scss)
+* Wiki Architecture references (includes links to details about reusable components)
+* Figma pages 
+  * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
+  * 
+* Issue Label:  ```P-Feature: [insert page name]```
+  * [In Issues Tab]()
+  * [On Project Board]()
+
+### Content (sections and features)
+*
+
+### Page screenshot (current version)
+- Date Updated: 2022-__-__
