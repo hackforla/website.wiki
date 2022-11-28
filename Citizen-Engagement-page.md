@@ -17,10 +17,11 @@
   * 
 * Issue Label:  ```P-Feature: Citizen Engagement```
   * [In Issues Tab](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3A%22P-Feature%3A+Citizen+Engagement%22)
-  * [On Project Board]()
+  * [On Project Board](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22p-feature%3A+citizen+engagement%22)
 
 ### Content (sections and features)
 *
 
 ### Page screenshot (current version)
-- Date Updated: 2022-__-__
+- Date Updated: 2022-11-28
+![Citizen-Engagement-2022-11-28](https://user-images.githubusercontent.com/31293603/204256191-804762df-6d0e-43a7-8333-657096af3438.png)
