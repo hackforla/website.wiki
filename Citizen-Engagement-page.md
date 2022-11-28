@@ -23,5 +23,5 @@
 * Current Projects
 
 ### Page screenshot (current version)
-- Date Updated: 2022-11-28
+* Date Updated: 2022-11-28
 ![Citizen-Engagement-2022-11-28](https://user-images.githubusercontent.com/31293603/204256191-804762df-6d0e-43a7-8333-657096af3438.png)
