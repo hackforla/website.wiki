@@ -15,8 +15,8 @@
 * Figma pages 
   * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
   * 
-* Issue Label:  ```P-Feature: [insert page name]```
-  * [In Issues Tab]()
+* Issue Label:  ```P-Feature: Citizen Engagement```
+  * [In Issues Tab](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3A%22P-Feature%3A+Citizen+Engagement%22)
   * [On Project Board]()
 
 ### Content (sections and features)
