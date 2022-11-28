@@ -13,7 +13,7 @@
 * [Sitemap](Sitemap-page) - live
 * [Dashboard](Dashboard-page) - live but not yet on website menu (will launch when About page launches)
 * [Program Areas](Program-Areas-page)
-  * Citizen Engagement
+  * [Citizen Engagement](Citizen-Engagement-page)
   * Civic Tech Infrastructure
   * Diversity, Equity & Inclusion
 
