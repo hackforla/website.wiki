@@ -14,6 +14,8 @@
 * [Research 12 - UX Self-Test](https://github.com/hackforla/website/wiki/Research-12---UX-Self-Test)
 * [Research 13 - Zoom Onboarding Experience Survey](https://github.com/hackforla/website/wiki/Research-13:-Zoom-Onboarding-Experience-Survey)
 
+### Google Drive folder
+- [Homepage](https://drive.google.com/drive/folders/1wD5GQTKC8V2ISrKnuo93qXboZDIJQP_V)
 
 ---
 Related Wiki Pages
