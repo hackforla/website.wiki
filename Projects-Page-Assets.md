@@ -1,7 +1,7 @@
 ### Projects page Research assets
 
 #### Roadmap
-
+[Projects Page Research Roadmap](https://docs.google.com/document/d/1EWKvBB87tDtVv154_itIqA0B2MTUuZVhzTTqYl8fXVQ/edit)
 
 #### Individual research plans
 
