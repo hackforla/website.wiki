@@ -1,7 +1,7 @@
 ### Wins Page Research assets
 
 #### Roadmap
-
+[Wins Page Research Roadmap](https://docs.google.com/document/d/1j6Qzy6gzqlQZKu_acHs48gXs4bjut2NqEX0l94FmFGU/edit)
 
 #### Individual research plans
 * [Research 9 - Wins Page Research](https://github.com/hackforla/website/wiki/Research-9-:-Wins-Page-Research)
