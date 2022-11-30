@@ -4,7 +4,7 @@
 [Member Feature Page Research Roadmap](https://docs.google.com/document/d/1kUipfPqkYRcHvst_3-k3P2Aatqc9CpHFZv7U5HCeK7M/edit)
 
 #### Individual research plans
--[Research 4 - Member Feature Page Research](https://github.com/hackforla/website/wiki/Research-4-:-Member-Feature-Page-Research)
+- [Research 4 - Member Feature Page Research](https://github.com/hackforla/website/wiki/Research-4-:-Member-Feature-Page-Research)
 
 ### Related but under a different overview
 
