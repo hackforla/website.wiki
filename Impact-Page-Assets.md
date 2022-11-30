@@ -1,7 +1,7 @@
 ### Impact page Research assets
 
 #### Roadmap
-
+[Impact Page Research Roadmap](https://docs.google.com/document/d/1u8MYL81szPAInbAbM2es1rzTK3VbeJbprPYzDC0b6EE/edit)
 
 #### Individual research plans
 * [Research 7 - Impact Page Research](https://github.com/hackforla/website/wiki/Research-7-:-Impact-Page-Research)
