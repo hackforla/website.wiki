@@ -2,8 +2,7 @@
 ### Join Us page Research assets
 
 #### Roadmap
-* Placeholder for roadmap link
-
+* [Join Us Page Research Roadmap](https://docs.google.com/document/d/15F-Uqb69_CczQQhn4xQoM5eeyy9p2RALL6bbldanuOQ/edit)
 #### Individual research plans
 * [Research 1 - Volunteer Onboarding Process Research](https://github.com/hackforla/website/wiki/Research-1:Volunteer-Onboarding-Process-Research)
 
