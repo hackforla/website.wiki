@@ -1,7 +1,7 @@
 ### Homepage Research assets
 
 #### Roadmap
-
+[Homepage Research Roadmap](https://docs.google.com/document/d/1uS7Jua186Oi2tYlstSHpSSU90-KpKnWKgXG9n0ssfGo/edit)
 
 #### Individual research plans
 * [Research 2 - Overall Website Research: Usability Testing ](https://github.com/hackforla/website/wiki/Research-2-:-Overall-Website-Research-,-Usability-Testing)
