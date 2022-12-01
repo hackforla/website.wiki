@@ -23,5 +23,23 @@
 * Current Projects
 
 ### Page screenshot (current version)
-* Date Updated: 2022-11-28
-![Citizen-Engagement-2022-11-28](https://user-images.githubusercontent.com/31293603/204256191-804762df-6d0e-43a7-8333-657096af3438.png)
+* Date Updated: 2022-12-01
+
+* <details>
+
+    <summary>Expand to see desktop view at 1440px width</summary>
+    <img src="https://user-images.githubusercontent.com/31293603/205004409-a5141f1d-949c-43ae-a55a-a8a71886eeb1.png" alt="">
+
+  </details>
+
+* <details>
+    <summary>Expand to see mobile view at 375px width with all cards collapsed</summary>
+    <img src="https://user-images.githubusercontent.com/31293603/205004450-6bcf21fc-93d3-4820-a5d9-5544f01f9506.png" alt="">
+
+  </details>
+
+* <details>
+    <summary>Expand to see mobile view at 375px width with one card expanded</summary>
+    <img src="https://user-images.githubusercontent.com/31293603/205004475-9f3ac36e-d6de-40b3-b9b3-0ef6634f306a.png" alt="">
+
+  </details>
