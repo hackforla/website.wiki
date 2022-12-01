@@ -22,6 +22,8 @@ provider-link:
 image-url:
 # Alt text for the image on the Credits page
 alt: ''
+# If an image was altered, please give the name of the HfLA designer that altered the image
+altered-by:
 ---
 ```
 
