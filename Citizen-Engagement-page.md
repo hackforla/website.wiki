@@ -7,9 +7,9 @@
 * URL: https://www.hackforla.org/citizen-engagement
 * GitHub locations (includes any relevant html, css, yml, md, js files)
   <!-- Format of links: [directory(s) and page](https://github.com/hackforla/website/blob/gh-pages/[directory(s) and page]) -->
-  * [pages/citizen-engagement.html](https://github.com/hackforla/website/blob/gh-pages/pages/citizen-engagement.html)
-  * [_includes/citizen-engagement-cards.html](https://github.com/hackforla/website/blob/gh-pages/_includes/citizen-engagement-cards.html)
-  * [_sass/components/_citizen_engagement.scss](https://github.com/hackforla/website/blob/gh-pages/_sass/components/_citizen_engagement.scss)
+  * [pages/citizen-engagement.html](https://github.com/hackforla/website/blob/gh-pages/pages/citizen-engagement.html): Current HTML file for the Citizen Engagement page 
+  * [_includes/citizen-engagement-cards.html](https://github.com/hackforla/website/blob/gh-pages/_includes/citizen-engagement-cards.html): HTML file that provides the layout/format for each card on the Citizen Engagement page
+  * [_sass/components/_citizen_engagement.scss](https://github.com/hackforla/website/blob/gh-pages/_sass/components/_citizen_engagement.scss): Current SCSS file for the Citizen Engagement page
   * [assets/js/citizen-engagement.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/citizen-engagement.js)
 * Wiki Architecture references (includes links to details about reusable components)
 * Figma pages 
