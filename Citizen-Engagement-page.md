@@ -12,6 +12,8 @@
   * [_sass/components/_citizen_engagement.scss](https://github.com/hackforla/website/blob/gh-pages/_sass/components/_citizen_engagement.scss): Current SCSS file for the Citizen Engagement page
   * [assets/js/citizen-engagement.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/citizen-engagement.js)
 * Wiki Architecture references (includes links to details about reusable components)
+* How the page should work
+  * (To be implemented)
 * Figma pages 
   * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
   * 
