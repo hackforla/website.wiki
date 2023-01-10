@@ -31,7 +31,7 @@ Preference testing.
 [Participants-Donors](https://docs.google.com/document/d/1Vxn0QV8bfk6yk3J91-aQ3PqANMHF7_0XCkwuaCtdjs4/edit)
 
 ### Research Plan (including Audience Identification documentation)
-[Research Plan Homepage ](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
+[Homepage Redesign Research Plan](https://docs.google.com/document/d/1ELtk7H_uubatggRcTO9imHzdheeiPWkDLs3KZepMwh0/edit)
 
 ### Scripts
 [A script to recruit participants-individual and corporate donors](https://docs.google.com/document/d/1Vxn0QV8bfk6yk3J91-aQ3PqANMHF7_0XCkwuaCtdjs4/edit)
