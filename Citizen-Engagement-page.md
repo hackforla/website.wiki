@@ -11,7 +11,7 @@
   * [_includes/citizen-engagement-cards.html](https://github.com/hackforla/website/blob/gh-pages/_includes/citizen-engagement-cards.html): HTML file that provides the layout/format for each card on the Citizen Engagement page
   * [_sass/components/_citizen_engagement.scss](https://github.com/hackforla/website/blob/gh-pages/_sass/components/_citizen_engagement.scss): Current SCSS file for the Citizen Engagement page
   * [assets/js/citizen-engagement.js](https://github.com/hackforla/website/blob/gh-pages/assets/js/citizen-engagement.js)
-  * [_projects](https://github.com/hackforla/website/tree/gh-pages/_projects): The directory for each project's Markdown file, which contain Sustainable Development Goal info (problem, solution, impact, sdg, card-image-src, card-image-alt, sdg-image-src, sdg-image-alt). (**Note:** Not all of the projects have this information yet.)
+  * [_projects](https://github.com/hackforla/website/tree/gh-pages/_projects): The directory for each project's Markdown file, which contain program area info (problem, solution, impact, sdg, card-image-src, card-image-alt, sdg-image-src, sdg-image-alt). (**Note:** Not all of the projects have this information yet.)
 * Wiki Architecture references (includes links to details about reusable components)
 * Figma pages 
   * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
