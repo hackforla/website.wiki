@@ -18,7 +18,7 @@
         - Citizen Engagement 
       ```
       and `visible: true` in their Markdown file are displayed on the Citizen Engagement webpage
-    * program area detailed info (`problem`, `solution`, `impact`, `sdg`, `card-image-src`, `card-image-alt`, `sdg-image-src`, `sdg-image-alt`) that is displayed as Problem, Solution, Impact, and Sustainable Development Goal. (**Note:** Not all of the projects have this information yet.)
+    * program area detailed info (`problem`, `solution`, `impact`, `sdg`, `card-image-src`, `card-image-alt`, `sdg-image-src`, `sdg-image-alt`) that is displayed as Problem, Solution, Impact, and Sustainable Development Goal on the Citizen Engagement webpage. (**Note:** Not all of the projects have this information yet.)
 * Wiki Architecture references (includes links to details about reusable components)
 * Figma pages 
   * [Current Pages](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A0)
