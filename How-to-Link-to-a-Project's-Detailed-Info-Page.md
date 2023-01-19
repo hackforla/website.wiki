@@ -1,10 +1,11 @@
-Example: See lines 45 and 48 in https://github.com/hackforla/website/blob/2028efe03a4539f6f493bc47945783d0cbd8baaf/pages/program-areas.html#L45-L48
+The following instructions are for the project files in `_projects` and use [Liquid template language](https://shopify.github.io/liquid/) and [Jekyll](https://jekyllrb.com/). We will be using code snippets from this [example](https://github.com/hackforla/website/blob/2028efe03a4539f6f493bc47945783d0cbd8baaf/pages/program-areas.html).
 
-1) For files in the `_projects`, create a variable with a relative pathname using `slug`. `Slug` uses the filename of a document and `any character except numbers and letters is replaced as hyphen` in the filename [1].
-  - From the example line 45
+1) Create a variable with a relative pathname using `slug` and prepending "../projects/". `Slug` uses the filename of a document and `any character except numbers and letters is replaced as [a] hyphen` in the filename [https://jekyllrb.com/docs/permalinks/#placeholders].
+2) 
 
-References
-[1] https://jekyllrb.com/docs/permalinks/#placeholders
+
+Example: 
+
 
 Create a variable 
                 {% assign project_relative_path = project.slug | prepend: "../projects/" %}
