@@ -9,7 +9,8 @@
 1) Create a variable with a relative pathname using Jekyll's `slug` attribute [[i]](#i-see-jekylls-documentation-on-slug-httpsjekyllrbcomdocspermalinksplaceholders) and using Liquid's `prepend` to prepend "../projects/" [[ii]](#ii-liquid-template-languages-prepend-httpsshopifygithubioliquidfiltersprepend). `Slug` uses the filename of a document and "any character except numbers and letters is replaced as hyphen" in the filename [[i]](#i-see-jekylls-documentation-on-slug-httpsjekyllrbcomdocspermalinksplaceholders).
    - From the example, see line 45: `{% assign project_relative_path = project.slug | prepend: "../projects/" %}`
 2) Use the relative pathname variable for the `href`.
-   - From the example, see line 48: `<a class="project-card-mini-title" href="{{ project_relative_path }}">{{project.title}}</a>`
+   - From the example, see line 48: 
+     `<a class="project-card-mini-title" href="{{ project_relative_path }}">{{project.title}}</a>`
 
 #### References
 ##### i. See Jekyll's documentation on `slug`: https://jekyllrb.com/docs/permalinks/#placeholders
