@@ -22,7 +22,7 @@ Advantages for using GHA Dependabot:
 - Dependabot alert makes it easier to stay up-to-date and can be managed similar to other PRs ,thus eliminating the need for issue [#2065](https://github.com/hackforla/website/pull/3414).
 
 Notes:
-We need to configure a dependabot.yml file to have dependabot create pull requests. [Link to this](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuring-dependabot-version-updates).
+We need to configure a dependabot.yml file to have dependabot create pull requests. [Link to how to configure the file](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuring-dependabot-version-updates).
 
 Related Links:
 
