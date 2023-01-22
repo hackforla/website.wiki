@@ -3,7 +3,7 @@
   * the filenames from the Markdown files in the `_projects` directory,
   * [Liquid template language](https://shopify.github.io/liquid/), and
   * [Jekyll](https://jekyllrb.com/). 
-* We will be using code snippets from this [example](https://github.com/hackforla/website/blob/2028efe03a4539f6f493bc47945783d0cbd8baaf/pages/program-areas.html). It is recommended to view the code snippets in the context of the code in order to understand it better.
+* We will be using code snippets from [this](https://github.com/hackforla/website/blob/2028efe03a4539f6f493bc47945783d0cbd8baaf/pages/program-areas.html) as an example. It is recommended to view the code snippets in the context of the code in order to understand it better.
 
 ### Instructions
 1) Create a variable with a relative pathname using Jekyll's `slug` attribute [[i]](#i-see-jekylls-documentation-on-slug-httpsjekyllrbcomdocspermalinksplaceholders) and using Liquid's `prepend` to prepend "../projects/" [[ii]](#ii-liquid-template-languages-prepend-httpsshopifygithubioliquidfiltersprepend). `Slug` uses the filename of a document and "any character except numbers and letters is replaced as hyphen" in the filename [[i]](#i-see-jekylls-documentation-on-slug-httpsjekyllrbcomdocspermalinksplaceholders).
