@@ -36,7 +36,7 @@ Begin by checking to see if the duplicated style has a reusable styling componen
 
 ## Step 2 - Create a reusable component to replace the duplicate style
 
-Consider creating a reusable component to replace the duplicate style if you've found a one while working on an issue and it is **NOT** in the elements folder.
+Consider creating a reusable component if you discover an existing duplicate style while working on an issue and it is **NOT** in the elements folder.
 
    1. First, refer to the [Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=3464%3A3) design to stay consistent with our site principles.
 
@@ -45,13 +45,13 @@ Consider creating a reusable component to replace the duplicate style if you've 
       <img src='https://user-images.githubusercontent.com/101952500/195460269-6acb384d-a897-4b96-ad7b-a2b22b0bcd55.png' alt='elements folder click' width='300px' />
 
    1. Name your file using the format already in place.
-      - Please stay consist with the naming principles like the ones displayed here. `_button.scss`, `_color-styles.scss`, etc.
+      - Please stay consistent with the naming principles like the ones displayed here. `_button.scss`, `_color-styles.scss`, etc.
 
    1. After successfully creating your file, begin to create your reusable component.
       - **Please make sure to leave detailed comments describing the styling features you create.**
       - Style names must follow:
 
-          - Base Class -- should be used for every instance of the components styles and must generally describe the component. (ex: `.btn` is for buttons, `.page-card` is for page cards) 
+          - Base Class -- should be used for every instance of the component's style and must describe the component in general. (ex: `.btn` is for buttons, `.page-card` is for page cards) 
 
           - Size Class -- should be added for every instance where the size of the component is changed. Typically includes sm, md, lg, and xl. (ex: `.btn-lg`, `.page-card-xl`)
 
