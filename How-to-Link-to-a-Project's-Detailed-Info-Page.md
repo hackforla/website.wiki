@@ -13,5 +13,5 @@
      `<a class="project-card-mini-title" href="{{ project_relative_path }}">{{project.title}}</a>`
 
 #### References
-##### i. See Jekyll's documentation on `slug`: https://jekyllrb.com/docs/permalinks/#placeholders
+##### i. See Jekyll's documentation on `slug` by searching for it on this webpage: https://jekyllrb.com/docs/permalinks/#placeholders
 ##### ii. Liquid template language's `prepend`: https://shopify.github.io/liquid/filters/prepend/
