@@ -1,6 +1,6 @@
 ### Overview
 * The following instructions are for how to link to a project's detailed information page using 
-  * the filenames from the Markdown files in the `_projects` directory,
+  * the filenames of the Markdown files in the `_projects` directory,
   * [Liquid template language](https://shopify.github.io/liquid/), and
   * [Jekyll](https://jekyllrb.com/). 
 * We will be using code snippets from [this](https://github.com/hackforla/website/blob/2028efe03a4539f6f493bc47945783d0cbd8baaf/pages/program-areas.html) as an example. It is recommended to view the code snippets in the context of the code in order to understand it better.
