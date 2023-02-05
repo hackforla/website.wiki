@@ -28,7 +28,7 @@ To uncover if there are any ways to improve our current method of Preference Tes
 Awaiting new Preference Test issue.
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP010](https://github.com/hackforla/website/labels/Research%3A%20RP010)
 
 ## Outstanding task items
 
