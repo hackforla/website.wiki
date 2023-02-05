@@ -16,7 +16,7 @@ February 2021
 - The last update on the spreadsheet was 2022-02-02
 
 ## All Issues
-- Label: [Feature: RP001](https://github.com/hackforla/website/labels/Research%3A%20RP001)
+- Label: [Research: RP001](https://github.com/hackforla/website/labels/Research%3A%20RP001)
 
 ## Outstanding task items
 - Create Issues from action steps using this issue https://github.com/hackforla/website/issues/2974
