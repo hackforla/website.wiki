@@ -6,7 +6,7 @@
 * We will be using code snippets from [this](https://github.com/hackforla/website/blob/2028efe03a4539f6f493bc47945783d0cbd8baaf/pages/program-areas.html) as an example. It is recommended to view the code snippets in the context of the code in order to understand it better.
 
 ### Instructions
-1) Use a for loop to go through each file in the `_projects` directory using `site.projects`; something like `{% for variable_name in site.projects %}`.
+1) Use a for loop to go through each file in the `_projects` directory using `site.projects`; your code with look something like `{% for variable_name in site.projects %}`.
    - From the example, see line 42: `{% for project in site.projects %}`
 2) Create a variable with a relative pathname using Jekyll's `slug` attribute [[i]](#i-see-jekylls-documentation-on-slug-httpsjekyllrbcomdocspermalinksplaceholders) and using Liquid's `prepend` to prepend "../projects/" [[ii]](#ii-liquid-template-languages-prepend-httpsshopifygithubioliquidfiltersprepend). `Slug` uses the filename of a document and "any character except numbers and letters is replaced as hyphen" in the filename [[i]](#i-see-jekylls-documentation-on-slug-httpsjekyllrbcomdocspermalinksplaceholders).
    - From the example, see line 45: `{% assign project_relative_path = project.slug | prepend: "../projects/" %}` 
