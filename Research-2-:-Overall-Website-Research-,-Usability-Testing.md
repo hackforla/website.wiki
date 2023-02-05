@@ -18,7 +18,7 @@ Start Date: June 2021
 ## Current Status
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP002](https://github.com/hackforla/website/labels/Research%3A%20RP002)
 
 ## Outstanding task items
 
