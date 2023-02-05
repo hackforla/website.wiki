@@ -12,4 +12,4 @@
 
 This [user groups document](https://docs.google.com/document/d/18FnLUCApXPzMB_hdtMmNrLwPcC0dsStwT___IsHWgcU/edit) contains summaries of HfLA's targeted user groups which require research.
 
-Label: [Research: RP006](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3ARP006)
+Label: [Research: RP006](https://github.com/hackforla/website/labels/Research%3A%20RP006)
