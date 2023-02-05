@@ -15,7 +15,7 @@ March - April 2022
 Completed
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP009](https://github.com/hackforla/website/labels/Research%3A%20RP009)
 
 ## Outstanding task items
 
