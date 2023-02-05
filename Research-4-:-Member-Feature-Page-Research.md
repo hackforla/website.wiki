@@ -23,7 +23,7 @@ To be decided
 - Research yet to be conducted
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Feature: RP004](https://github.com/hackforla/website/labels/Research%3A%20RP004)
 
 ## Outstanding task items
 - Create Issues to complete the research plan and conduct research.
