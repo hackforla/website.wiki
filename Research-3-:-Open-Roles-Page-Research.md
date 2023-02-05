@@ -16,7 +16,7 @@ Usability Test
 Completed
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP003](https://github.com/hackforla/website/labels/Research%3A%20RP003)
 
 ## Outstanding task items
 
