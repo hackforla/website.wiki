@@ -24,7 +24,7 @@ Ensure mobile users are able to access website content using the top navigation 
 -  Awaiting functioning prototype to write a script for testing.
 
 ## All Issues
-- Label: [Feature: RP ]()
+- Label: [Research: RP008](https://github.com/hackforla/website/labels/Research%3A%20RP008)
 
 ## Outstanding task items
 
