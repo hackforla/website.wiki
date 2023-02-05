@@ -20,7 +20,7 @@ This page will house all the research done by the Website team. It's currently a
    1. [Member Feature](https://github.com/hackforla/website/wiki/Member-Feature-Page-Assets)
    1. [Impact](https://github.com/hackforla/website/wiki/Impact-Page-Assets)
 1. Experience
-   1. Onboarding over Zoom
+   1. [Onboarding over Zoom](https://github.com/hackforla/website/wiki/Onboarding-Experience)
    1. Finding an open role
    1. Exit Experience 
 
