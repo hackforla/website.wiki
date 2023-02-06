@@ -78,11 +78,28 @@ visible: true
 #iframe:
 #  available: true
 #  src: ""
+# program area card data
+# What problem this project addresses
+problem: 
+# How this project provides a solution to the problem
+solution:
+# The impact of this project 
+impact: 
+# The Sustainable Development Goal (SDG) this project falls under
+sdg: '<strong>[SDG number]:</strong> [SDG statement]'
+# The project's logo image
+card-image-src: /assets/images/projects/[name of image + file extension (.png, .jpg)]
+# The alt text for the project's logo image
+card-image-alt:
+# The image for the SDG
+sdg-image-src: 
+# The alt text for the SDG image
+sdg-image-alt: ''
 ---
 ```
 Data for the 'languages' and 'contributors' sections is pulled from the project's GitHub main repository using the GitHub API. In order to merge the GitHub API data into the finished card, you need to put the project's GitHub id in the 'identification field'. To find the id, go to the GitHub homepage for the project's main repository and search the page source for `<meta name="octolytics-dimension-repository_id" content="#####">`; the number in the 'content' field is the id you want.
 
-[Sample](https://raw.githubusercontent.com/hackforla/website/gh-pages/_projects/hellogov.md) project .md file for reference 
+[Sample](https://raw.githubusercontent.com/hackforla/website/gh-pages/_projects/311-data.md) project .md file for reference 
 
 [image naming decision record](https://github.com/hackforla/website/issues/233)
 
