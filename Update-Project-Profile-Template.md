@@ -1,16 +1,22 @@
-This wiki is for converting issues created by project managers to update their project profiles. 
+This wiki is for converting issues created by project managers to update their project profiles.
+
+Replace the following variables in the body template:
+- [PROJECT NAME]
+- [MARKDOWN FILENAME]
 
 ## Body Template
-
+````
 ### Overview
 As developers, we need to ensure all project details are up to date on the HackforLA website. For this issue, we will update the project information for [PROJECT NAME].
 
+
 ### Action Items
-- [ ] Observe the existing syntax of the [front matter block](https://jekyllrb.com/docs/front-matter/) in the `_projects/[PROJECT MD FILE]` file.
+- [ ] Observe the existing syntax of the [front matter block](https://jekyllrb.com/docs/front-matter/) in the `_projects/[MARKDOWN FILENAME]` file.
 - [ ] Item #2
 - [ ] Item #3
 - [ ] Check the [PROJECT NAME] details page on your local development environment to verify the changes 
 - [ ] Include a screenshot of your successful changes with your pull request
+
 
 ### Instructions
 - For the github link, append the team member's github handle to https://github.com/
@@ -19,7 +25,7 @@ As developers, we need to ensure all project details are up to date on the Hackf
 
 
 ### Resources
-- The [PROJECT NAME] markdown file: https://github.com/hackforla/website/blob/gh-pages/_projects/[PROJECT MD FILE]
+- The [PROJECT NAME] markdown file: https://github.com/hackforla/website/blob/gh-pages/_projects/[MARKDOWN FILENAME]
 - [HFLA wiki on project.md files](https://github.com/hackforla/website/wiki/project.md-file-template)
 - [Jekyll Docs on front matter](https://jekyllrb.com/docs/front-matter/)
-
+````
