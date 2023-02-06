@@ -26,7 +26,7 @@ As developers, we need to ensure all project details are up to date on the Hackf
 
 
 ### Resources
-- The [PROJECT NAME] markdown file: https://github.com/hackforla/website/blob/gh-pages/_projects/[MARKDOWN FILENAME]
+- See Project Markdown File on GH: https://github.com/hackforla/website/blob/gh-pages/_projects/[MARKDOWN FILENAME]
 - [HFLA wiki on project.md files](https://github.com/hackforla/website/wiki/project.md-file-template)
 - [Jekyll Docs on front matter](https://jekyllrb.com/docs/front-matter/)
 ````
