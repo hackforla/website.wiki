@@ -18,6 +18,15 @@
 Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 ```
 
+### Deprecated GHAs
+#### [no-labels-template.md](https://github.com/hackforla/website/issues/2898)
+##### Summary
+* We need to remove no-labels-template.md file so that the total number of bot comments are reduced, and developers would have less notifications
+##### Workflow
+* Removed the no-labels-template.md file
+* Edited lines 47-55 in post-labels-comment.js so that no comment object was created when all the correct labels were added, and therefore no comment is posted
+
+
 ### Hack for LA's GHAs
 #### [add update label weekly](https://github.com/hackforla/website/wiki/GHA:-add-update-label-weekly)
 - Checks the in-progress column from the project board. Goes through each issue, and if there is an assignee, checks the timeline for the issue. If it is outdated, posts a comment to update the issue and ensures the label is changed to 'to update.' Else, change the label so it is 'updated'
