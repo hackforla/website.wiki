@@ -12,8 +12,9 @@ As developers, we need to ensure all project details are up to date on the Hackf
 
 ### Action Items
 - [ ] Observe the existing syntax of the [front matter block](https://jekyllrb.com/docs/front-matter/) in the `_projects/[MARKDOWN FILENAME]` file.
-- [ ] Item #2
-- [ ] Item #3
+- [ ] Update item one
+- [ ] Update item two
+- [ ] Update item three
 - [ ] Check the [PROJECT NAME] details page on your local development environment to verify the changes 
 - [ ] Include a screenshot of your successful changes with your pull request
 
