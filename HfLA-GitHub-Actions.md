@@ -59,12 +59,10 @@ Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
 - This workflow is triggered when workflow [Set PR labels] is completed. Downloads artifact for the completed workflow. Then, gets the PR and issue number from the downloaded artifact and uses an API request to get the labels. Lastly, puts the same labels into the PR.
 
 ### Deprecated GHAs
+
 #### [no-labels-template.md](https://github.com/hackforla/website/issues/2898)
-##### Summary
-* We need to remove no-labels-template.md file so that the total number of bot comments are reduced, and developers would have less notifications
-##### Workflow
-* Removed the no-labels-template.md file
-* Edited lines 47-55 in post-labels-comment.js so that no comment object was created when all the correct labels were added, and therefore no comment is posted
+- Removed the no-labels-template.md file so that the total number of bot comments are reduced, and developers would have less notifications. Edited lines 47-55 in post-labels-comment.js so that no comment object was created when all the correct labels were added, and therefore no comment is posted. 
+
 ---
 
 
