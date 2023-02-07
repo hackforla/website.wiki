@@ -1,4 +1,4 @@
-This wiki page is for converting issues created by project managers to update their project profiles.
+This wiki page is for converting issues created by project managers to update their project profiles into a format that is ready for devs.
 
 Replace the following variables in the body template:
 - [PROJECT NAME]
