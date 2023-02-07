@@ -16,4 +16,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Matt Pereira - Slack DM](https://hackforla.slack.com/app_redirect?channel=U045XKKB5DH)
 - [Phillip Sanchez - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03UG3VCRK6)
 - [Roslyn Wythe - Slack DM](https://hackforla.slack.com/app_redirect?channel=U046PD8UT55)
-
+- [Will Gillis - Slack DM](https://hackforla.slack.com/app_redirect?channel=U043LGHSZFT)
