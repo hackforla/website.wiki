@@ -5,6 +5,7 @@
 
 #### Individual research plans
 * [Research 10 - Toolkits Page Research: Preference Testing](https://github.com/hackforla/website/wiki/Research-10---Toolkits-Page-Research:-Preference-Testing)
+* [Research 14 - Toolkits Page Recommended by Fitler test](https://github.com/hackforla/website/wiki/Toolkit-Page-Recommended-by-Filter-Usability-Test)
 
 
 
