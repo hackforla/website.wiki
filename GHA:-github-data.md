@@ -6,7 +6,7 @@ Scheduled to run everyday at 11:00am GMT (3am PST)
 1. Retrieve old [github-data.josn](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json)
 2. Retrieve all tagged and untagged repos
 3. For each repo:
-    a. Retrieve:
+    1. Retrieve:
       - id
       - name
       - languages
@@ -14,7 +14,7 @@ Scheduled to run everyday at 11:00am GMT (3am PST)
       - Issue Contributors
       - Issue Comment Contributors
       - Project Contributors
-    b. Append data in format below:
+    2. Append data in format below:
 ```
   {
         id: repo.id,
