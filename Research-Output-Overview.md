@@ -83,6 +83,8 @@ This page will house all the research done by the Website team. It's currently a
 
 ## All Issues
 [All user research issues](https://github.com/hackforla/website/labels/role%3A%20user%20research)
+
+
 ---
 - [Research homepage](https://github.com/hackforla/website/wiki/Research)
 - [Research Team Templates](https://github.com/hackforla/website/wiki/Research:-Templates)
