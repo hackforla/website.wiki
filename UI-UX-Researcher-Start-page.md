@@ -33,7 +33,7 @@ After the new site launches with improvements, we will then be able to greatly s
 #### Issues by role
 - [Ready for Research Lead](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+research+lead%22) - these are usually closed issues where something came up during the issue and its now being handed off to the research lead, to make a new issue from.
 - [Role: Research Lead](https://github.com/hackforla/website/issues?q=is%3Aopen+is%3Aissue+label%3A%22role%3A+Research+Lead%22)
-- [Role: user esearch](https://github.com/hackforla/website/labels/role%3A%20user%20research)
+- [Role: user research](https://github.com/hackforla/website/labels/role%3A%20user%20research)
 
 # Research Projects
 - [Research Output Overview](https://github.com/hackforla/website/wiki/Research-Output-Overview)
