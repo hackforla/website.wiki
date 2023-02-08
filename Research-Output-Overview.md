@@ -82,7 +82,7 @@ This page will house all the research done by the Website team. It's currently a
 * [Miro board](https://miro.com/app/board/uXjVO8mpdzI=/)
 
 ## Issues
-[All user research issues](https://github.com/hackforla/website/labels/role%3A%20user%20research)
+[All UX research issues, by role](https://github.com/hackforla/website/wiki/UI-UX-Researcher-Start-page#issues-by-role)
 
 
 ---
