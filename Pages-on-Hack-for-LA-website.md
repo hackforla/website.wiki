@@ -16,6 +16,7 @@
   * [Citizen Engagement](Citizen-Engagement-page)
   * Civic Tech Infrastructure
   * Diversity, Equity & Inclusion
+  * [Decision Record](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages) temporary link
 
 ### Template
 ```
