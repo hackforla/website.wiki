@@ -3,7 +3,7 @@
 ### Scheduled
 Scheduled to run everyday at 11:00am GMT (3am PST)
 ### Workflow
-1. Retrieve old [github-data.josn](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json)
+1. Retrieve old [github-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json)
 2. Retrieve all tagged and untagged repos
 3. For each repo:
     1. Retrieve:
