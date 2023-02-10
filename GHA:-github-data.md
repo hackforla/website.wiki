@@ -1,5 +1,5 @@
 ## Summary
-[get-project-data.js](https://github.com/hackforla/website/blob/gh-pages/github-actions/trigger-schedule/github-data/get-project-data.js) appends new project data to [github-data.josn](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json) and commits that to the repository
+[get-project-data.js](https://github.com/hackforla/website/blob/gh-pages/github-actions/trigger-schedule/github-data/get-project-data.js) appends new project data to [github-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json) and commits that to the repository
 ### Scheduled
 Scheduled to run everyday at 11:00am GMT (3am PST)
 ### Workflow
@@ -34,7 +34,7 @@ Scheduled to run everyday at 11:00am GMT (3am PST)
 ```
 
 ### Supporting Files/Folders
-* Supporting Files Folder 1: [github-data](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule/github-data)
+* Supporting Files Folder 1: [github-data directory](https://github.com/hackforla/website/tree/gh-pages/github-actions/trigger-schedule/github-data)
 * Data: [github-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json)
 
 <!--OLD PAGE SAVED IN COMMENT BELOW - C.Menke 2/7/23-->
