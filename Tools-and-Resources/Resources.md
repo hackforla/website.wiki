@@ -5,7 +5,10 @@
 - [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit)
 
 ### Everyone
-- [Screen recording Software](https://www.cockos.com/licecap/) -good for making animated gifs
+- [Screen recording Software](https://www.cockos.com/licecap/) - good for making animated gifs
+
+### Admin
+- [How to update Hackforlabot token](https://docs.google.com/document/d/1ZKmzwSgDFRAFthTFFPIw5NohCn7nPEXJXTHoL8R2uhw/edit?usp=sharing) - access restricted to Merge Team members, Technical Lead, and other admin
 
 ### Web Developer
 - [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
