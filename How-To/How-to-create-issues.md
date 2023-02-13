@@ -7,6 +7,7 @@
   [#s2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-2-choose-the-right-template
   [#s3]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-3-give-a-good-overview
   [#s4]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-write-good-action-items
+  [#s4-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-1-action-items-for-issues-involving-hfla-website-admin-drive
   [#s5]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
   [#s6]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
   [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
@@ -134,6 +135,19 @@ The usual trend for action items is to write them specific to the size of the is
 What do you do when you are unsure of what to write? For example, feasibility issues have a clear end product in mind, but no real action items. In cases like this, we encourage you to try your best, and to look up some of [our past issues][#sample] to see how they were written. If all else fails, consulting the senior members of the team is always an option. Just like when asking for help with blockers on your issue, be sure to ask specific questions, and [communicate effectively][#howtocommunicate].
 
 Lastly, when writing action items, it is also perfectly fine to just write down whatever comes to mind! You can always come back and edit things later! What is worse than a messy issue, is getting an issue lost because it is undocumented! Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you.
+
+[Return to top][#toc]
+
+
+## Step 4-1: Action Items for Issues Involving HfLA Website Admin Drive
+
+If you are writing an issue that requires access to the _HfLA Website Admin_ Google Drive, please include the following as the last Action Items in the issue:
+```
+#### Technical Lead, Merge Team member, or Product Manager
+Once this issue is completed,
+- [ ] Remove the developer from the _HfLA Website Admin_ Google Drive
+- [ ] Update the ElizabethHonest token and key following the instructions in the [How to Update Elizabeth Honest Bot Token section of the Wins Form Admin Guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit#heading=h.cy11pkunr7d9)
+```
 
 [Return to top][#toc]
 
