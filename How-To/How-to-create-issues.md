@@ -6,8 +6,8 @@
   [#s1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-1-find-the-issue-creation-button
   [#s2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-2-choose-the-right-template
   [#s3]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-3-give-a-good-overview
-  [#s4-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-1-write-good-action-items
-  [#s4-2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-2-action-items-for-issues-involving-hfla-website-admin-drive
+  [#s4]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-write-good-action-items
+  [#s4-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-1-action-items-for-issues-involving-hfla-website-admin-drive
   [#s5]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
   [#s6]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
   [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
@@ -42,6 +42,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 2: Choose the right template.][#s2]
   * [Step 3: Give a good overview][#s3]
   * [Step 4: Write good action items][#s4]
+  * [Step 4-1: Action Items for Issues Involving HfLA Website Admin Drive][#s4-1]
   * [Step 5: Give further instructions and resources][#s5]
   * [Step 6: Add the right labels to the issue][#s6]
   * [Step 7: Move the issue into the project board][#s7]
@@ -126,7 +127,7 @@ Do not worry too much about getting this right, as you will only get better with
 [Return to top][#toc]
 
 
-## Step 4-1: Write good action items
+## Step 4: Write good action items
 
 Action items can be thought of as a checklist of items. This checklist is occasionally an ordered list, but often times, the checklist is organized in a way that sounds ordered, but can be completed in any order.
 
@@ -139,7 +140,7 @@ Lastly, when writing action items, it is also perfectly fine to just write down 
 [Return to top][#toc]
 
 
-## Step 4-2: Action Items for Issues Involving HfLA Website Admin Drive
+## Step 4-1: Action Items for Issues Involving HfLA Website Admin Drive
 
 If you are writing an issue that requires access to the _HfLA Website Admin_ Google Drive, please include the following as the last Action Items in the issue:
 ```
