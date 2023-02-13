@@ -9,6 +9,7 @@
 
 ### Admin
 - [How to update Hackforlabot token](https://docs.google.com/document/d/1ZKmzwSgDFRAFthTFFPIw5NohCn7nPEXJXTHoL8R2uhw/edit?usp=sharing) - access restricted to Merge Team members, Technical Lead, and other admin
+- [Wins Form Admin Guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit?usp=sharing) - access restricted to Merge Team members, Technical Lead, and other admin
 
 ### Web Developer
 - [Development Readme](https://github.com/hackforla/website/blob/gh-pages/README.md)  
