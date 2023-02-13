@@ -7,7 +7,7 @@
   [#s2]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-2-choose-the-right-template
   [#s3]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-3-give-a-good-overview
   [#s4]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-write-good-action-items
-  [#s4-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-1-action-items-for-issues-involving-hfla-website-admin-drive
+  [#s4-1]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-4-1-additional-action-items-for-issues-involving-hfla-website-admin-drive
   [#s5]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
   [#s6]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
   [#s7]: https://github.com/hackforla/website/wiki/How-to-create-issues#step-7-add-a-dependency-optional
@@ -42,7 +42,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 2: Choose the right template.][#s2]
   * [Step 3: Give a good overview][#s3]
   * [Step 4: Write good action items][#s4]
-  * [Step 4-1: Action Items for Issues Involving HfLA Website Admin Drive][#s4-1]
+  * [Step 4-1: Additional Action Items for Issues Involving HfLA Website Admin Drive][#s4-1]
   * [Step 5: Give further instructions and resources][#s5]
   * [Step 6: Add the right labels to the issue][#s6]
   * [Step 7: Move the issue into the project board][#s7]
@@ -140,9 +140,9 @@ Lastly, when writing action items, it is also perfectly fine to just write down 
 [Return to top][#toc]
 
 
-## Step 4-1: Action Items for Issues Involving HfLA Website Admin Drive
+## Step 4-1: Additional action items for issues involving HfLA Website Admin Drive
 
-If you are writing an issue that requires access to the _HfLA Website Admin_ Google Drive, please include the following as the last Action Items in the issue:
+If you are writing an issue that requires access to the _HfLA Website Admin_ Google Drive, please include the following as the last action items in the issue:
 ```
 #### Technical Lead, Merge Team member, or Product Manager
 Once this issue is completed,
