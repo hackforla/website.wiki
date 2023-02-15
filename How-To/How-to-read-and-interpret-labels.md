@@ -4,7 +4,7 @@
   [#toc]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#table-of-contents
 [#new]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-for-new-members
   [#role]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-role-series
-  [#size]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-size-series
+  [#complexity]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#the-complexity-series
 [#continuing]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-for-continuing-members
   [#update]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#to-update--and-the-status-series
   [#feature]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#feature-series
@@ -53,7 +53,7 @@ The rest of this wiki will divide the labels into broad groups: labels for new m
   * [Table of Contents][#toc]
 * [Labels for new members][#new]
   * [The `Role` Series][#role]
-  * [The `Size` Series][#size]
+  * [The `Complexity` Series][#complexity]
 * [Labels for continuing members][#continuing]
   * [`To Update !` and the `Status` Series][#update]
   * [`Feature` Series][#feature]
@@ -130,37 +130,37 @@ At HackForLA, we have many roles, such as administrators, user researchers, and 
 * **Usage**: Denotes issues that involves any kind of documentation writing, such as this wiki! Anyone can be a writer, so feel free to take up these issues anytime!
 <p>&nbsp;</p>
 
-## The `Size` Series
+## The `Complexity` Series
 
-The `Size` series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `size: good second issue` as training before they have the freedom to take issues of a much higher size. The following lists the all of our size labels from smallest to largest.
+The `Complexity` series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `complexity: good second issue` as training before they have the freedom to take issues of a much higher complexity. The following lists the all of our complexity labels from smallest to largest.
 
 [Return to top][#toc]
 
 * **Name**: `good first issue`
 * **Description**: Good for newcomers
 * **Default**: yes
-* **Usage**: Issues that are reserved to our newest members. This should be your first official issue! Most issues of this size involves changing only one small line of code.
+* **Usage**: Issues that are reserved to our newest members. This should be your first official issue! Most issues of this complexity involves changing only one small line of code.
 <p>&nbsp;</p>
 
-* **Name**: `Size: Good second issue`
+* **Name**: `Complexity: Good second issue`
 * **Description**: 
 * **Default**: no
-* **Usage**: Issues that are reserved to our newest members after completion of a `good first issue`. This should be your second official issue! Most issues of this size involves changing a few lines of code.
+* **Usage**: Issues that are reserved to our newest members after completion of a `good first issue`. This should be your second official issue! Most issues of this complexity involves changing a few lines of code.
 <p>&nbsp;</p>
 
-* **Name**: `Size: Small`
+* **Name**: `Complexity: Small`
 * **Description**: Take this type of issue after the successful merge of your good second issue
 * **Default**: no
 * **Usage**: Our smallest general issue. This is only for small changes such as a bug fix, or a small feature.
 <p>&nbsp;</p>
 
-* **Name**: `Size: Medium`
+* **Name**: `Complexity: Medium`
 * **Description**: 
 * **Default**: no
-* **Usage**: Our mid-sized general issue. Medium issues usually involves about an hour to five hours of work, depending on experience. Issues here are straightforward but often involves multiple files.
+* **Usage**: Our mid-complexity general issue. Medium issues usually involves about an hour to five hours of work, depending on experience. Issues here are straightforward but often involves multiple files.
 <p>&nbsp;</p>
 
-* **Name**: `Size: Large`
+* **Name**: `Complexity: Large`
 * **Description**: 
 * **Default**: no
 * **Usage**: Very free-form issues. Large issues demands a high time commitment, as well as vague requirements. Large issues will test your creativity and perseverance, and, most importantly, your ability to ask for help when needed.
@@ -168,7 +168,7 @@ The `Size` series represents the overall time commitment and difficulty of an is
 
 # Labels for continuing members
 
-These are labels you need to know once you have completed your `Good first issue` and `Size: good second issue`. This means you have finished the tutorials to initiate yourself into the team, and are ready to flex your coding muscles💪.
+These are labels you need to know once you have completed your `Good first issue` and `Complexity: good second issue`. This means you have finished the tutorials to initiate yourself into the team, and are ready to flex your coding muscles💪.
 
 [Return to top][#toc]
  
@@ -436,10 +436,10 @@ Missing labels are important to know for issue creators. These missing labels in
 * **Usage**: This label means that either a `Feature` or `P-Feature` series label is missing from the issue. Chiefly used by leadership to mark issues that are missing labels and indicates that the issue creator needs to add the missing label.
 <p>&nbsp;</p>
 
-* **Name**: `size: missing`
+* **Name**: `complexity: missing`
 * **Description**: 
 * **Default**: no
-* **Usage**: This label means that a `Size` series label is missing from the issue. Chiefly used by leadership to mark issues that are missing labels and indicates that the issue creator needs to add the missing label.
+* **Usage**: This label means that a `Complexity` series label is missing from the issue. Chiefly used by leadership to mark issues that are missing labels and indicates that the issue creator needs to add the missing label.
 <p>&nbsp;</p>
 
 * **Name**: `role missing`
@@ -483,12 +483,12 @@ This label is used chiefly to allow a team member to work on multiple issues at 
 
 ## `Fun`
 
-The `Fun` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused outside of internship season. Note: this is not part of the `Size` series--it is just a fun, optional label.
+The `Fun` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused outside of internship season. Note: this is not part of the `Complexity` series--it is just a fun, optional label.
 
 * **Name**: `Fun`
 * **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
 * **Default**: no
-* **Usage**: To be added on `Size: Small` or `Size: Medium` issues that ease new team members into the team. Usually only used during internship season.
+* **Usage**: To be added on `Complexity: Small` or `Complexity: Medium` issues that ease new team members into the team. Usually only used during internship season.
 <p>&nbsp;</p>
 
 [Return to top][#toc]
