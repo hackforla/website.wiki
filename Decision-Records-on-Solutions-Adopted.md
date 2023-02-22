@@ -16,3 +16,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 ## Records
 - [DR: How to pass off an issue that needs follow up by a lead](https://github.com/hackforla/website/wiki/DR:-How-to-pass-off-an-issue-that-needs-follow-up-by-a-lead)
 - [DR: Use merge commit for updating a feature branch with gh pages](https://github.com/hackforla/website/wiki/DR:-Use-merge-commit-for-updating-a-feature-branch-with-gh-pages)
+-[DR: Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Toolkit's-page-hidden-button)
