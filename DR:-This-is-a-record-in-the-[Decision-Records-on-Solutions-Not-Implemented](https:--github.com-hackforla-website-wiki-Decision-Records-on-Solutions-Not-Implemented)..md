@@ -2,9 +2,11 @@ Issue
 #3678
 https://github.com/hackforla/website/issues/3678
 Problem Statement
+
 Checking to see if the Suggest a guide button has been succesffully hidden.
 
 Potential Solution
+
 Using Dockers to check to see if the button has been hidden and the button is still within toolkit.html
 
 Feasibility Determination
