@@ -1,6 +1,6 @@
 **Issue**
-#3678
-https://github.com/hackforla/website/issues/3678
+* #3678
+* https://github.com/hackforla/website/issues/3678
 
 **Problem Statement**
 Checking to see if the Suggest a guide button has been succesffully hidden.
