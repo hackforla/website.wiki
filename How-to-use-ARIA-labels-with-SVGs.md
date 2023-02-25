@@ -30,7 +30,21 @@ Labeling an img tag:
 ```
 
 ### Accessible names/descriptions
-Review the w3.org document about accessible names and descriptions [here](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/). In short, ensure that the label is a short string, typically 1 to 3 words to associate the label with the element for users of assistive technologies.
+Review the w3.org document about accessible names and descriptions [here](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/).
+
+> Naming:
+> * Naming with child content.
+> * Naming with a string attribute via aria-label.
+> * Naming by referencing content with aria-labelledby.
+> * Naming form controls with the label element.
+> * Naming fieldsets with the legend element.
+> * Naming tables and figures with captions.
+> * Fallback names derived from titles and placeholders.
+
+> Describing:
+> * Describing by referencing content with aria-describedby.
+> * Describing tables and figures with captions.
+> * Descriptions derived from titles.
 
 
 ### Resources
