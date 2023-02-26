@@ -3,7 +3,7 @@
 Feel free to Slack DM anyone on this list in case you have any questions.
 
 **_UX Research Lead_**
-- [Vaisali Krishna Kumar - Slack DM](https://hackforla.slack.com/app_redirect?channel=U028RCG9Z44)
+
 
 **_Tech Leads_**
 - [Justin Dingeman - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03P33YE2PQ
