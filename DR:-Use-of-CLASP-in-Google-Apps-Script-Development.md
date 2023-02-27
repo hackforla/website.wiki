@@ -12,5 +12,5 @@
 - Dev leads and PM can decide if use of clasp should be optional or mandatory.    
 
  ### Summary
-- Recommend a new issue to develop procedure and documentation for google apps scripts development including clasp, and optionally a separate issue to create a custom npm package combining clasp with other utilities such as spell-checking, ESLint, prettifier, and transpilers.  These could be applied in VS Code and/or in a custom "build" npm module. 
+- Recommend a new issue to develop procedure and documentation for google apps scripts development including clasp, and optionally a separate issue to create a custom npm package combining clasp with other utilities such as spell-checking, ESLint, prettifier, and transpilers.  Alternatively, these additional features could be applied using VS Code extensions. 
 
