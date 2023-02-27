@@ -11,6 +11,7 @@
 - It would be possible to combine clasp with other npm modules such as prettifier, ESLint, cSpell, Babel and tsgas, to create a custom "build/deploy" module.     
 
  ### Summary
-- Recommend a new issue to develop a procedure, documentation, and possibly an npm script for google apps scripts development including clasp and optionally other utilities such as cSPell, ESLint, prettifier, and transpilers.  Alternatively, these additional features could be applied using VS Code extensions. 
-- Dev leads and PM to decide if use of clasp should be optional or mandatory. 
+- Dev leads and PM to decide if use of clasp should be optional or mandatory and if it should be integrated with other utilities such as cSpell, ESLint, prettifier, and transpilers.  
+- Create a new issue to develop procedure, documentation, and possibly an npm script for google apps scripts development and deployment.  
+
 
