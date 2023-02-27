@@ -31,23 +31,24 @@
 * Current Projects
 
 ### Page screenshot (current version)
-* Date Updated: 2022-12-01
+* Date Updated: 2023-02-27
 
 * <details>
 
     <summary>Expand to see desktop view at 1440px width</summary>
-    <img src="https://user-images.githubusercontent.com/31293603/205004409-a5141f1d-949c-43ae-a55a-a8a71886eeb1.png" alt="">
+    <img src="https://user-images.githubusercontent.com/122488603/221667561-6c46579a-d15e-43f9-a1aa-705066107455.png" alt="">
 
   </details>
 
 * <details>
     <summary>Expand to see mobile view at 375px width with all cards collapsed</summary>
-    <img src="https://user-images.githubusercontent.com/31293603/205004450-6bcf21fc-93d3-4820-a5d9-5544f01f9506.png" alt="">
+    <img src="https://user-images.githubusercontent.com/122488603/221668071-4703257f-de51-479c-851c-a1074f27c8bb.png" alt="">
+  
 
   </details>
 
 * <details>
     <summary>Expand to see mobile view at 375px width with one card expanded</summary>
-    <img src="https://user-images.githubusercontent.com/31293603/205004475-9f3ac36e-d6de-40b3-b9b3-0ef6634f306a.png" alt="">
+    <img src="https://user-images.githubusercontent.com/122488603/221668188-9be4d492-6c52-4cb0-9dc0-8c36fde70eed.png" alt="">
 
   </details>
