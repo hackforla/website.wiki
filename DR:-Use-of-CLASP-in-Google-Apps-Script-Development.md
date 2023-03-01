@@ -2,7 +2,7 @@
 - [CLASP for Google Apps Scripts development evaluation / decision #3722](https://github.com/hackforla/website/issues/3722)
 
 ### Problem Statement
-- The decision had been made to bring Apps Scripts into the website GitHub repository, resulting in issue [#3641](https://github.com/hackforla/website/issues/3641).  In the context of that issue, the suggestion to use clasp was made. 
+- The decision had been made to bring Apps Scripts into the website GitHub repository, resulting in issue [Add latest version of Google Apps Scripts to GitHub #3641](https://github.com/hackforla/website/issues/3641).  In the context of that issue, the suggestion to use clasp was made. 
 - The Apps Script CLI, or clasp, is an npm module with commands to create, edit, and deploy Apps Script projects locally.  For Hack for LA, its most useful commands would be pull/push for transferring code modules between Google Drive and the local workstation, to facilitate local editing and committing of code.  The tool would provide an alternative to copying/pasting code between Google Drive and the local workstation, which may be feasible for work on our current small codebase, but will become unwieldy if the codebase grows.  
 
 ### Feasibility Determination
