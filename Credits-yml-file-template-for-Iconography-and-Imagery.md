@@ -24,6 +24,8 @@ image-url:
 alt: ''
 # If an image was altered, please give the name of the HfLA designer that altered the image
 altered-by:
+# If an image was altered, please give the LinkedIn URL of the HfLA designer that altered the image
+altered-by-link:
 ---
 ```
 
