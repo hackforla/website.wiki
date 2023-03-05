@@ -7,10 +7,11 @@ Each issue will have
 convention is `s: [PROJECT NAME]`
 - `s: CTJ` - Civic Tech Jobs
 - `s: hackforla.org` - hackforla.org website
-- `s: VRMS - Volunteer Relationship Management System
+- `s: VRMS` - Volunteer Relationship Management System
 
 ### Product Features
 convention is `p-feature: [NAME OF FEATURE]` 
+- `p-feature: user`
 - `p-feature: events`
 - `p-feature: projects`
 - `p-feature: program areas`
