@@ -1,0 +1,16 @@
+## Labels
+
+### Stakeholders
+convention is `s: [PROJECT NAME]`
+- `s: CTJ` - Civic Tech Jobs
+- `s: hackforla.org` - hackforla.org website
+- `s: VRMS - Volunteer Relationship Management System
+
+### Product Features
+convention is `p-feature: [NAME OF FEATURE]` 
+- `p-feature: events`
+- `p-feature: projects`
+- `p-feature: program areas`
+
+## Milestones
+[Current](https://github.com/hackforla/peopledepot/milestones?direction=asc&sort=title&state=open)
