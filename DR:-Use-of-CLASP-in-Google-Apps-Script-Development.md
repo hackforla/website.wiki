@@ -12,6 +12,6 @@
 
  ### Summary  
 - Create a new issue to create new wiki page "Getting started with google apps scripts development".  
-- Update existing wins development issues to refer to new wiki page.  
+- Update existing wins development issues to refer to new wiki page. 
 
 
