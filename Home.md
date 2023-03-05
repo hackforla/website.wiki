@@ -22,7 +22,7 @@ The purpose of the website is to showcase HfLA's many projects, in order to attr
 - [How to deal with duplicate style classes](https://github.com/hackforla/website/wiki/How-to-deal-with-duplicate-style-classes)
 
 ### Taking it to the next level:
-- [Being a Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA-Team)
+- [Being a Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA--Dev-Team)
 - [How to Review Pull Requests](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests)
 - [How to create GitHub issues](https://github.com/hackforla/website/wiki/How-to-create-issues)
 
