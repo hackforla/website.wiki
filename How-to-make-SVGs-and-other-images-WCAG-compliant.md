@@ -1,5 +1,5 @@
 ## Overview
-Using the `alt` property in an `img` HTML tag or Accessible Rich Internet Applications ([ARIA](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)) labels with Scalable Vector Graphics (SVGs) and other images is important so that all images on the Hack for LA website are Web Content Accessibility Guidelines ([WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)) compliant.
+Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applications ([ARIA](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)) labels with Scalable Vector Graphics (SVGs) and other images is important so that all images on the Hack for LA website are Web Content Accessibility Guidelines ([WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)) compliant.
 
 ### Examples
 Example of an SVG that requires an ARIA label in order to become WCAG compliant:
