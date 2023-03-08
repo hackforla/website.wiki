@@ -1,14 +1,14 @@
 ## Overview
 Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applications ([ARIA](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)) labels with Scalable Vector Graphics (SVGs) and other images is important so that all images on the Hack for LA website are Web Content Accessibility Guidelines ([WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)) compliant.
 
-### Methods
+## Methods
 
-#### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute (preferred method)
-Example: 
+### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute (preferred method)
+#### Example: 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
 ```
-**Steps:**
+#### Steps:
 In an `img` HTML tag, 
 1. Set `src` to the path to the SVG or image
 2. Add an `alt` attribute.
