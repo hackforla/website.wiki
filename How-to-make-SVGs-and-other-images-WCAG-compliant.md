@@ -14,7 +14,7 @@ In an `img` HTML tag,
 2. Add an `alt` attribute.
 3. Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain. 
 
-#### Use an ARIA label 
+### Use an ARIA label 
 
 Example of an SVG that requires an ARIA label in order to become WCAG compliant:
 ```
