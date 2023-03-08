@@ -8,7 +8,7 @@ Example:
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
 ```
-Steps:
+**Steps:**
 In an `img` HTML tag, 
 1. Set `src` to the path to the SVG or image
 2. Add an `alt` attribute.
