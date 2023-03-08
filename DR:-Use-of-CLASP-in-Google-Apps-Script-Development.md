@@ -11,7 +11,7 @@
 - It would be possible to combine clasp with other npm modules such as prettifier, ESLint, Babel and tsgas, to create a custom "build/deploy" module.     
 
  ### Summary  
-- Create a new issue to create new wiki page "Getting started with google apps scripts development".  
-- Update existing wins development issues to refer to new wiki page. See #4134
+- Create a new issue #4134 to create new wiki page "Getting started with google apps scripts development".  
+- Update existing wins development issues to refer to new wiki page.
 
 
