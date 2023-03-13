@@ -86,16 +86,10 @@ problem:
 solution:
 # The impact of this project 
 impact: 
-# The Sustainable Development Goal (SDG) this project falls under
-sdg: '<strong>[SDG number]:</strong> [SDG statement]'
-# The project's logo image
-card-image-src: /assets/images/projects/[name of image + file extension (.png, .jpg)]
-# The alt text for the project's logo image
-card-image-alt:
-# The image for the SDG
-sdg-image-src: 
-# The alt text for the SDG image
-sdg-image-alt: ''
+# The Sustainable Development Goal (SDG) this project falls under (e.g. 9)
+sdg: 
+# The Sustainable Development Goal (SDG) target (e.g. b)
+sdg-target: 
 ---
 ```
 Data for the 'languages' and 'contributors' sections is pulled from the project's GitHub main repository using the GitHub API. In order to merge the GitHub API data into the finished card, you need to put the project's GitHub id in the 'identification field'. To find the id, go to the GitHub homepage for the project's main repository and search the page source for `<meta name="octolytics-dimension-repository_id" content="#####">`; the number in the 'content' field is the id you want.
