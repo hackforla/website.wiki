@@ -253,7 +253,7 @@ This also applies to leads writing issues for other teams. For example, if you a
 
 **Note:** Only do this if you are a team lead.
 
-The `Ready for Prioritization` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Prioritization` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
+The `Ready for Prioritization` label indicates that an issue is ready to be placed into the prioritized backlog. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Prioritization` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
 
 If an issue is ready for a project manager to add a milestone, add a `Ready for Prioritization` label. Then, if there is a `ready for [ROLE] lead` label (where [ROLE] is dev, design, research, product, etc), remove the `ready for [ROLE] lead` label.
 
