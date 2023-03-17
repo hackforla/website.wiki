@@ -21,7 +21,7 @@ Each of the resources below can be considered a work-in-progress. These resource
 ### Dashboard
 - [Meeting Times and Agendas](https://github.com/hackforla/website/wiki/Meetings-and-Agendas)
 #### Project Board by
-- [Ready for Milestone](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+milestone%22)
+- [Ready for prioritization](https://github.com/hackforla/website/projects/7?card_filter_query=label%3A%22ready+for+prioritization%22)
 ### Ongoing Tasks
 Current estimate is 5 hours
 1. 20
