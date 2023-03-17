@@ -65,7 +65,7 @@ The rest of this wiki will divide the labels into broad groups: labels for new m
   * [`Collaborative Work`][#collab]
   * [`Fun`][#fun]
   * [`new-win-submission`][#newwin]
-  * [`Ready for Milestone`][#milestone]
+  * [`Ready for Prioritization`][#milestone]
   * [`time sensitive`][#sensitive]
   * [`Transfer to VRMS`][#vrms]
 * [Labels of unknown use or origin][#unknown]
@@ -507,11 +507,11 @@ This label is an automatic label used only on an automatic issue. This issue, th
 [Return to top][#toc]
 
 
-## `Ready for Milestone`
+## `Ready for Prioritization`
 
-The `Ready for Milestone` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
+The `Ready for Prioritization` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from [our wiki on issue creation][#howtocreateissues]. This gist of this label is that it is added to issues on the ["New Issue Approval" column][#issueapprovalcolumn] to signal to the product team that the issue has been created and edited by the other teams. Only team leads should ever put on this label as they are responsible for editing issues.
 
-* **Name**: `Ready for Milestone`
+* **Name**: `Ready for Prioritization`
 * **Description**: 
 * **Default**: no
 * **Usage**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
