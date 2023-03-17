@@ -49,7 +49,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 8: Move the issue into the project board (no dependency)][#s8-1]
   * [Step 8: Move the issue into the project board (dependency)][#s8-2]
   * [Step 9: Add `ready for [ROLE] lead` label (no dependency)][#s9]
-  * [Step 10: Add the Ready for Milestone label (team leads only)][#s10]
+  * [Step 10: Add the Ready for Prioritization label (team leads only)][#s10]
   * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
   * [What are dependencies and what are they about?][#q1]
@@ -249,13 +249,13 @@ This also applies to leads writing issues for other teams. For example, if you a
 [Return to top][#toc]
 
 
-## Step 10: Add the `Ready for Milestone` label (team leads only)
+## Step 10: Add the `Ready for Prioritization` label (team leads only)
 
 **Note:** Only do this if you are a team lead.
 
-The `Ready for Milestone` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Milestone` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
+The `Ready for Prioritization` label indicates that a milestone is ready to be placed on an issue. Every issue are grouped into different project goal categories. These categories represents the goals of the project, and is important for administrators and project managers to keep track of the project's progress. The `Ready for Prioritization` label is added to issues in the "New Issue Approval" column, and indicates that an issue is ready for a project manager to judge its importance for the project. This prevents frivolous issues from being made, or prioritized over project critical issues.
 
-If an issue is ready for a project manager to add a milestone, add a `Ready for Milestone` label. Then, if there is a `ready for [ROLE] lead` label (where [ROLE] is dev, design, research, product, etc), remove the `ready for [ROLE] lead` label.
+If an issue is ready for a project manager to add a milestone, add a `Ready for Prioritization` label. Then, if there is a `ready for [ROLE] lead` label (where [ROLE] is dev, design, research, product, etc), remove the `ready for [ROLE] lead` label.
 
 [Return to top][#toc]
 
