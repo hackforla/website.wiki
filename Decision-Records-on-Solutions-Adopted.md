@@ -18,4 +18,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: Use merge commit for updating a feature branch with gh pages](https://github.com/hackforla/website/wiki/DR:-Use-merge-commit-for-updating-a-feature-branch-with-gh-pages)
 - [DR: Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Toolkit's-page-hidden-button)
 - [DR: Updated Program Areas so Projects are Linked to Project Pages](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
-- [DR:Using Dependabot to update GHA](https://github.com/hackforla/website/wiki/DR:Using-Dependabot-to-update-GHA)
+- [DR: Using Dependabot to update GHA](https://github.com/hackforla/website/wiki/DR:Using-Dependabot-to-update-GHA)
