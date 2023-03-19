@@ -19,3 +19,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Toolkit's-page-hidden-button)
 - [DR: Updated Program Areas so Projects are Linked to Project Pages](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
 - [DR: Using Dependabot to update GHA](https://github.com/hackforla/website/wiki/DR:Using-Dependabot-to-update-GHA)
+- [DR: Use of CLASP in Google Apps Script Development](https://github.com/hackforla/website/wiki/DR:-Use-of-CLASP-in-Google-Apps-Script-Development)
