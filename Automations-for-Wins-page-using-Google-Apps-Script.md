@@ -1,7 +1,7 @@
 # Automations for Wins page using Google Apps Script
 
 * As soon as a user submits the [share your wins form](https://docs.google.com/forms/d/e/1FAIpQLSeTiFjtxKbYgrJHAdFUovXlE55BdwwUQ9NePOXRY2q-h-w1tg/viewform), the `On form submit` triggers two functions:
-     * The first function:
+     * The first function: Which grabs the data from the form and reformats it, and adds it to the same spreadsheet the form response goes to, but on another more readable tab (review)
           * Parses users' response using JSON.parse() 
           * Adds a timestamp to when the form was submitted
           * Formats the response to be used in our spreadsheet
