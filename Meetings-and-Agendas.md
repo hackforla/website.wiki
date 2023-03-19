@@ -7,7 +7,7 @@
 | Developers                                | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85014559207?pwd=VnM4eDBrTnpVNWgwYUhnNDc3d2oyUT09)           |
 | Developers - Office Hours                 | 7 PM Thursday    | 2 AM Wednesday    | 8 PM Thursday    | 10 PM Thursday    | [Zoom](https://us02web.zoom.us/j/84412621807?pwd=NTN2eFBtNDg1U05nUWV3UEJuSHpaUT09)           |
 | All team meeting                          | 10 AM Sunday     | 5 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [Zoom](https://us02web.zoom.us/j/82177492860?pwd=UGNYdmJXMXgvVmZiSGtETTR4VGV6Zz09)           |
-| Developers/Product Management             | 3 PM Saturday    | 10 PM Saturday    | 4 PM Saturday    | 6 PM Saturday     | [Zoom](https://us02web.zoom.us/j/81358228652?pwd=ZjBzRkdWS1pKMVE5MEpwZmwrM0duZz09)           |
+| Developers/Product Management             | 5 PM Monday    | 12 AM Tuesday    | 6 PM Monday    | 8 PM Monday     | [Zoom](https://us06web.zoom.us/j/89011346147?pwd=R280emlKVnRtTmF3RURrWFZ2d21zQT09)           |
 | Product Management                        | 11 AM Tuesday    | 6 PM Tuesday      | 12 noon Tuesday  | 2 PM Tuesday      | See PM for access  |
 | Product Management                        | 9 AM Saturday    | 4 PM Saturday     | 10 AM Saturday   | 12 PM Saturday    | See PM for access  |
 | Product Management/Design                 | 12:30 PM Thursday| 7:30 PM Thursday  | 1:30 PM Thursday | 3:30 PM Thursday  | [Zoom](https://us02web.zoom.us/j/82550418214?pwd=dlhoWUtNR3VpTHd3T1RNZHlHMFlRUT09)           |
