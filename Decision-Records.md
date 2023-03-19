@@ -17,7 +17,7 @@ It is important for our team to keep track of Decisions we have made and the det
 * ⛔[DR: Squashing PR GitHub Actions bug, not adding labels or instructions](https://github.com/hackforla/website/wiki/DR:-Squashing-PR-GitHub-Actions-bug,-not-adding-labels-or-instructions)
 * ✅ [DR: Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Toolkit's-page-hidden-button)
 * ✅ [DR: Updated Program Areas so Projects are Linked to Project Pages](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
-* [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown)
+* ⛔ [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown)
 * ✅ [DR: Use merge commit for updating a feature branch with gh pages](https://github.com/hackforla/website/wiki/DR:-Use-merge-commit-for-updating-a-feature-branch-with-gh-pages)
 * [DR: Use of CLASP in Google Apps Script Development](https://github.com/hackforla/website/wiki/DR:-Use-of-CLASP-in-Google-Apps-Script-Development)
 * [DR:Using Dependabot to update GHA](https://github.com/hackforla/website/wiki/DR:Using-Dependabot-to-update-GHA)
