@@ -4,7 +4,7 @@ This is the template to be used for Sustainable Development Goal (SDG) yml files
 sdg:
 # The color name of the SDG image. This is based on its associated color variable without the `$color-` portion. For example, SDG 16's color variable is $color-royalblue, so its color would be royalblue. 
 color:
-# The SDG image
+# The path to the SDG image
 image:
 # The alt text for the SDG image
 image-alt:
