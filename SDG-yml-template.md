@@ -8,6 +8,7 @@ color:
 image:
 # The alt text for the SDG image
 image-alt:
-targets:# The SDG target (e.g. b) and its statement in key-value pair format.
+targets:
+  # The SDG target (e.g. 8) and its statement in key-value pair format.
   8: Broaden and strengthen the awareness and participation of City and local communities, especially those traditionally underserved and marginalized, in the institutions of local and global governance 
 ```
