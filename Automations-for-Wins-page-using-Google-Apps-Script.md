@@ -10,4 +10,4 @@
      * The second function:
           * Creates an issue to be added to our project board.
 * The user's response will require an admin review to be considered for the Wins page.
-* Next, a `time-based trigger` which triggers monthly, in the same Google Apps Script, creates a Pull Request which if merged adds the new row (in the spreadsheet with a True value in the Display column) to the Wins page on the website.
+* Next, a `time-based trigger` which triggers daily, in the same Google Apps Script, creates a Pull Request which if merged adds the new row (in the spreadsheet with a True value in the Display column) to the Wins page on the website.
