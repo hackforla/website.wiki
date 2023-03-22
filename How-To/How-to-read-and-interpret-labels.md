@@ -16,7 +16,7 @@
   [#collab]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#collaborative-work
   [#fun]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#fun
   [#newwin]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#new-win-submission
-  [#milestone]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#ready-for-milestone
+  [#prioritization]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#ready-for-prioritization
   [#sensitive]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#time-sensitive
   [#vrms]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#transfer-to-vrms
 [#unknown]: https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels#labels-of-unknown-use-or-origin
