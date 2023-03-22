@@ -65,7 +65,7 @@ The rest of this wiki will divide the labels into broad groups: labels for new m
   * [`Collaborative Work`][#collab]
   * [`Fun`][#fun]
   * [`new-win-submission`][#newwin]
-  * [`Ready for Prioritization`][#milestone]
+  * [`Ready for Prioritization`][#prioritization]
   * [`time sensitive`][#sensitive]
   * [`Transfer to VRMS`][#vrms]
 * [Labels of unknown use or origin][#unknown]
