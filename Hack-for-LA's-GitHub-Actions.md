@@ -462,7 +462,7 @@ Now you should have your very own copy of the HfLA Project Board! To confirm, ju
 
 The copy won't have all of the content of the HfLA Project Board, but it should retain all of the columns and most automations. Some automations will not work in your repo unless the tokens in the GHAs are replaced with tokens that point to your repo. See [Tip 7][#t7] below.
 
-
+[Return to top][#toc]
 
 ## Tip 7: Using Personal Access Tokens to test in your own Project Board
 
