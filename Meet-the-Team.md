@@ -17,3 +17,5 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Roslyn Wythe - Slack DM](https://hackforla.slack.com/app_redirect?channel=U046PD8UT55)
 - [Will Gillis - Slack DM](https://hackforla.slack.com/app_redirect?channel=U043LGHSZFT)
 - [Danny Do - Slack DM](https://hackforla.slack.com/app_redirect?channel=U048G8S2YAK)
+- [Bitian Zhang - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04H6PYK14N)
+- [Christina Or - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04J1GBA6QP) 
