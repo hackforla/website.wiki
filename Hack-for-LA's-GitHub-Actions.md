@@ -16,7 +16,7 @@
   [#t3]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-3-remember-to-use-the-relative-path-and-not-the-absolute-path
   [#t4]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-4-use-dummy-data-to-feed-your-ghas-and-test-them-locally
   [#t5]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-5-make-your-own-api-calls-to-test-ghas
-
+  [#t6]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-6-using-personal-access-tokens-to-test-in-your-own-project-board
 <!-- Reference Links ToC Other -->
 [#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
 [#dotgithubworkflows]: https://github.com/hackforla/website/tree/gh-pages/.github/workflows
@@ -63,6 +63,7 @@ GitHub Actions (GHAs) are pieces of code that run once a trigger...triggers. The
   * [Tip 3: Remember to use the relative path and not the absolute path][#t3]
   * [Tip 4: Use dummy data to feed your GHAs and test them locally][#t4]
   * [Tip 5: Make your own API calls to test GHAs][#t5]
+  * [Tip 6: Using Personal Access Tokens to test in your own Project Board][#6]
  
 # GitHub Actions Architecture
 
@@ -411,6 +412,84 @@ Also, if you must run it on GitHub to test, use the [workflow_dispatch][#workflo
 ## Tip 5: Make your own API calls to test GHAs
 
 In addition to using dummy data, you can also use [GitHub's API][#apireference] to programmatically create issues, pull requests, and other tasks. This will trigger your GHAs, dramatically lowering the work required to check how your GHAs behaves "in the field". Below are sample gists of GHAs that you can borrow. If you want to contribute other gists, feel free to add them here!
+
+## Tip 6: Using Personal Access Tokens to test in your own Project Board
+
+You may find your GitHub Action accessing `secrets.HACK_FOR_LA_BOT`. If you are testing a GHA in your own copy of the HfLA Project Board, you will need to replace references to `secrets.[hfla-token]` with your own secret tokens. To do so, follow these steps:
+<details>
+<summary>1. Go to your "Settings"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227071674-104ed00b-9663-40f1-9127-c685e51b4e65.png)
+
+</details>
+
+<details>
+<summary>2. Click on "Developer settings"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227072126-c2800d22-e629-403b-b9ac-2443ca4a5bd6.png)
+
+</details>
+
+<details>
+<summary>3. Click on "Personal access tokens" and then "Tokens (classic)"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227072068-e68905f5-bf71-4e75-b6df-5882ccf01a2b.png)
+
+</details>
+
+<details>
+<summary>4. Click "Generate new token" and then "Generate new token (classic)"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227072516-c2a9b7b0-be36-4be4-9d23-4399bca1ef0d.png)
+
+</details>
+
+<details>
+<summary>5. Now you can create a new personal access token</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227072745-0ee6a304-0f87-443b-9bcb-19c906f43142.png)
+
+</details>
+
+
+Select the following scopes:
+
+* workflow
+* admin:org  
+* user  
+* project
+
+When the token is generated, copy it and place it somewhere safe so you don't lose it. The token will not be available again when you leave the page!!
+
+<details>
+<summary>6. Go to your repository and click "Settings"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227074014-279b838a-d9d8-4a83-ad31-7908e69de1a7.png)
+
+</details>
+
+<details>
+<summary>7. Scroll down and click the "Secrets and variables" dropdown and click on "Actions"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227074258-a0d8bcb1-4bae-4d9e-b835-023d4bdae3f4.png)
+
+</details>
+
+<details>
+<summary>8. Click on "New repository secret"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227074389-c3f384b5-be12-43e7-815f-27afe2353492.png)
+
+</details>
+
+<details>
+<summary>9. Name the secret and paste the secret token into the textbox</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227074662-17fcd5f8-568c-43fa-9aeb-cd6ae225b29e.png)
+
+</details>
+
+Now, when you are testing the GitHub Action in your own Project Board, you will replace `secrets.HACKFORLA_BOT_PA_TOKEN` with `secrets.[your new token]`. Once you are satisfied with the changes in your own system, change it back to `secrets.HACKFORLA_BOT_PA_TOKEN` before making your pull request so that token for the HfLA Project Board is not pointing to a secret that doesn't exist. 
 
 #### To Create Issues or Pull requests
 
