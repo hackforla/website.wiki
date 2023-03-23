@@ -17,6 +17,7 @@
   [#t4]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-4-use-dummy-data-to-feed-your-ghas-and-test-them-locally
   [#t5]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-5-make-your-own-api-calls-to-test-ghas
   [#t6]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-6-using-personal-access-tokens-to-test-in-your-own-project-board
+
 <!-- Reference Links ToC Other -->
 [#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
 [#dotgithubworkflows]: https://github.com/hackforla/website/tree/gh-pages/.github/workflows
@@ -63,7 +64,7 @@ GitHub Actions (GHAs) are pieces of code that run once a trigger...triggers. The
   * [Tip 3: Remember to use the relative path and not the absolute path][#t3]
   * [Tip 4: Use dummy data to feed your GHAs and test them locally][#t4]
   * [Tip 5: Make your own API calls to test GHAs][#t5]
-  * [Tip 6: Using Personal Access Tokens to test in your own Project Board][#6]
+  * [Tip 6: Using Personal Access Tokens to test in your own Project Board][#t6]
  
 # GitHub Actions Architecture
 
