@@ -16,7 +16,8 @@
   [#t3]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-3-remember-to-use-the-relative-path-and-not-the-absolute-path
   [#t4]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-4-use-dummy-data-to-feed-your-ghas-and-test-them-locally
   [#t5]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-5-make-your-own-api-calls-to-test-ghas
-  [#t6]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-6-using-personal-access-tokens-to-test-in-your-own-project-board
+  [#t6]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-6-creating-your-own-project-board
+  [#t7]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#tip-7-using-personal-access-tokens-to-test-in-your-own-project-board
 
 <!-- Reference Links ToC Other -->
 [#howtocreateissues]: https://github.com/hackforla/website/wiki/How-to-create-issues
@@ -64,7 +65,8 @@ GitHub Actions (GHAs) are pieces of code that run once a trigger...triggers. The
   * [Tip 3: Remember to use the relative path and not the absolute path][#t3]
   * [Tip 4: Use dummy data to feed your GHAs and test them locally][#t4]
   * [Tip 5: Make your own API calls to test GHAs][#t5]
-  * [Tip 6: Using Personal Access Tokens to test in your own Project Board][#t6]
+  * [Tip 6: Creating your own Project Board][#t6]
+  * [Tip 7: Using Personal Access Tokens to test in your own Project Board][#t7]
  
 # GitHub Actions Architecture
 
@@ -414,7 +416,55 @@ Also, if you must run it on GitHub to test, use the [workflow_dispatch][#workflo
 
 In addition to using dummy data, you can also use [GitHub's API][#apireference] to programmatically create issues, pull requests, and other tasks. This will trigger your GHAs, dramatically lowering the work required to check how your GHAs behaves "in the field". Below are sample gists of GHAs that you can borrow. If you want to contribute other gists, feel free to add them here!
 
-## Tip 6: Using Personal Access Tokens to test in your own Project Board
+[Return to top][#toc]
+
+## Tip 6: Creating your own Project Board
+Some actions require local testing, and a good way to do that is to creat a copy of the HfLA Project Board into your own repo. Follow the steps below to make your very own copy of the Project Board.
+
+<details>
+<summary>1. Go to the HfLA Project Board</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227250799-2176b597-640e-4320-8a91-f153892979de.png)
+
+</details>
+
+<details>
+<summary>2. Click the hamburger Menu</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227251056-fc68d6d1-0b4a-415b-b51d-16eb704e66c7.png)
+
+</details>
+
+<details>
+<summary>3. Click the "..." and then click "Copy"</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227253277-2a94bb68-3653-42da-849c-e6fb69204f2f.png)
+
+</details>
+
+<details>
+<summary>4. Apply these Settings, and create your copy</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227254891-2986b536-5a23-42c0-9c6e-76bee11a6262.png)
+
+Be sure to replace the underlined portion with **your own GitHub handle** and select it from the dropdown menu. This will ensure the new Project Board is placed into your forked HfLA repo.
+
+</details>
+
+Now you should have your very own copy of the HfLA Project Board! To confirm, just navigate to your repo in GitHub, and go to the Project Board just as you would do for the HfLA Project Board. You should now see your own Project Board
+
+<details>
+<summary>See new Project Board</summary>
+
+![image](https://user-images.githubusercontent.com/88953806/227256001-8cc91230-68fb-422f-87d1-7a56a6492ce2.png)
+
+</details>
+
+The copy won't have all of the content of the HfLA Project Board, but it should retain all of the columns and most automations. Some automations will not work in your repo unless the tokens in the GHAs are replaced with tokens that point to your repo. See [Tip 7][#t7] below.
+
+
+
+## Tip 7: Using Personal Access Tokens to test in your own Project Board
 
 You may find your GitHub Action accessing `secrets.HACK_FOR_LA_BOT`. If you are testing a GHA in your own copy of the HfLA Project Board, you will need to replace references to `secrets.[hfla-token]` with your own secret tokens. To do so, follow these steps:
 <details>
@@ -493,5 +543,7 @@ When the token is generated, copy it and place it somewhere safe so you don't lo
 Now, when you are testing the GitHub Action in your own Project Board, you will replace `secrets.HACKFORLA_BOT_PA_TOKEN` with `secrets.[your new token]`. Once you are satisfied with the changes in your own system, change it back to `secrets.HACKFORLA_BOT_PA_TOKEN` before making your pull request so that token for the HfLA Project Board is not pointing to a secret that doesn't exist. 
 
 #### To Create Issues or Pull requests
+
+[Return to top][#toc]
 
 Python: https://gist.github.com/Aveline-art/fa5e50998e5dbaa11f0bdc11be010229
