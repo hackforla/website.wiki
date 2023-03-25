@@ -1,9 +1,21 @@
 # How to use this guide #
 
-Resolving a merge conflict is a complex task that requires you to identify where the problem is coming from before being able to make a decision on which way to resolve it. If this is your first time encountering a merge conflict, I would recommend you read through [What is a merge conflict](#what-is-a-merge-conflict) or do some research to get a better understanding. Otherwise if you already have some understanding of what a merge conflict is, you can follow the steps below to resolve it:
+Resolving a merge conflict is a complex task that requires you to identify where the problem is coming from before being able to make a decision on which way to resolve it. If this is your first time encountering a merge conflict, I would recommend you read through [What is a merge conflict](#what-is-a-merge-conflict) or do some furthur research to get a better understanding. Otherwise if you already have some understanding of what a merge conflict is, you can follow the steps below to resolve it:
 
 ### Step 1 : Identify the type of merge failure ###
-* Read the very first Git error message to determine whether it failed to start or fail during the merge
+* Read the very first Git error message in your terminal to determine whether it **FAILED TO START** or **FAILED DURING THE MERGE**, using [Types of merge failures](#types-of-merge-failures) as a reference
+* If **FAILED TO START** : 
+  * The resolution of this error message depends on what you want to do. You can discard your local changes and pull the ones in the repository or you can save your local changes into a stash and pull the version from the repository. It all depends on your preference.
+  * There are 4 options provided in detail at this external web page [Fixed: ‘Local changes to following files will be overwritten’ Git Error](https://appuals.com/how-to-fix-git-error-your-local-changes-to-the-following-files-will-be-overwritten-by-merge/)
+* If **FAILED DURING THE MERGE** : 
+  * We have a hint from Git that there is a merge conflict, continue to Step 2 below to fix confict
+### Step 2 : [Identify conflict files](#how-to-idenitfy-which-file-have-conflicts) ### 
+* Use `git status` to list out all conflicted files:
+  ```bash
+  git status
+  ```
+### Step 3 : [
+ 
 
 
 
@@ -64,6 +76,8 @@ both modified:   <fileName>
 ***
 
 # How to find conflicts within the file #
+
+### Using the command line ###
 You can examine the conflicted file and see what lines/area in the file that caused the conflicts by using the `cat` command in the terminal:
 ```bash
 $ cat <fileName>
@@ -82,6 +96,28 @@ the current branch
 
 Think of these new lines as "conflict dividers". The` ======= `line is the "center" divider of the conflict. All the content between the `<<<<<<< HEAD` line and the "center" is content that exists in the current branch which the HEAD ref is pointing to. Alternatively all content between the center and `>>>>>>> new_branch_to_merge` is content that is present in your merging branch.
 
+### Using Git command ###
+Alternatively, you can use `git diff` to see the difference between this branch and the one we are merging into:
+```bash
+git diff
+```
+Example output:
+```
+++<<<<<<< HEAD
+ +Some  a
+ +Some b
+ +Some conflict c 
+ +Some conflict d
+ +Some e
+++=======
++ Some conflict 1
++ Some b
++ Some conflict c
++ Some conflict 2
+ -Some f
+++Some f
+++>>>>>>> main
+```
 
 ***
 
