@@ -27,7 +27,22 @@ There are 2 ways in which `git merge` (or a `git pull`, which is a git fetch and
   ```
 
 ***
+# How to identify which file have conflicts #
+> If your merge fail to even start, there will be no merge conflicts in file in the error message as shown in [Types of merge failure: Git fails to start the merge](#types-of-merge-failures). <br>
 
+If Git finds conflicts during the merge, it will list all files that have conflicts after the error message as shown in [Types of merge failure: Git fails during the merge](#types-of-merge-failures). You can also check on which files have merge conflicts by doing a `git status`, which will output as the following:
+```bash
+$ git status
+On branch main
+You have unmerged paths.
+(fix conflicts and run "git commit")
+(use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+(use "git add <file>..." to mark resolution)
+
+both modified:   <fileName>
+```
 
 
 
