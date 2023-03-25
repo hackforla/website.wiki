@@ -18,7 +18,8 @@ In an `img` HTML tag,
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
 ```
 
-### Use an ARIA label in the div above an SVG
+### Use an ARIA label in the `div` HTML tag wrapping the SVG
+Example of an SVG wrapped in a `div` tag that needs an ARIA label: 
 ```
 <div>
   {% include svg/logo-hfla-small.svg %}
