@@ -1,9 +1,9 @@
 ## Overview
-Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applications ([ARIA](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)) labels with Scalable Vector Graphics (SVGs) and other images is important so that all images on the Hack for LA website are Web Content Accessibility Guidelines ([WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)) compliant.
+Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applications ([ARIA](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)) labels with Scalable Vector Graphics (SVGs) and other images is important so that all images on the Hack for LA website are Web Content Accessibility Guidelines ([WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/)) compliant. This pages explains how the Website Team deals with SVGs and other images to make them WCAG compliant.
 
 ## Methods
 
-### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute (preferred method)
+### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute
 Example of an image in an `img` tag that needs an `alt` attribute: 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg">
@@ -12,13 +12,31 @@ Example of an image in an `img` tag that needs an `alt` attribute:
 In an `img` HTML tag, 
 1. Set `src` to the path to the SVG or image
 2. Add an `alt` attribute.
-3. Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain. 
+  a. Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain. 
 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
 ```
 
-### Use an ARIA label 
+### Use an ARIA label in the div above an SVG
+```
+<div>
+  {% include svg/logo-hfla-small.svg %}
+</div>
+```
+#### Steps:
+In an `div` HTML tag, 
+1. Add a `role="img"`
+2. Add an `aria-label` with an appropriate descriptive text.
+  a. Depending on the SVG, the `aria-label` will either be empty (`aria-label=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `aria-label` should contain.
+
+```
+<div role="img" aria-label="Hack for LA">
+  {% include svg/logo-hfla-small.svg %}
+</div>
+```
+
+### Use an ARIA label in an SVG
 
 Example of an SVG that requires an ARIA label in order to become WCAG compliant:
 ```
