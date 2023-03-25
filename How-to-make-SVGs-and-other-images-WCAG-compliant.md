@@ -11,8 +11,7 @@ Example of an image in an `img` tag that needs an `alt` attribute:
 #### Steps:
 In an `img` HTML tag, 
 1. Set `src` to the path to the SVG or image
-2. Add an `alt` attribute.
-  a. Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain. 
+2. Add an `alt` attribute with an appropriate descriptive text.
 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
@@ -29,7 +28,6 @@ Example of an SVG wrapped in a `div` tag that needs an ARIA label:
 In an `div` HTML tag, 
 1. Add a `role="img"`
 2. Add an `aria-label` with an appropriate descriptive text.
-  a. Depending on the SVG, the `aria-label` will either be empty (`aria-label=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `aria-label` should contain.
 
 ```
 <div role="img" aria-label="Hack for LA">
@@ -79,3 +77,4 @@ Review the w3.org document about accessible names and descriptions [here](https:
 * [a11y-101: Accessible SVGs](https://a11y-101.com/development/svg)
 * [w3.org: Accessible Names and Descriptions](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)
 * [WCAG 2 Overview](https://www.w3.org/WAI/standards-guidelines/wcag/)
+* Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain. 
