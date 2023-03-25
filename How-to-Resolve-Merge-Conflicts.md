@@ -7,12 +7,11 @@ Version control systems like Git are all about managing contributions between mu
 
 ***
 
-# Types of merge conflicts #
+# Types of merge failures #
 There are 2 ways in which `git merge` (or a `git pull`, which is a git fetch and then a git merge) can fail:
 
 * ### Git fails to start the merge ###
-  A merge will fail to start when Git sees there are changes in either the working directory or staging area of the current project. Git fails to start the merge because these pending changes could be written over by the commits that are being merged in. When this happens, it is not because of conflicts with other developer's, but conflicts with pending local changes. The local state will need to be stabilized using `git stash`, `git checkout`, `git commit` or `git reset`. You need to modify or stash the files it lists, and then try to do a git pull again.
- A merge failure on start will output the following error message: 
+  A merge will fail to start when Git sees there are changes in either the working directory or staging area of the current project. Git fails to start the merge because these pending changes could be written over by the commits that are being merged in. When this happens, it is not because of conflicts with other developer's, but conflicts with pending local changes. The local state will need to be stabilized using `git stash`, `git checkout`, `git commit` or `git reset`. You need to modify or stash the files it lists, and then try to do a git pull again. A merge failure on start will output the following error message: 
   ```bash
   error: Entry '<fileName>' not uptodate. Cannot merge. (Changes in working directory)
   ```
@@ -21,7 +20,7 @@ There are 2 ways in which `git merge` (or a `git pull`, which is a git fetch and
   error: Entry '<fileName>' would be overwritten by merge. Cannot merge. (Changes in staging area)
   ```
 * ### Git fails during the merge ###
-  A failure DURING a merge indicates a conflict between the current local branch and the branch being merged. This indicates a conflict with another developers commited changes. Git will do its best to merge the files but will leave things for you to resolve manually in the conflicted files. A mid-merge failure will output the following error message:
+  A failure DURING a merge indicates a conflict between the current local branch and the branch being merged. This indicates a conflict with another developer's commited changes. Git will do its best to merge the files but will leave things for you to resolve manually in the conflicted files. A mid-merge failure will output the following error message:
   ```bash
   CONFLICT (content): Merge conflict in <fileName>
   Automatic merge failed; fix conflicts and then commit the result.
