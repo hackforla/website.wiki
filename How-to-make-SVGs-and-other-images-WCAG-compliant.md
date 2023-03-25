@@ -46,7 +46,7 @@ Example of an SVG that requires an ARIA label in order to become WCAG compliant:
 
 
 
-### Using ARIA labels
+### Steps:
 Labeling an SVG:
 1. Add the ARIA `role="img"` role to the `<svg>`
 2. Add the `aria-label` with a string attribute
