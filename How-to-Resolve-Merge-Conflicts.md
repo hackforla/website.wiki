@@ -65,6 +65,7 @@ Version control systems like Git are all about managing contributions between mu
 > ### Understanding merge conflicts ###
 > Conflicts generally arise when two people have changed the same lines in a file, or if one developer deleted a file while another developer was modifying it. In these cases, Git cannot automatically determine what is correct. Conflicts only affect the developer conducting the merge, the rest of the team is unaware of the conflict. Git will mark the file as being conflicted and halt the merging process. It is then the developers' responsibility to resolve the conflict.
 
+[Back to Top](#how-to-use-this-guide)
 ***
 
 # Types of merge failures #
@@ -94,6 +95,8 @@ There are 2 ways in which `git merge` (or a `git pull`, which is a `git fetch` a
   Automatic merge failed; fix conflicts and then commit the result.
   ```
 
+[Back to Top](#how-to-use-this-guide)
+
 ***
 # How to identify which file have conflicts #
 > If your merge fail to even start, there will be no merge conflicts in file in the error message as shown in [Types of merge failure: Git fails to start the merge](#types-of-merge-failures). <br>
@@ -111,6 +114,8 @@ Unmerged paths:
 
 both modified:   <fileName>
 ```
+
+[Back to Top](#how-to-use-this-guide)
 
 ***
 
@@ -158,6 +163,8 @@ both modified:   <fileName>
   ++>>>>>>> main
   ```
 
+[Back to Top](#how-to-use-this-guide)
+
 ***
 
 # How to resolve merge conflicts #
@@ -197,6 +204,8 @@ both modified:   <fileName>
 
   ![vscode merge conflict GUI example](https://fjolt.com/images/misc/20221023.webp)
 
+[Back to Top](#how-to-use-this-guide)
+
 ***
 
 # What to do after editing #
@@ -220,6 +229,8 @@ both modified:   <fileName>
   ```bash
   git commit -m "merged and resolved the conflict in yourFileName"
   ```
+
+[Back to Top](#how-to-use-this-guide)
 
 ***
 
@@ -278,3 +289,5 @@ or you can remove the file and commit.
 ```
 git rm <filename>
 ```
+
+[Back to Top](#how-to-use-this-guide)
