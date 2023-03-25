@@ -1,3 +1,12 @@
+# How to use this guide #
+
+Resolving a merge conflict is a complex task that requires you to identify where the problem is coming from before being able to make a decision on which way to resolve it. If this is your first time encountering a merge conflict, I would recommend you read through [What is a merge conflict](#what-is-a-merge-conflict) or do some research to get a better understanding. Otherwise if you already have some understanding of what a merge conflict is, you can follow the steps below to resolve it:
+
+### Step 1 : Identify the type of merge failure ###
+* Read the very first Git error message to determine whether it failed to start or fail during the merge
+
+
+
 # **What is a merge conflict?** #
 
 Version control systems like Git are all about managing contributions between multiple distributed authors (usually developers). Sometimes multiple developers may try to edit the same content. If Developer A tries to edit code that Developer B is editing a conflict may occur. To alleviate the occurrence of conflicts developers will work in separate isolated branches. The `git merge` command's primary responsibility is to combine separate branches and resolve any conflicting edits.
@@ -19,6 +28,14 @@ There are 2 ways in which `git merge` (or a `git pull`, which is a `git fetch` a
   ```bash
   error: Entry '<fileName>' would be overwritten by merge. Cannot merge. (Changes in staging area)
   ```
+  OR
+  ```bash
+  error: Your local changes to the following files would be overwritten by merge:
+        <fileName>
+  Please commit your changes or stash them before you merge
+  ```
+> The 'merge failed to start" error message may be different than what's shown here depending on your Git version, but the message content would be more or less the same: telling you that you have local changes not staged or not commited, and that you need to take care of it or else it would be overwritten by the merge 
+
 * ### Git fails during the merge ###
   A failure DURING a merge indicates a conflict between the current local branch and the branch being merged. This indicates a conflict with another developer's commited changes. Git will do its best to merge the files but will leave things for you to resolve manually in the conflicted files. A mid-merge failure will output the following error message:
   ```bash
@@ -85,6 +102,7 @@ After conflict is confirmed resolved, use `git add` to stage the new merged cont
 ```bash
 git add <fileName>
 ```
+> It's best practice to always use `git status` again after `git add` to check if files were staged correctly, same goes for commits before push.
 
 To finalize the merge, create a new commit by executing:
 ```bash
