@@ -1,6 +1,3 @@
-> **Note**
-> this is a note
-
 # How to use this guide #
 
 Resolving a merge conflict is a complex task that requires you to identify where the problem is coming from before being able to make a decision on which way to resolve it. If this is your first time encountering a merge conflict, I would recommend you read through [What is a merge conflict](#what-is-a-merge-conflict) or do some furthur research to get a better understanding. Otherwise if you already have some understanding of what a merge conflict is, you can follow the steps below to resolve it.
@@ -29,6 +26,9 @@ As you go through the steps, please click on the highlighted section links for m
     ```bash
     git diff
     ```
+### Step 4 : [Resolve merge conflict](#how-to-resolve-merge-conflicts)
+* If you are using Visual Studio Code as editor, you have the option to use the GUI without manually edit the code. Follow this sub-section to proceed: [Using VSCode to resolve](#using-vscode). Otherwise you still have the option to manually edit the conflict if needed, follow steps below. 
+* Manually edit the conflict file by following steps here: [Resolving by editing the file itself](#resolving-by-editing-the-file-itself)
 
 
 
@@ -36,7 +36,7 @@ As you go through the steps, please click on the highlighted section links for m
 # **What is a merge conflict?** #
 
 Version control systems like Git are all about managing contributions between multiple distributed authors (usually developers). Sometimes multiple developers may try to edit the same content. If Developer A tries to edit code that Developer B is editing a conflict may occur. To alleviate the occurrence of conflicts developers will work in separate isolated branches. The `git merge` command's primary responsibility is to combine separate branches and resolve any conflicting edits.
-> **Note**
+
 > ### Understanding merge conflicts ###
 > Conflicts generally arise when two people have changed the same lines in a file, or if one developer deleted a file while another developer was modifying it. In these cases, Git cannot automatically determine what is correct. Conflicts only affect the developer conducting the merge, the rest of the team is unaware of the conflict. Git will mark the file as being conflicted and halt the merging process. It is then the developers' responsibility to resolve the conflict.
 
@@ -91,72 +91,96 @@ both modified:   <fileName>
 
 # How to find conflicts within the file #
 
-### Using terminal command ###
-You can examine the conflicted file and see what lines/area in the file that caused the conflicts by using the `cat` command in the terminal:
-```bash
-$ cat <fileName>
-```
-then the output would show as the following:
-```git
-<<<<<< HEAD
-this is where it will show content or lines of code 
-that already exists in the current branch before merge intiated
-=======
-this is where it will show conetent or lines of code
-that you committed in the new branch that you are trying to merge into
-the current branch
->>>>>>> new-branch-to-merge
-```
+* ### Using terminal command ###
+  You can examine the conflicted file and see what lines/area in the file that caused the conflicts by using the `cat` command in the terminal:
+  ```bash
+  $ cat <fileName>
+  ```
+  then the output would show as the following:
+  ```git
+  <<<<<< HEAD
+  this is where it will show content or lines of code 
+  that already exists in the current branch before merge intiated
+  =======
+  this is where it will show conetent or lines of code
+  that you committed in the new branch that you are trying to merge into
+  the current branch
+  >>>>>>> new-branch-to-merge
+  ```
 
-Think of these new lines as "conflict dividers". The` ======= `line is the "center" divider of the conflict. All the content between the `<<<<<<< HEAD` line and the "center" is content that exists in the current branch which the HEAD ref is pointing to. Alternatively all content between the center and `>>>>>>> new_branch_to_merge` is content that is present in your merging branch.
+  Think of these new lines as "conflict dividers". The` ======= `line is the "center" divider of the conflict. All the content between the `<<<<<<< HEAD` line and the "center" is content that exists in the current branch which the HEAD ref is pointing to. Alternatively all content between the center and `>>>>>>> new_branch_to_merge` is content that is present in your merging branch.
 
-### Using Git command ###
-Alternatively, you can use `git diff` to see the difference between this branch and the one we are merging into:
-```bash
-git diff
-```
-Example output:
-```
-++<<<<<<< HEAD
- +Some  a
- +Some b
- +Some conflict c 
- +Some conflict d
- +Some e
-++=======
-+ Some conflict 1
-+ Some b
-+ Some conflict c
-+ Some conflict 2
- -Some f
-++Some f
-++>>>>>>> main
-```
+* ### Using Git command ###
+  Alternatively, you can use `git diff` to see the difference between this branch and the one we are merging into:
+  ```bash
+  git diff
+  ```
+  Example output:
+  ```
+  ++<<<<<<< HEAD
+   +Some  a
+   +Some b
+   +Some conflict c 
+   +Some conflict d
+   +Some e
+  ++=======
+   + Some conflict 1
+   + Some b
+   + Some conflict c
+   + Some conflict 2
+   -Some f
+   ++Some f
+  ++>>>>>>> main
+  ```
 
 ***
 
-# How to resolve merge conflicts using the command line #
-The most direct way to resolve a merge conflict is to edit the conflicted file. Open the conflicted file in your favorite editor or IDE and manually edit the conflicted lines. This may mean that you need to make a decision on discarding either your changes or someone else's or doing a mix of the two. You will also need to delete the conflict dividers `<<<<<<<`, `=======`, and `>>>>>>>` in the file.
+# How to resolve merge conflicts #
 
-Once file has been edited, make sure you save the changes, then use `git status` to check if the conflict messages is still showing ([example conflict message after git status](#how-to-identify-which-file-have-conflicts)); otherwise if the conflict is resolved it should show normal output for `git status`, listing the modified files to be staged:
-```bash
-On branch <current branch>
-Changes not staged for commit:
-  (use "git add <file>..." to update what will be committed)
-  (use "git restore <file>..." to discard changes in working directory)
-        modified:   <fileName>
+* ### Resolving by editing the file itself ###
+  The most direct way to resolve a merge conflict is to edit the conflicted file. Open the conflicted file in your favorite editor or IDE and manually edit the conflicted lines. This may mean that you need to make a decision on discarding either your changes or someone else's or doing a mix of the two. You will also need to delete the conflict dividers `<<<<<<<`, `=======`, and `>>>>>>>` in the file.
 
-no changes added to commit (use "git add" and/or "git commit -a")
-```
-After conflict is confirmed resolved, use `git add` to stage the new merged content:
-```bash
-git add <fileName>
-```
-> It's best practice to always use `git status` again after `git add` to check if files were staged correctly, same goes for commits before push.
+  * As an example using the output within the previous section [How to find conflicts within the file](#how-to-find-conflicts-within-the-file)
+    * If you want to keep ONLY the code change that is already on the current branch, delete all code BELOW the center divider and your file should look like this after edited:
+    ```
+      this is where it will show content or lines of code 
+      that already exists in the current branch before merge intiated
+    ```
+    * If you want to keep ONLY the new code changes from the merging branch, delete all code ABOVE the center divider and your file should like this after edited:
+    ```
+      this is where it will show conetent or lines of code
+      that you committed in the new branch that you are trying to merge into
+      the current branch
+    ```
+    * If you want to keep BOTH changes, edit to combine both changes and your file should look like this after edited:
+    ```
+      this is where it will show content or lines of code 
+      that already exists in the current branch before merge intiated      
+      this is where it will show conetent or lines of code
+      that you committed in the new branch that you are trying to merge into
+      the current branch
+    ```
 
-To finalize the merge, create a new commit by executing:
-```bash
-git commit -m "merged and resolved the conflict in yourFileName"
-```
+  Once file has been edited, make sure you SAVE the changes on your editor, then use `git status` to check if the conflict messages is still showing ([example conflict message after git status](#how-to-identify-which-file-have-conflicts)); otherwise if the conflict is resolved it should show normal output for `git status`, listing the modified files to be staged:
+  ```bash
+  On branch <current branch>
+  Changes not staged for commit:
+    (use "git add <file>..." to update what will be committed)
+    (use "git restore <file>..." to discard changes in working directory)
+          modified:   <fileName>
+
+  no changes added to commit (use "git add" and/or "git commit -a")
+  ```
+  After conflict is confirmed resolved, use `git add` to stage the new merged content:
+  ```bash
+  git add <fileName>
+  ```
+  > It's best practice to always use `git status` again after `git add` to check if files were staged correctly, same goes for commits before push.
+
+  To finalize the merge, create a new commit by executing:
+  ```bash
+  git commit -m "merged and resolved the conflict in yourFileName"
+  ```
+* ### Resolving by editing the file itself ###
 
 
