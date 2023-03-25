@@ -12,6 +12,7 @@ Example of an image in an `img` tag that needs an `alt` attribute:
 In an `img` HTML tag, 
 1. Set `src` to the path to the SVG or image
 2. Add an `alt` attribute with an appropriate descriptive text.
+  a. Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain.
 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
@@ -76,5 +77,4 @@ Review the w3.org document about accessible names and descriptions [here](https:
 * [MDN: ARIA, img role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/img_role)
 * [a11y-101: Accessible SVGs](https://a11y-101.com/development/svg)
 * [w3.org: Accessible Names and Descriptions](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)
-* [WCAG 2 Overview](https://www.w3.org/WAI/standards-guidelines/wcag/)
-* Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain. 
+* [WCAG 2 Overview](https://www.w3.org/WAI/standards-guidelines/wcag/) 
