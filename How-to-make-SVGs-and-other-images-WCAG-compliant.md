@@ -11,8 +11,7 @@ Example of an image in an `img` tag that needs an `alt` attribute:
 #### Steps:
 In an `img` HTML tag, 
 1. Set `src` to the path to the SVG or image
-2. Add an `alt` attribute with an appropriate descriptive text.
-  a. Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain.
+2. Add an `alt` attribute with an appropriate descriptive text. (Depending on the image, the `alt` attribute will either be an empty `alt` attribute (`alt=""`) or will have an appropriate descriptive text. You can use this [alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) to help you decide what the `alt` attribute should contain.)
 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
