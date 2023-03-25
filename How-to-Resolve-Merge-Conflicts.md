@@ -44,6 +44,27 @@ Unmerged paths:
 both modified:   <fileName>
 ```
 
+***
+
+# How to find conflicts within the file #
+You can examine the conflicted file and see what lines/area in the file that caused the conflicts by using the `cat` command in the terminal:
+```bash
+$ cat <fileName>
+```
+then the output would show as the following:
+```git
+<<<<<< HEAD
+this is where it will show content or lines of code 
+that already exists in the current branch before merge intiated
+=======
+this is where it will show conetent or lines of code
+that you committed in the new branch that you are trying to merge into
+the current branch
+>>>>>>> new-branch-to-merge
+```
+
+Think of these new lines as "conflict dividers". The` ======= `line is the "center" divider of the conflict. All the content between the `<<<<<<< HEAD` line and the "center" is content that exists in the current branch which the HEAD ref is pointing to. Alternatively all content between the center and `>>>>>>> new_branch_to_merge` is content that is present in our merging branch.
+
 
 
 
