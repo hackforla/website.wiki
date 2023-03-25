@@ -9,13 +9,16 @@ As you go through the steps, please click on the highlighted section links for m
 * If **FAILED TO START** : 
   * The resolution of this error message depends on what you want to do. You can discard your local changes and pull the ones in the repository or you can save your local changes into a stash and pull the version from the repository. It all depends on your preference.
   * There are 4 options provided in detail at this external web page [Fixed: ‘Local changes to following files will be overwritten’ Git Error](https://appuals.com/how-to-fix-git-error-your-local-changes-to-the-following-files-will-be-overwritten-by-merge/)
+  * You can also refer to this sub-section [Commands for Merge Fails at the Start ](#commands-for-merge-fails-at-the-start) to decide which commands to use
 * If **FAILED DURING THE MERGE** : 
   * We have a hint from Git that there is a merge conflict, continue to Step 2 below to fix confict
-### Step 2 : [Identify conflict files](#how-to-idenitfy-which-file-have-conflicts) ### 
+
+### Step 2 : [Identify conflict files](#how-to-identify-which-file-have-conflicts) ### 
 * Use `git status` to list out all conflicted files:
   ```bash
   git status
   ```
+
 ### Step 3 : [Identify conflict lines in file](#how-to-find-conflicts-within-the-file)
 * Use either terminal command or Git command to display the difference in conflicted lines of code:
   * [Using terminal command](#using-terminal-command) :
@@ -26,12 +29,34 @@ As you go through the steps, please click on the highlighted section links for m
     ```bash
     git diff
     ```
+
 ### Step 4 : [Resolve merge conflict](#how-to-resolve-merge-conflicts)
-* If you are using Visual Studio Code as editor, you have the option to use the GUI without manually edit the code. Follow this sub-section to proceed: [Using VSCode to resolve](#using-vscode). Otherwise you still have the option to manually edit the conflict if needed, follow steps below. 
+* If you are using Visual Studio Code as editor, you have the option to use the GUI without manually edit the code. Follow this sub-section to proceed: [Resolving with VSCode](#resolving-with-vscode). Otherwise you still have the option to manually edit the conflict if needed, follow steps below. 
 * Manually edit the conflict file by following steps here: [Resolving by editing the file itself](#resolving-by-editing-the-file-itself)
 
+### Step 5 : [What to do after editing](#what-to-do-after-editing) - Adding and commiting your changes
+* Once you've reviewed, edited, SAVED your file and resolved your merge conflicts, you can then add your files and commit them as normal:
+  * Use `git add <fileName>` to add modified file individually or `git add .` to add all modified files
+  * Then `git status` to check if staged correctly
+  * Then `git commit -m "Your commit message here"`
+  * Then `git status` to check if committed correctly
+* After committed the resolved changes, you may resume your `git merge` or `git pull` that you were doing before encounter the merge conflict
+
+### Step Extra: Tools - [Commands for resolving Git merge conflicts](#commands-for-resolving-git-merge-conflicts)
+
+> ***
+
+### External Resources ###
+* Github Docs - [Resolving a merge conflict using the command line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
+* Git Documentation - [Reference for Git commands](https://git-scm.com/docs)
+* Methods for merge fail to start: [Fixed: ‘Local changes to following files will be overwritten’ Git Error](https://appuals.com/how-to-fix-git-error-your-local-changes-to-the-following-files-will-be-overwritten-by-merge/)
+* VS Code Documentation: [Using Git source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 
 
+
+
+
+***
 
 # **What is a merge conflict?** #
 
@@ -160,7 +185,21 @@ both modified:   <fileName>
       that you committed in the new branch that you are trying to merge into
       the current branch
     ```
+* ### Resolving with VSCode ###
+  > If you need more complex conflict editing guidance with VSCode, checkout the VSCode Documentation on [Using Git source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 
+  If you’re using a modern code editor like Visual Studio Code, then merge conflicts will appear in the GUI where you can accept incoming changes or accept the current changes on your branch. This provides a pretty easy way to fix your conflicts with a few mouse clicks. In Visual Studio Code, this is represented in conflicting files via the GUI shown below. You have a number of options:
+
+  * “Accept Current Changes” - this will use your current branch’s content.
+  * “Accept Incoming Changes” - this will use the content from the branch you are merging in.
+  * “Accept Both Changes” - this will keep both, one under the other.
+  * “Compare Changes” - this will bring up an additional screen to compare changes side by side.
+
+  ![vscode merge conflict GUI example](https://fjolt.com/images/misc/20221023.webp)
+
+***
+
+# What to do after editing #
   Once file has been edited, make sure you SAVE the changes on your editor, then use `git status` to check if the conflict messages is still showing ([example conflict message after git status](#how-to-identify-which-file-have-conflicts)); otherwise if the conflict is resolved it should show normal output for `git status`, listing the modified files to be staged:
   ```bash
   On branch <current branch>
@@ -181,6 +220,61 @@ both modified:   <fileName>
   ```bash
   git commit -m "merged and resolved the conflict in yourFileName"
   ```
-* ### Resolving by editing the file itself ###
 
+***
 
+# Commands for resolving Git merge conflicts #
+### General Commands ###
+Git status is the most frequently used command to display the status of modified files, staging area, and commits. During the merging process, it is used to identify conflicted files.  
+```
+git status
+```
+
+The Git log with --merge arguments produces the list of commits that are in conflict with the source branch. 
+```
+git log --merge
+```
+
+By default, the `git diff` option will show you the difference between uncommitted changes and previous commits. Git diff is used for comparing branches, commits, and files. It is useful for preventing future merge conflicts. 
+```
+git diff
+```
+### Commands for Merge Fails at the Start ###
+>  IMPORTANT: Do not use git stash if git went through with the merge and there were merge conflicts! Only use git stash if git refused to merge because it foresees there being conflicts.
+
+The `git stash` command stashes away any changes in your staging area and working direcotry. It's useful in saving all changes not ready to be committed and the user wants to have an updated repository
+
+Save changes to file in working directory and staging area that Git is aware of
+```
+$ git stash save "Your save message"
+```
+Removes the most recent stash or any stash specified and applies changes as a merge. If merge fails the stash is not removed from the list and must be removed manually.
+```
+git stash pop
+```
+The checkout is used for undoing changes or switching to a new or old branch. 
+```
+git checkout
+```
+The Git reset is for reverting the changes in the working directory and staging area. 
+```
+git reset --mixed
+```
+### Commands for Conflicts During the Merge ###
+The --abort argument will stop the merge process and revert the changes to their original state before the merge started. 
+```
+git merge --abort
+```
+Git reset is usually used during the merging process to revert the conflicted files to their original state.
+```
+git reset
+```
+### Resolve Deleted-Modified File Conflicts ###
+Git conflict will occur if you have deleted the file in the current branch, and someone else has modified it in another branch. In this case, you can either add a file and commit,
+```
+git add <filename>
+```
+or you can remove the file and commit. 
+```
+git rm <filename>
+```
