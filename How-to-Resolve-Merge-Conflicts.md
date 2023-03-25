@@ -8,14 +8,14 @@ Version control systems like Git are all about managing contributions between mu
 ***
 
 # Types of merge failures #
-There are 2 ways in which `git merge` (or a `git pull`, which is a git fetch and then a git merge) can fail:
+There are 2 ways in which `git merge` (or a `git pull`, which is a `git fetch` and then a `git merge`) can fail:
 
 * ### Git fails to start the merge ###
   A merge will fail to start when Git sees there are changes in either the working directory or staging area of the current project. Git fails to start the merge because these pending changes could be written over by the commits that are being merged in. When this happens, it is not because of conflicts with other developer's, but conflicts with pending local changes. The local state will need to be stabilized using `git stash`, `git checkout`, `git commit` or `git reset`. You need to modify or stash the files it lists, and then try to do a git pull again. A merge failure on start will output the following error message: 
   ```bash
   error: Entry '<fileName>' not uptodate. Cannot merge. (Changes in working directory)
   ```
-  or
+  OR
   ```bash
   error: Entry '<fileName>' would be overwritten by merge. Cannot merge. (Changes in staging area)
   ```
@@ -63,8 +63,32 @@ the current branch
 >>>>>>> new-branch-to-merge
 ```
 
-Think of these new lines as "conflict dividers". The` ======= `line is the "center" divider of the conflict. All the content between the `<<<<<<< HEAD` line and the "center" is content that exists in the current branch which the HEAD ref is pointing to. Alternatively all content between the center and `>>>>>>> new_branch_to_merge` is content that is present in our merging branch.
+Think of these new lines as "conflict dividers". The` ======= `line is the "center" divider of the conflict. All the content between the `<<<<<<< HEAD` line and the "center" is content that exists in the current branch which the HEAD ref is pointing to. Alternatively all content between the center and `>>>>>>> new_branch_to_merge` is content that is present in your merging branch.
 
 
+***
+
+# How to resolve merge conflicts using the command line #
+The most direct way to resolve a merge conflict is to edit the conflicted file. Open the conflicted file in your favorite editor or IDE and manually edit the conflicted lines. This may mean that you need to make a decision on discarding either your changes or someone else's or doing a mix of the two. You will also need to delete the conflict dividers `<<<<<<<`, `=======`, and `>>>>>>>` in the file.
+
+Once file has been edited, make sure you save the changes, then use `git status` to check if the conflict messages is still showing ([example conflict message after git status](#how-to-identify-which-file-have-conflicts)); otherwise if the conflict is resolved it should show normal output for `git status`, listing the modified files to be staged:
+```bash
+On branch <current branch>
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   <fileName>
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+After conflict is confirmed resolved, use `git add` to stage the new merged content:
+```bash
+git add <fileName>
+```
+
+To finalize the merge, create a new commit by executing:
+```bash
+git commit -m "merged and resolved the conflict in yourFileName"
+```
 
 
