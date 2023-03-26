@@ -1,0 +1,1 @@
+We are moving our wiki to the https://github.com/hackforla/website-wiki repo to use MkDocs.
