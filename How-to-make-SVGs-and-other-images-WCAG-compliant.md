@@ -4,7 +4,11 @@ Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applicat
 ## Methods
 
 ### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute (Website Team's preferred method)
-Example of an image in an `img` tag that needs an `alt` attribute: 
+#### When to use it
+- Any new images added to the website repo, which are added to [/assets/images](https://github.com/hackforla/website/tree/gh-pages/assets/images) directory or in a subdirectory of it
+- Images already in [/assets/images](https://github.com/hackforla/website/tree/gh-pages/assets/images) directory or in a subdirectory of it
+  
+#### Example of an image in an `img` tag that needs an `alt` attribute: 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg">
 ```
@@ -17,11 +21,12 @@ In an `img` HTML tag,
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg" alt="" >
 ```
-#### When to use it
-- Any new images added to the website repo
 
-### Use an ARIA label in the `div` HTML tag wrapping the SVG (For existing images )
-Example of an SVG wrapped in a `div` tag that needs an ARIA label: 
+### Use an ARIA label in the `div` HTML tag wrapping the SVG
+#### When to use it
+- Any existing images in the [_includes](https://github.com/hackforla/website/tree/gh-pages/_includes) in the website repo
+
+#### Example of an SVG wrapped in a `div` tag that needs an ARIA label: 
 ```
 <div>
   {% include svg/logo-hfla-small.svg %}
@@ -37,8 +42,6 @@ In an `div` HTML tag,
   {% include svg/logo-hfla-small.svg %}
 </div>
 ```
-#### When to use it
-- Any existing images in the [_includes](https://github.com/hackforla/website/tree/gh-pages/_includes) in the website repo
 
 #### Accessible names/descriptions
 Review the w3.org document about accessible names and descriptions [here](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/).
