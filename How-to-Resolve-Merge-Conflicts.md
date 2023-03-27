@@ -31,7 +31,7 @@ As you go through the steps, please click on the highlighted section links for m
     ```
 
 ### Step 4 : [Resolve merge conflict](#how-to-resolve-merge-conflicts)
-* If you are using Visual Studio Code as editor, you have the option to use the GUI without manually edit the code. Follow this sub-section to proceed: [Resolving with VSCode](#resolving-with-vscode). Otherwise you still have the option to manually edit the conflict if needed, follow steps below. 
+* If you are using Visual Studio Code as editor, you have the option to use the GUI without manually editing the code. Follow this sub-section to proceed: [Resolving with VSCode](#resolving-with-vscode). Otherwise you still have the option to manually edit the conflict if needed, follow steps below. 
 * Manually edit the conflict file by following steps here: [Resolving by editing the file itself](#resolving-by-editing-the-file-itself)
 
 ### Step 5 : [What to do after editing](#what-to-do-after-editing) - Adding and commiting your changes
