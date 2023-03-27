@@ -3,7 +3,7 @@ Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applicat
 
 ## Methods
 
-### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute
+### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute (Website Team's preferred method)
 Example of an image in an `img` tag that needs an `alt` attribute: 
 ```
 <img class="header-hero-image" src="/assets/images/toolkit/toolkit-hero.svg">
