@@ -8,8 +8,8 @@ Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applicat
 - Any new images added to the website repo, which are added to [/assets/images](https://github.com/hackforla/website/tree/gh-pages/assets/images) directory or in a subdirectory of it
 - Images already in [/assets/images](https://github.com/hackforla/website/tree/gh-pages/assets/images) directory or in a subdirectory of it
 
-#### Pros/Cons
-See the pros and cons detailed in [_The quick way: img element_](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web#the_quick_way_img_element) section in MDN Web Docs _Adding vector graphics to the web_.
+#### Notes
+- For SVGs, see the pros and cons detailed in [_The quick way: img element_](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web#the_quick_way_img_element) section in MDN Web Docs _Adding vector graphics to the web_.
 
 #### Example of an image in an `img` tag that needs an `alt` attribute: 
 ```
@@ -29,8 +29,8 @@ In an `img` HTML tag,
 #### When to use it
 - Any existing images in the [_includes](https://github.com/hackforla/website/tree/gh-pages/_includes) in the website repo
 
-#### Pros/Cons
-See the pros and cons detailed in [_How to include SVG code inside your HTML_](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web#how_to_include_svg_code_inside_your_html) section in MDN Web Docs _Adding vector graphics to the web_. This section discusses inline SVG, which is what this method does using [Jekyll's include tag](https://jekyllrb.com/docs/includes/) to insert an SVG into a HTML file and the result of this is an inline SVG when the site is generated.
+#### Notes
+- For SVGs, see the pros and cons detailed in [_How to include SVG code inside your HTML_](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web#how_to_include_svg_code_inside_your_html) section in MDN Web Docs _Adding vector graphics to the web_. This section discusses inline SVG, which is what this method does using [Jekyll's include tag](https://jekyllrb.com/docs/includes/) to insert an SVG into a HTML file and the result of this is an inline SVG when the site is generated.
 
 #### Example of an SVG wrapped in a `div` tag that needs an ARIA label: 
 ```
