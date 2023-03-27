@@ -30,7 +30,7 @@ In an `img` HTML tag,
 - Any existing images in the [_includes](https://github.com/hackforla/website/tree/gh-pages/_includes) in the website repo
 
 #### Pros/Cons
-- See the pros and cons detailed in [_How to include SVG code inside your HTML_](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web#how_to_include_svg_code_inside_your_html) section in MDN Web Docs _Adding vector graphics to the web_. This section discusses inline SVG, which is what this method does using [Jekyll's include tag](https://jekyllrb.com/docs/includes/) to insert an SVG into a HTML file and the result of this is an inline SVG when the site is generated.
+See the pros and cons detailed in [_How to include SVG code inside your HTML_](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Adding_vector_graphics_to_the_Web#how_to_include_svg_code_inside_your_html) section in MDN Web Docs _Adding vector graphics to the web_. This section discusses inline SVG, which is what this method does using [Jekyll's include tag](https://jekyllrb.com/docs/includes/) to insert an SVG into a HTML file and the result of this is an inline SVG when the site is generated.
 
 #### Example of an SVG wrapped in a `div` tag that needs an ARIA label: 
 ```
