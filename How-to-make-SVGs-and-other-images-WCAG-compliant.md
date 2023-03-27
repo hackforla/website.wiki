@@ -3,7 +3,7 @@ Using the `alt` property in `img` HTML tags or Accessible Rich Internet Applicat
 
 ## Methods
 
-### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute (Website Team's preferred method)
+### Use an `img` HTML tag with the SVG or image as for the `src` and an `alt` attribute
 #### When to use it
 - Any new images added to the website repo, which are added to [/assets/images](https://github.com/hackforla/website/tree/gh-pages/assets/images) directory or in a subdirectory of it
 - Images already in [/assets/images](https://github.com/hackforla/website/tree/gh-pages/assets/images) directory or in a subdirectory of it
