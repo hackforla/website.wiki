@@ -3,4 +3,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 
 ### Content to be Added to the New website-wiki Repo
 Add links below to drafted wiki page content.
-- https://github.com/hackforla/website/issues/4363#issuecomment-1493176038
+- [DR: img tag](https://github.com/hackforla/website/issues/4363#issuecomment-1493176038)
