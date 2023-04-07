@@ -21,3 +21,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: Using Dependabot to update GHA](https://github.com/hackforla/website/wiki/DR:Using-Dependabot-to-update-GHA)
 - [DR: Use of CLASP in Google Apps Script Development](https://github.com/hackforla/website/wiki/DR:-Use-of-CLASP-in-Google-Apps-Script-Development)
 - [DR: Exploring linters that can be used on local machines](https://github.com/hackforla/website/wiki/DR:-Exploring-linters-that-can-be-used-on-local-machines)
+- [DR: Updating Hack for LA Website’s Device Width Breakpoints to Account for Fractional Widths](https://github.com/hackforla/website/wiki/DR:-Updating-Hack-for-LA-Website%E2%80%99s-Device-Width-Breakpoints-to-Account-for-Fractional-Widths)
