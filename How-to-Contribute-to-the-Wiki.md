@@ -8,3 +8,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 ### Content to be Added/Edited in the New website-wiki Repo
 Add links below to the drafted or edited wiki page content.
 - [DR: img tag](https://github.com/hackforla/website/issues/4363#issuecomment-1493176038)
+- [DR: Updating Hack for LA Website’s Device Width Breakpoints to Account for Fractional Widths](https://github.com/hackforla/website/issues/3975#issuecomment-1502671608)
