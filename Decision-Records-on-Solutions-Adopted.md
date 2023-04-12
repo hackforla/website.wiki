@@ -21,4 +21,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: Using Dependabot to update GHA](https://github.com/hackforla/website/wiki/DR:Using-Dependabot-to-update-GHA)
 - [DR: Use of CLASP in Google Apps Script Development](https://github.com/hackforla/website/wiki/DR:-Use-of-CLASP-in-Google-Apps-Script-Development)
 - [DR: Exploring linters that can be used on local machines](https://github.com/hackforla/website/wiki/DR:-Exploring-linters-that-can-be-used-on-local-machines)
-- [DR: HFLA code of conduct] (https://github.com/hackforla/codeofconduct#hack-for-las-code-of-conduct)
+- [DR: HFLA code of conduct](https://github.com/hackforla/codeofconduct#hack-for-las-code-of-conduct)
