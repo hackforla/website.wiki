@@ -22,3 +22,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Brian Mui - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04MFMMNJRH)
 - [Chris Menke - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04KVG05H3J)
 - [MJ Shelton - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04UG4UQE8G)
+- [Drake Nguyen - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04MFMMNJRH)
