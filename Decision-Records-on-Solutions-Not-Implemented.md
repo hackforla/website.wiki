@@ -21,4 +21,5 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 - [Capitalization of menu items in nav bar and header](https://github.com/hackforla/website/wiki/DR:-Capitalization-of-menu-items-in-nav-bar-and-header)
 - [Sanitize project markdown to prevent Liquid Injection attacks](https://github.com/hackforla/website/wiki/DR:-Sanitize-project-markdown-to-prevent-Liquid-Injection-attacks)
 - [Squashing PR GitHub Actions bug, not adding labels or instructions](https://github.com/hackforla/website/wiki/DR:-Squashing-PR-GitHub-Actions-bug,-not-adding-labels-or-instructions)
+- [Investigate use of GitHub Bundler for testing HfLA website locally without Docker](https://github.com/hackforla/website/issues/4409#issuecomment-1570590607)
 ---
