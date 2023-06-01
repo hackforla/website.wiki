@@ -3,6 +3,8 @@ Each issue will have
 - 1 or more stakeholders that need that feature
 - 1 or more feature the issue pertains to
 
+### Complexity
+
 ### Stakeholders
 convention is `s: [PROJECT NAME]`
 - `s: CTJ` - Civic Tech Jobs
