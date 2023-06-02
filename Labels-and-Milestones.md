@@ -49,11 +49,14 @@ convention is `role: [JOB ROLE]`
 
 ### Size
 convention is `size: [HOURS TO COMPLETE]`
+- `size: 0.25pt` - Can be done in 0.5-1.5 hours
+- `size: 0.5pt` - Can be done in 3 hours or less
 - `size: 1pt` - Can be done in 4-6 hours
 - `size: 2pt` - Can be done in 7-12 hours
 - `size: 3pt` - Can be done in 13-18 hours
 - `size: 5pt` - Can be done in 19-30 hours
 - `size: 8pt` - Can be done in 31-48 hours
+- `size: 13+pt` - Must be broken down into smaller issues
 
 
 ### Work type
