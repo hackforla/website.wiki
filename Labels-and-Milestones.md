@@ -18,13 +18,27 @@ Each issue will have
 ### PII
 
 ### Role
+convention is `role: [JOB ROLE]`
+- `role: back end`
+- `role: db architect`
+- `role: design`
+- `role: dev lead`
+- `role: devops`
+- `role: product`
+- `role: repo`
+- `role: technical writing`
 
 ### Size
+convention is `size: [HOURS TO COMPLETE]`
+- `size: 1pt` - Can be done in 4-6 hours
+- `size: 2pt` - Can be done in 7-12 hours
+- `size: 3pt` - Can be done in 13-18 hours
+- `size: 5pt` - Can be done in 19-30 hours
+- `size: 8pt` - Can be done in 31-48 hours
 
 ### Work type
 
 ### Stakeholders
-
 convention is `s: [PROJECT NAME]`
 - `s: CTJ` - Civic Tech Jobs
 - `s: hackforla.org` - hackforla.org website
