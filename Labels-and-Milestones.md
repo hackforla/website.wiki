@@ -5,6 +5,7 @@ Each issue will have
 
 ### Complexity
 
+
 ### Frequency
 convention is `frequency: [OCCURRENCE]`
 - `frequency: monthly`
@@ -12,7 +13,9 @@ convention is `frequency: [OCCURRENCE]`
 
 ### Misc
 
+
 ### Misc.
+
 
 ### Missing
 convention is `missing: [LABLE TYPE]`
@@ -22,12 +25,15 @@ convention is `missing: [LABLE TYPE]`
 - `missing: size`
 - `missing: stakeholder`
 
+
 ### P-feature
+
 
 ### PII
 convention is `PII: [TRUE OR FALSE]`
 - `PII: FALSE` - Table or function does not have or use Personally Identifiable Information (PII)
 - `PII: TRUE` - Table or function has or uses Personally Identifiable Information (PII)
+
 
 ### Role
 convention is `role: [JOB ROLE]`
@@ -40,6 +46,7 @@ convention is `role: [JOB ROLE]`
 - `role: repo`
 - `role: technical writing`
 
+
 ### Size
 convention is `size: [HOURS TO COMPLETE]`
 - `size: 1pt` - Can be done in 4-6 hours
@@ -48,7 +55,9 @@ convention is `size: [HOURS TO COMPLETE]`
 - `size: 5pt` - Can be done in 19-30 hours
 - `size: 8pt` - Can be done in 31-48 hours
 
+
 ### Work type
+
 
 ### Stakeholders
 convention is `s: [PROJECT NAME]`
@@ -57,12 +66,14 @@ convention is `s: [PROJECT NAME]`
 - `s: VRMS` - Volunteer Relationship Management System (VRMS)
 - `s: PD team` - People Depot Team
 
+
 ### Product Features
 convention is `p-feature: [NAME OF FEATURE]` 
 - `p-feature: user`
 - `p-feature: events`
 - `p-feature: projects`
 - `p-feature: program areas`
+
 
 ## Milestones
 [Current](https://github.com/hackforla/peopledepot/milestones?direction=asc&sort=title&state=open)
