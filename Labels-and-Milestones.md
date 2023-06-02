@@ -6,16 +6,28 @@ Each issue will have
 ### Complexity
 
 ### Frequency
+convention is `frequency: [OCCURRENCE]`
+- `frequency: monthly`
+- `frequency: weekly`
 
 ### Misc
 
 ### Misc.
 
 ### Missing
+convention is `missing: [LABLE TYPE]`
+- `missing: feature`
+- `missing: milestone`
+- `missing: role`
+- `missing: size`
+- `missing: stakeholder`
 
 ### P-feature
 
 ### PII
+convention is `PII: [TRUE OR FALSE]`
+- `PII: FALSE` - Table or function does not have or use Personally Identifiable Information (PII)
+- `PII: TRUE` - Table or function has or uses Personally Identifiable Information (PII)
 
 ### Role
 convention is `role: [JOB ROLE]`
