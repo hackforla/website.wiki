@@ -11,10 +11,9 @@ convention is `frequency: [OCCURRENCE]`
 - `frequency: monthly`
 - `frequency: weekly`
 
+#
+
 ### Misc
-
-
-### Misc.
 
 
 ### Missing
