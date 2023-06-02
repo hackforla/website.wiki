@@ -2,7 +2,7 @@
 Each issue will have 
 - 1 or more stakeholders that need that feature
 - 1 or more feature the issue pertains to
-
+#
 ### Complexity
 
 
@@ -11,7 +11,6 @@ convention is `frequency: [OCCURRENCE]`
 - `frequency: monthly`
 - `frequency: weekly`
 
-#
 
 ### Misc
 
