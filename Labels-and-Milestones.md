@@ -5,7 +5,26 @@ Each issue will have
 
 ### Complexity
 
+### Frequency
+
+### Misc
+
+### Misc.
+
+### Missing
+
+### P-feature
+
+### PII
+
+### Role
+
+### Size
+
+### Work type
+
 ### Stakeholders
+
 convention is `s: [PROJECT NAME]`
 - `s: CTJ` - Civic Tech Jobs
 - `s: hackforla.org` - hackforla.org website
