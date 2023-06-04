@@ -22,3 +22,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: Use of CLASP in Google Apps Script Development](https://github.com/hackforla/website/wiki/DR:-Use-of-CLASP-in-Google-Apps-Script-Development)
 - [DR: Exploring linters that can be used on local machines](https://github.com/hackforla/website/wiki/DR:-Exploring-linters-that-can-be-used-on-local-machines)
 - [DR: Style created in _project-page.scss instead of a parent class](https://github.com/hackforla/website/issues/3990#issuecomment-1528127987)
+- [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618)
