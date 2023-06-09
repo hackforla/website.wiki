@@ -14,3 +14,4 @@ Add links below to the drafted or edited wiki page content.
 - [DR: Feasibility of the custom "Share your WINS" form](https://github.com/hackforla/website/issues/4588#issuecomment-1543560276)
 - [DR: Update Step 0 of "How to Review Pull Requests"](https://github.com/hackforla/website/issues/4662#issuecomment-1559621561)
 - [DR: Investigate Use of GitHub Bundler for testing HfLA website locally](https://github.com/hackforla/website/issues/4409#issuecomment-1570590607)
+- [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737)
