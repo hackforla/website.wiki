@@ -15,3 +15,4 @@ Add links below to the drafted or edited wiki page content.
 - [DR: Update Step 0 of "How to Review Pull Requests"](https://github.com/hackforla/website/issues/4662#issuecomment-1559621561)
 - [DR: Investigate Use of GitHub Bundler for testing HfLA website locally](https://github.com/hackforla/website/issues/4409#issuecomment-1570590607)
 - [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737)
+- [DR: Create a wiki for milestone information](https://github.com/hackforla/website/issues/2316#issuecomment-1546946975)
