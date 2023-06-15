@@ -73,4 +73,4 @@ convention is `p-feature: [NAME OF FEATURE]`
 - `p-feature: program areas`
 
 
-## [Milestones (Current](https://github.com/hackforla/peopledepot/milestones?direction=asc&sort=title&state=open)
+## [Milestones(Current)](https://github.com/hackforla/peopledepot/milestones?direction=asc&sort=title&state=open)
