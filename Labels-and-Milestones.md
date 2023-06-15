@@ -6,7 +6,7 @@ Each issue will have
 ### [Complexity](https://github.com/hackforla/website/labels?q=complexity)
 
 
-### Frequency
+### [Frequency](https://github.com/hackforla/website/labels?q=frequency)
 convention is `frequency: [OCCURRENCE]`
 - `frequency: monthly`
 - `frequency: weekly`
@@ -33,7 +33,7 @@ convention is `PII: [TRUE OR FALSE]`
 - `PII: TRUE` - Table or function has or uses Personally Identifiable Information (PII)
 
 
-### Role
+### [Role](https://github.com/hackforla/website/labels?q=ROLE)
 convention is `role: [JOB ROLE]`
 - `role: back end`
 - `role: db architect`
