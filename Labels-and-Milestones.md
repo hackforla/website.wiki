@@ -54,7 +54,7 @@ convention is `size: [HOURS TO COMPLETE]`
 - `size: 13+pt` - Must be broken down into smaller issues
 
 
-### Work type
+### [Work type](https://github.com/hackforla/website/labels?q=work+type+)
 
 
 ### [Stakeholders](https://github.com/hackforla/website/labels?q=stakeholder%3A)
