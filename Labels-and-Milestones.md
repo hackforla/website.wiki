@@ -15,16 +15,13 @@ convention is `frequency: [OCCURRENCE]`
 ### Misc
 
 
-### Missing
+### [Missing](https://github.com/hackforla/website/labels?q=missing)
 convention is `missing: [LABLE TYPE]`
 - `missing: feature`
 - `missing: milestone`
 - `missing: role`
 - `missing: size`
 - `missing: stakeholder`
-
-
-### P-feature
 
 
 ### PII
@@ -45,7 +42,7 @@ convention is `role: [JOB ROLE]`
 - `role: technical writing`
 
 
-### Size
+### [Size](https://github.com/hackforla/website/labels?q=SIZE)
 convention is `size: [HOURS TO COMPLETE]`
 - `size: 0.25pt` - Can be done in 0.5-1.5 hours
 - `size: 0.5pt` - Can be done in 3 hours or less
@@ -60,7 +57,7 @@ convention is `size: [HOURS TO COMPLETE]`
 ### Work type
 
 
-### Stakeholders
+### [Stakeholders](https://github.com/hackforla/website/labels?q=stakeholder%3A)
 convention is `s: [PROJECT NAME]`
 - `s: CTJ` - Civic Tech Jobs
 - `s: hackforla.org` - hackforla.org website
@@ -68,7 +65,7 @@ convention is `s: [PROJECT NAME]`
 - `s: PD team` - People Depot Team
 
 
-### Product Features
+### [Product Features](https://github.com/hackforla/website/labels?q=P-Feature%3A)
 convention is `p-feature: [NAME OF FEATURE]` 
 - `p-feature: user`
 - `p-feature: events`
