@@ -17,3 +17,4 @@ Add links below to the drafted or edited wiki page content.
 - [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737)
 - [DR: Create a wiki for milestone information](https://github.com/hackforla/website/issues/2316#issuecomment-1546946975)
 - [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618)
+- [DR: Add notes about naming of personal tokens to "Hack for LA's GitHub Actions" Wiki page](https://github.com/hackforla/website/issues/4790#issuecomment-1603951213)
