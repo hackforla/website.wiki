@@ -11,7 +11,7 @@
 + **[Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)**
 + **[Introduction to the Project](Introduction-to-the-Project)**
 + **[Meet the Team](Meet-the-Team)**
-+ **[Being Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA-Team)**
++ **[Being Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA-Dev-Team)**
 + **[Contributing to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)**
 + **[Project Terminology](Project-Terminology)**
 + **[On Github Security Updates](Github-security-updates)**
