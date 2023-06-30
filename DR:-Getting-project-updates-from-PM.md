@@ -12,3 +12,5 @@ A differently formatted issue
 
 #### Feasibility Determination
 This will not help with the confusion that PMs have.  In fact, it may create more.
+
+In the future VRMS will manage all project updates.   So currently we are focusing on an MVP process here on the website team.
