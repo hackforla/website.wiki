@@ -2,10 +2,10 @@
 
 It is important for our team to keep track of Decisions we have made and the details behind them.
 
-* [Adopted](Decision-Records-on-Solutions-Adopted)
-* [Not Implemented](Decision-Records-on-Solutions-Not-Implemented)
+* ✅[Adopted](Decision-Records-on-Solutions-Adopted)
+* ⛔[Not Implemented](Decision-Records-on-Solutions-Not-Implemented)
 
-✅⛔
+
 ### All the decision records
 * ⛔ [DR: Capitalization of menu items in nav bar and header](https://github.com/hackforla/website/wiki/DR:-Capitalization-of-menu-items-in-nav-bar-and-header)
 * 👯[DR: Create a Decision Record for the Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Create-a-Decision-Record-for-the-Toolkit's-page-hidden-button)
