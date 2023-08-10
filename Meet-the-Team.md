@@ -9,7 +9,6 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Roslyn Wythe - Slack DM](https://hackforla.slack.com/app_redirect?channel=U046PD8UT55)
 
 
-
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
 - [Phillip Sanchez - Slack DM](https://hackforla.slack.com/app_redirect?channel=U03UG3VCRK6)
