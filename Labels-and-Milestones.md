@@ -74,3 +74,14 @@ convention is `p-feature: [NAME OF FEATURE]`
 
 
 ## [Milestones(Current)](https://github.com/hackforla/peopledepot/milestones?direction=asc&sort=title&state=open)
+* v0.01 - initial setup
+* 1 - Compliance
+* 2 - Security
+* 3 - Project Mgmt
+* 4 - Roadmaps & Planning
+* 5 - Team Workflow
+* All tables added
+* v0.02 tables for VRMS existing functions
+* v0.03 tables for CTJ functions
+* v0.04 tables for hackforla.org website existing functions
+* z - ignore
