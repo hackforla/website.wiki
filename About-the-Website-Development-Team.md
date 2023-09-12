@@ -15,8 +15,8 @@
 - Review pull requests, which we will teach you how to do.
 - Work on one issue at a time and wait until your pull request is merged before working on another issue.
 - Progress through issues with increasing complexity in the following order:
-  - Good first issue Number 1 (our way of seeing if your dev env is setup)
-  - Good first issue Number 2 (our way of catching the most common branching mistakes)
+  - Good first issue Number 1 (our way of seeing if your dev env is setup)*
+  - Good first issue Number 2 (our way of catching the most common branching mistakes)*
   - Small 
   - Medium 
   - Large
@@ -26,6 +26,8 @@
     - We are trying to teach you the team methodology through the issues themselves.
     - It ensures you understand what we expect and the quality of contributions.
 
-- Also, please only do one good first issue, one good second issue, and one small issue.
+- Also, please only do two good first issues, one small issue, one medium issue, then move on to large and extra large issues*.
   - This will ensure we have enough good first, good second, and small issues for newer developers to work on. 
   - Exceptions may be made for working on more than one small issue during the entirety of your time on the website team but please speak with a team lead with your reason for doing so, such as a medium issue being too difficult for you and you need to learn something new by doing a small issue as a stepping stone to help you progress to a medium issue.
+
+*additions after the wiki was moved.
