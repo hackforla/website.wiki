@@ -132,24 +132,18 @@ At HackForLA, we have many roles, such as administrators, user researchers, and 
 
 ## The `Complexity` Series
 
-The `Complexity` series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `complexity: good second issue` as training before they have the freedom to take issues of a much higher complexity. The following lists the all of our complexity labels from smallest to largest.
+The `Complexity` series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with two `good first issue`s as training before they have the freedom to take issues of a much higher complexity.* The following lists the all of our complexity labels from smallest to largest.
 
 [Return to top][#toc]
 
 * **Name**: `good first issue`
 * **Description**: Good for newcomers
 * **Default**: yes
-* **Usage**: Issues that are reserved to our newest members. This should be your first official issue! Most issues of this complexity involves changing only one small line of code.
-<p>&nbsp;</p>
-
-* **Name**: `Complexity: Good second issue`
-* **Description**: 
-* **Default**: no
-* **Usage**: Issues that are reserved to our newest members after completion of a `good first issue`. This should be your second official issue! Most issues of this complexity involves changing a few lines of code.
+* **Usage**: Issues that are reserved to our newest members. This should be your first and second official issue!* Most issues of this complexity involves changing only one small line of code. We use this to see that your dev environment is setup properly and that you know how to branch correctly.*
 <p>&nbsp;</p>
 
 * **Name**: `Complexity: Small`
-* **Description**: Take this type of issue after the successful merge of your good second issue
+* **Description**: Take this type of issue after the successful merge of your second `good first issue`* 
 * **Default**: no
 * **Usage**: Our smallest general issue. This is only for small changes such as a bug fix, or a small feature.
 <p>&nbsp;</p>
@@ -168,7 +162,7 @@ The `Complexity` series represents the overall time commitment and difficulty of
 
 # Labels for continuing members
 
-These are labels you need to know once you have completed your `Good first issue` and `Complexity: good second issue`. This means you have finished the tutorials to initiate yourself into the team, and are ready to flex your coding muscles💪.
+These are labels you need to know once you have completed your `Good first issue`s.* This means you have finished the tutorials to initiate yourself into the team, and are ready to flex your coding muscles💪.
 
 [Return to top][#toc]
  
@@ -486,7 +480,7 @@ This label is used chiefly to allow a team member to work on multiple issues at 
 The `Fun` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused outside of internship season. Note: this is not part of the `Complexity` series--it is just a fun, optional label.
 
 * **Name**: `Fun`
-* **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
+* **Description**: Congrats!  You finished two good first issues.*  Please only do one of these
 * **Default**: no
 * **Usage**: To be added on `Complexity: Small` or `Complexity: Medium` issues that ease new team members into the team. Usually only used during internship season.
 <p>&nbsp;</p>
@@ -744,3 +738,5 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 
 <br>
 </details>
+
+*additions after the wiki was moved.
