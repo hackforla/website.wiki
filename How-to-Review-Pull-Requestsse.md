@@ -189,7 +189,7 @@ When leaving a comment or requesting changes, you also have the option of commen
 
 ## Step -1: Where do I find these Pull Requests You Speak of?
 
-Pull requests for the website project can be found here: https://github.com/hackforla/website/pulls! When you are picking a pull request, the labels can help you decide which request to review. If this is your first review, pick a <code>Good: First Issue</code> before moving into <code>Good: Second Issue</code>, <code>Medium</code>, and <code>Large</code>. That said, there is no wrong way to pick a pull request to review. The most important thing is to try your best!
+Pull requests for the website project can be found here: https://github.com/hackforla/website/pulls! When you are picking a pull request, the labels can help you decide which request to review. If this is your first review, pick a <code>Good: First Issue</code> before moving into <code>Small</code>, <code>Medium</code>, and <code>Large</code>.* That said, there is no wrong way to pick a pull request to review. The most important thing is to try your best!
 
 After picking a pull request to review and assigning yourself as a reviewer, add your review ETA and availability. Type this into the text field as a comment, then click the Comment button. The following is a sample comment to be added by a reviewer:
 ```
@@ -571,3 +571,5 @@ Github: [Reviewing changes in pull requests][github_review_doc]
 HackForLA: [Figma][h4la_figma]
 
 [Return to top](#Top)
+
+*additions after the wiki was moved.
