@@ -27,7 +27,7 @@
     - It ensures you understand what we expect and the quality of contributions.
 
 - Also, please only do two good first issues, one small issue, one medium issue, then move on to large and extra large issues*.
-  - This will ensure we have enough good first, good second, and small issues for newer developers to work on. 
+  - This will ensure we have enough good first, and small issues for newer developers to work on.* 
   - Exceptions may be made for working on more than one small issue during the entirety of your time on the website team but please speak with a team lead with your reason for doing so, such as a medium issue being too difficult for you and you need to learn something new by doing a small issue as a stepping stone to help you progress to a medium issue.
 
 *additions after the wiki was moved.
