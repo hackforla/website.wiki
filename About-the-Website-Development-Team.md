@@ -15,8 +15,8 @@
 - Review pull requests, which we will teach you how to do.
 - Work on one issue at a time and wait until your pull request is merged before working on another issue.
 - Progress through issues with increasing complexity in the following order:
-  - Good first issue
-  - Good second issue
+  - Good first issue Number 1 (our way of seeing if your dev env is setup)
+  - Good first issue Number 2 (our way of catching the most common branching mistakes)
   - Small 
   - Medium 
   - Large
