@@ -28,8 +28,7 @@ Just as with learning to code, learning to be part of a team is a self-learning 
 1. Complete on-boarding ([contributing.md][contributing_md])
 2. Understand the Website project’s whole code base ([Hack for LA’s Site Architecture][site_architecture])
 3. Familiarize yourself with the [project board][project_board]
-4. Complete a Good First issue ([How to read and interpret issue labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels))
-5. Complete a Good Second issue
+4. Complete 2 Good First issues ([How to read and interpret issue labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels))*
 6. And finally...have an iron grit, the drive to succeed, and the courage to learn from your mistakes.
 
 
@@ -84,3 +83,5 @@ The first step to becoming a leader is to: **share your intention of becoming a 
 	- Know where major projects stand, who is working on them, and how to help move them forward
 	- Become a resource for people who are stuck, either to help them, or direct them to help
 	- Share your knowledge with others and start their path to becoming a competent member of the team and a leader
+
+*additions after the wiki was moved.
