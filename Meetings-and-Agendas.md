@@ -1,7 +1,7 @@
 ### Meeting Times 
 
 | **Typical Attendees**                     | **PST Time**     | **GMT Time**      | **MST Time**     | **EST Time**      | **Meeting Link** |
-|-------------------------------------------|------------------|-------------------|------------------|-------------------|------------------|
+|-------------|---------|---------|--------|--------------|--------------|
 | Research                                  | 5 PM Thursday    | 12 AM Friday      | 6 PM Thursday    | 8 PM Thursday     | [Zoom](https://us02web.zoom.us/j/81834211409?pwd=eHFwWHo1UU1PZVQ0OEhuRktGUnFWQT09)           |
 | Product Management/Research               | 12 PM Wednesday  | 7 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Zoom](https://us02web.zoom.us/j/81051500019?pwd=QndWSjZ1SmZOY2QrMHAraHVnQVBZdz09)           |
 | Developers                                | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85014559207?pwd=VnM4eDBrTnpVNWgwYUhnNDc3d2oyUT09)           |
