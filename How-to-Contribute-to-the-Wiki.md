@@ -19,3 +19,4 @@ Add links below to the drafted or edited wiki page content.
 - [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618)
 - [DR: Add notes about naming of personal tokens to "Hack for LA's GitHub Actions" Wiki page](https://github.com/hackforla/website/issues/4790#issuecomment-1603951213)
 - [Testing updated issue templates](https://github.com/hackforla/website/issues/4786#issuecomment-1670584024)
+- [GHA wiki page's new section "How to review GHA Pull Requests"](https://github.com/hackforla/website/issues/4867#issuecomment-1732198461)
