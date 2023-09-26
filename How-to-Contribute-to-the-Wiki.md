@@ -23,5 +23,6 @@ Add links below to the drafted or edited wiki page content.
 - [About the website developement team - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/About-the-Website-Development-Team/f5c43441f0a263c7cb88d9efdfd6e5b96852c98d)
 - [Web Developer - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/Web-Developer)
 - [Being a Part of the Hack for LA Dev Team - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA--Dev-Team/1cc460cf1721b9e509bbe0eed2dcd1183ba5a7fe)
-- [How to read and interpret labels - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels/254018a594ccfabd188a99a398cc38e4fade098a)
-- [DR: Updated Program Areas so Projects are Linked to Project Pages](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
+- [How to read and interpret labels- revised to remove "good second issue"](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels/254018a594ccfabd188a99a398cc38e4fade098a)
+- [DR: Updated Program Areas so Projects are Linked to Project Pages - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
+- [How to review Pull Requests - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests)
