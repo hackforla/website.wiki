@@ -26,3 +26,4 @@ Add links below to the drafted or edited wiki page content.
 - [How to read and interpret labels- revised to remove "good second issue"](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels/254018a594ccfabd188a99a398cc38e4fade098a)
 - [DR: Updated Program Areas so Projects are Linked to Project Pages - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
 - [How to review Pull Requests - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests)
+- [HFLA Google Apps Script Development/Review Proceess](https://github.com/hackforla/website/issues/4134)
