@@ -3,7 +3,7 @@
 | **Typical Attendees**                     | **PST Time**     | **GMT Time**      | **MST Time**     | **EST Time**      | **Agenda** |
 |-------------|---------|---------|--------|--------------|--------------|
 | Research                                  | 5 PM Thursday    | 12 AM Friday      | 6 PM Thursday    | 8 PM Thursday     | [Agenda](https://github.com/hackforla/website/issues/2498)                                     |
-| Product Management/Research               | 12 PM Wednesday  | 7 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Zoom](https://us02web.zoom.us/j/81051500019?pwd=QndWSjZ1SmZOY2QrMHAraHVnQVBZdz09)           |
+| Product Management/Research               | 12 PM Wednesday  | 7 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Agenda](https://github.com/hackforla/website/issues/1797)                                     |
 | Developers                                | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Zoom](https://us02web.zoom.us/j/85014559207?pwd=VnM4eDBrTnpVNWgwYUhnNDc3d2oyUT09)           |
 | Developers - Office Hours                 | 7 PM Thursday    | 2 AM Friday    | 8 PM Thursday    | 10 PM Thursday    | [Zoom](https://us02web.zoom.us/j/84412621807?pwd=NTN2eFBtNDg1U05nUWV3UEJuSHpaUT09)           |
 | All team meeting                          | 10 AM Sunday     | 5 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [All](https://github.com/hackforla/website/issues/1734)                                     |
