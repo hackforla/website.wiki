@@ -10,7 +10,7 @@
 | Developers/Product Management             | 5 PM Monday    | 12 AM Tuesday    | 6 PM Monday    | 8 PM Monday     | [Agenda](https://github.com/hackforla/website/issues/2607)           |
 | Product Management                        | 11 AM Tuesday    | 6 PM Tuesday      | 12 noon Tuesday  | 2 PM Tuesday      | See PM for access  |
 | Product Management                        | 9 AM Saturday    | 4 PM Saturday     | 10 AM Saturday   | 12 PM Saturday    | See PM for access  |
-| Product Management/Design                 | 12:30 PM Thursday| 7:30 PM Thursday  | 1:30 PM Thursday | 3:30 PM Thursday  | [Zoom](https://us02web.zoom.us/j/82550418214?pwd=dlhoWUtNR3VpTHd3T1RNZHlHMFlRUT09)           |
+| Product Management/Design                 | 12:30 PM Thursday| 7:30 PM Thursday  | 1:30 PM Thursday | 3:30 PM Thursday  | [Agenda](https://github.com/hackforla/website/issues/3040)           |
 
 
 
