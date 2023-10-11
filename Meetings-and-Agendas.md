@@ -5,9 +5,9 @@
 | Research                                  | 5 PM Thursday    | 12 AM Friday      | 6 PM Thursday    | 8 PM Thursday     | [Agenda](https://github.com/hackforla/website/issues/2498)                                     |
 | Product Management/Research               | 12 PM Wednesday  | 7 PM Wednesday    | 1 PM Wednesday   | 3 PM Wednesday    | [Agenda](https://github.com/hackforla/website/issues/1797)                                     |
 | Developers                                | 7 PM Tuesday     | 2 AM Wednesday    | 8 PM Tuesday     | 10 PM Tuesday     | [Agenda](https://github.com/hackforla/website/issues/2010)                                     |
-| Developers - Office Hours                 | 7 PM Thursday    | 2 AM Friday       | 8 PM Thursday    | 10 PM Thursday    | [Agenda](https://github.com/hackforla/website/issues/2607)                                     |
-| All team meeting                          | 10 AM Sunday     | 5 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [Agenda -All](https://github.com/hackforla/website/issues/1734)  [Dev](https://github.com/hackforla/website/issues/2027) |  
-| Developers/Product Management             | 5 PM Monday    | 12 AM Tuesday    | 6 PM Monday    | 8 PM Monday     | [Zoom](https://us06web.zoom.us/j/89011346147?pwd=R280emlKVnRtTmF3RURrWFZ2d21zQT09)           |
+| Developers - Office Hours                 | 7 PM Thursday    | 2 AM Friday       | 8 PM Thursday    | 10 PM Thursday    |                                      |
+| All team meeting                          | 10 AM Sunday     | 5 PM Sunday       | 11 AM Sunday     | 1 PM Sunday       | [Agenda -All](https://github.com/hackforla/website/issues/1734)  [Agenda - Dev](https://github.com/hackforla/website/issues/2027) |  
+| Developers/Product Management             | 5 PM Monday    | 12 AM Tuesday    | 6 PM Monday    | 8 PM Monday     | [Agenda](https://github.com/hackforla/website/issues/2607)           |
 | Product Management                        | 11 AM Tuesday    | 6 PM Tuesday      | 12 noon Tuesday  | 2 PM Tuesday      | See PM for access  |
 | Product Management                        | 9 AM Saturday    | 4 PM Saturday     | 10 AM Saturday   | 12 PM Saturday    | See PM for access  |
 | Product Management/Design                 | 12:30 PM Thursday| 7:30 PM Thursday  | 1:30 PM Thursday | 3:30 PM Thursday  | [Zoom](https://us02web.zoom.us/j/82550418214?pwd=dlhoWUtNR3VpTHd3T1RNZHlHMFlRUT09)           |
