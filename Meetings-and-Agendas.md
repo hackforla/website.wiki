@@ -1,6 +1,7 @@
 ### Meeting Times 
 
 | **Typical Attendees**                     | **Agenda**  | **Meeting Times** |
+|-------------------------------------------|-------------|-------------------|
 | Research                                  | [Agenda](https://github.com/hackforla/website/issues/2498) |             |
 | Product Management/Research               | [Agenda](https://github.com/hackforla/website/issues/1797) |                  |              
 | Developers                                | [Agenda](https://github.com/hackforla/website/issues/2010) |  [Meeting Times](https://www.hackforla.org/projects/website)          |
