@@ -30,6 +30,21 @@ Dev Leads/PM | https://github.com/hackforla/website/issues/2607 | https://www.ha
 </html>
 
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Meeting | Agenda | Time
+-- | -- | --
+Developers Team Meeting | [Agenda](https://github.com/hackforla/website/issues/2010) | See [website project page](https://www.hackforla.org/projects/website)
+Developers Office Hours |   | https://www.hackforla.org/projects/website
+All Team Meeting | https://github.com/hackforla/website/issues/2027 | https://www.hackforla.org/projects/website
+Dev Leads/PM | https://github.com/hackforla/website/issues/2607 | https://www.hackforla.org/projects/website
+
+<!--EndFragment-->
+</body>
+</html>
+
 ###  All hands meetings 
 (optional if you go to another meeting Website Team Meetings such as dev, design or research),  however it's highly recommended so that you can experience a interdisciplinary team meeting.
 
