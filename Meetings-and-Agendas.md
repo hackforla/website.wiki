@@ -13,6 +13,21 @@
 | Product Management/Design                 | 12:30 PM Thursday| 7:30 PM Thursday  | 1:30 PM Thursday | 3:30 PM Thursday  | [Agenda](https://github.com/hackforla/website/issues/3040)           |
 
 
+### Meetings
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Meeting | Agenda | Time
+-- | -- | --
+Developers Team Meeting | https://github.com/hackforla/website/issues/2010 | https://www.hackforla.org/projects/website
+Developers Office Hours |   | https://www.hackforla.org/projects/website
+All Team Meeting | https://github.com/hackforla/website/issues/2027 | https://www.hackforla.org/projects/website
+Dev Leads/PM | https://github.com/hackforla/website/issues/2607 | https://www.hackforla.org/projects/website
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 ###  All hands meetings 
