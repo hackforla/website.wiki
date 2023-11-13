@@ -36,9 +36,9 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618) |  |  |
 | [DR: Add notes about naming of personal tokens to "Hack for LA's GitHub Actions" Wiki page](https://github.com/hackforla/website/issues/4790#issuecomment-1603951213) |  |  |
 | [DR: Updated Program Areas so Projects are Linked to Project Pages - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages) |  |  |
-| [GHA: Adding Missing Labels to Issues](https://github.com/hackforla/website/issues/5166#issuecomment-1774211847)| | |
-| [GHA: Ask for Preliminary Update](https://github.com/hackforla/website/issues/5166#issuecomment-1774213241) | | |
+| [GHA: Adding Missing Labels to Issues](https://github.com/hackforla/website/issues/5166#issuecomment-1802875050)| | |
+| [GHA: Ask for Preliminary Update](https://github.com/hackforla/website/issues/5166#issuecomment-1803027276) | | |
 | [HFLA GitHub Actions](https://github.com/hackforla/website/issues/5166#issuecomment-1774217611) | | |
-| [GHA: Issue Trigger](https://github.com/hackforla/website/issues/5166#issuecomment-1774219927) | | |
+| [GHA: Issue Trigger](https://github.com/hackforla/website/issues/5166#issuecomment-1804861467) | | |
 
 
