@@ -11,6 +11,7 @@
     </details>
 
     - An `On form submit` trigger runs a function which reformats a copy of the answer from the response tab onto the review tab in the spreadsheet for review
+    - A new issue is created to let the product know that there is a wins submission review (this process needs to be updated on this page, with whatever links appropriate to how it is accomplished)
     - Submission is reviewed by product (in the spreadsheet)
     <details>
     <summary>Screenshot of user response in review sheet</summary>
