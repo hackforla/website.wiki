@@ -12,7 +12,6 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
 - [Sarah Sanger - Slack DM](https://hackforla.slack.com/app_redirect?channel=U02M686LYET)
 - [Will Gillis - Slack DM](https://hackforla.slack.com/app_redirect?channel=U043LGHSZFT)
-- [Danny Do - Slack DM](https://hackforla.slack.com/app_redirect?channel=U048G8S2YAK)
 - [Christina Or - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04J1GBA6QP) 
 - [Drake Nguyen - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04TSESVB4J)
 - [Adrian Ang - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0596J2AZEE)
