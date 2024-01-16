@@ -40,6 +40,8 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [GHA: Ask for Preliminary Update](https://github.com/hackforla/website/issues/5166#issuecomment-1803027276) | | |
 | [HFLA GitHub Actions](https://github.com/hackforla/website/issues/5166#issuecomment-1774217611) | | |
 | [GHA: Issue Trigger](https://github.com/hackforla/website/issues/5166#issuecomment-1804861467) | | |
-| [DR: Adding the "primary" and "secondary" labels to the header and footer navigation menus](https://github.com/hackforla/website/issues/4368#issuecomment-1760832253) |||
+| [HFLA: Accidentally creates an issue from a checkbox](https://github.com/hackforla/website/issues/5678#issuecomment-1882331309) | | |
+| [DR: Adding the "primary" and "secondary" labels to the header and footer navigation menus]
+(https://github.com/hackforla/website/issues/4368#issuecomment-1760832253) |||
 
 
