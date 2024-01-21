@@ -42,5 +42,5 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [GHA: Issue Trigger](https://github.com/hackforla/website/issues/5166#issuecomment-1804861467) | | |
 | [DR: Adding the "primary" and "secondary" labels to the header and footer navigation menus](https://github.com/hackforla/website/issues/4368#issuecomment-1760832253) |||
 | [HFLA: Accidentally creates an issue from a checkbox](https://github.com/hackforla/website/issues/5678#issuecomment-1882331309) | | |
-| [HFLA: project.md file template](https://github.com/hackforla/website/issues/5743#issuecomment-1902738428) | | |
+| [project.md file template](https://github.com/hackforla/website/issues/5743#issuecomment-1902738428) | |Revised to add instructions above `title:` [Link to old Wiki page](https://github.com/hackforla/website/wiki/project.md-file-template)|
 
