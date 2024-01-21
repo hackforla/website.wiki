@@ -7,7 +7,7 @@ Entries are placed in the _projects/ folder. Jekyll pulls them into the cards on
 # To find it, go to https://api.github.com/repos/<organizations>/<repository-name>
 # For example, https://api.github.com/repos/hackforla/website
 identification: ''
-# 'title:' must match the project name in VRMS
+# 'title' must match the project name in VRMS
 title:
 description:
 # card image should be 600px wide x 400px high
