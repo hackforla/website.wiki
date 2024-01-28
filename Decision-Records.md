@@ -14,7 +14,7 @@ It is important for our team to keep track of Decisions we have made and the det
 * ⛔ [DR: Implement a logging system for all HfLA GitHub actions](https://github.com/hackforla/website/wiki/DR:-Implement-a-logging-system-for-all-HfLA-GitHub-actions)
 * ⛔ [DR: Maintaining the Design System webpages](https://github.com/hackforla/website/wiki/DR:-Maintaining-the-Design-System-webpages)
 * ⛔ [DR: Sanitize project markdown to prevent Liquid Injection attacks](https://github.com/hackforla/website/wiki/DR:-Sanitize-project-markdown-to-prevent-Liquid-Injection-attacks)
-* ⛔[DR: Squashing PR GitHub Actions bug, not adding labels or instructions](https://github.com/hackforla/website/wiki/DR:-Squashing-PR-GitHub-Actions-bug,-not-adding-labels-or-instructions)
+* ⛔ [DR: Squashing PR GitHub Actions bug, not adding labels or instructions](https://github.com/hackforla/website/wiki/DR:-Squashing-PR-GitHub-Actions-bug,-not-adding-labels-or-instructions)
 * ✅ [DR: Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Toolkit's-page-hidden-button)
 * ✅ [DR: Updated Program Areas so Projects are Linked to Project Pages](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages)
 * ⛔ [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown)
