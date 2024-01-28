@@ -8,7 +8,7 @@ It is important for our team to keep track of Decisions we have made and the det
 
 ### All the decision records
 * ⛔ [DR: Capitalization of menu items in nav bar and header](https://github.com/hackforla/website/wiki/DR:-Capitalization-of-menu-items-in-nav-bar-and-header)
-* 👯[DR: Create a Decision Record for the Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Create-a-Decision-Record-for-the-Toolkit's-page-hidden-button)
+* 👯 [DR: Create a Decision Record for the Toolkit's page hidden button](https://github.com/hackforla/website/wiki/DR:-Create-a-Decision-Record-for-the-Toolkit's-page-hidden-button)
 * ⛔ [DR: Getting project updates from PM](https://github.com/hackforla/website/wiki/DR:-Getting-project-updates-from-PM)
 * ✅ [DR: How to pass off an issue that needs follow up by a lead](https://github.com/hackforla/website/wiki/DR:-How-to-pass-off-an-issue-that-needs-follow-up-by-a-lead)
 * ⛔ [DR: Implement a logging system for all HfLA GitHub actions](https://github.com/hackforla/website/wiki/DR:-Implement-a-logging-system-for-all-HfLA-GitHub-actions)
