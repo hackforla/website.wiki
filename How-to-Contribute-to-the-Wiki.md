@@ -44,4 +44,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [HFLA: Accidentally creates an issue from a checkbox](https://github.com/hackforla/website/issues/5678#issuecomment-1882331309) | | |
 | [project.md file template](https://github.com/hackforla/website/issues/5743#issuecomment-1902738428) | |Revised to add instructions above `title:` [Link to old Wiki page](https://github.com/hackforla/website/wiki/project.md-file-template)|
 |[Credits page details](https://github.com/hackforla/website/issues/5895#issuecomment-1920464876)||Revised to add instructions on how to write credits for composite images |
-
+|[DR: img tag](https://github.com/hackforla/website/issues/4363#issuecomment-1925799436) with additional edits||Pending: Permalinks need to be changed to code blocks in website-wiki|
