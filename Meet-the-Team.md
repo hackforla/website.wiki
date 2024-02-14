@@ -15,6 +15,7 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Christina Or - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04J1GBA6QP) 
 - [Drake Nguyen - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04TSESVB4J)
 - [Adrian Ang - Slack DM](https://hackforla.slack.com/app_redirect?channel=U0596J2AZEE)
-- [Richard Kwang - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04U531MS5P)
+- [Nikileshwari Prasadh - Slack DM](https://hackforla.slack.com/app_redirect?channel=U04MJA414LU)
 - [Ren Demeis-Ortiz - Slack DM](https://hackforla.slack.com/app_redirect?channel=U059K7A1VFB)
 - [J Pham - Slack DM](https://hackforla.slack.com/app_redirect?channel=U064FRUF893)
+- [Nayan Bhatt - Slack DM](https://hackforla.slack.com/app_redirect?channel=U05TZLLJAUV)
