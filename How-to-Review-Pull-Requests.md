@@ -484,7 +484,7 @@ This will help to reduce the likelihood of unwanted commits appearing in the fut
 <summary>3. Are there any limits to what pull requests I can review? </summary>
 <br>
 
->Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests. Pull requests are usually done between issues, so it is better to let someone who had just finished an issue do a review as a break between issues. Other than that, we recommend reviewing pull requests that comes from <code>Good: First Issue</code> to start, before moving into <code>Good: Second Issue</code>, <code>Size: Small</code> or <code>Size: Medium</code> issues, and finally, <code>Size: Large</code> issues.
+>Yes, we do have recommended guidelines for contributors when choosing which request to review. First, we recommend reviewing older rather than younger pull requests.  Other than that, we recommend reviewing pull requests that come from <code>good first issue</code> issues to start, before moving into <code>Complexity: Small</code>, then <code>Complexity: Medium</code> issues, and finally, <code>Complexity: Large</code> issues. 
 
 <br>
 </details>
