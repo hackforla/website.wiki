@@ -14,8 +14,12 @@
 -
 ### Supporting Files/Folders
 -
+### Labels
+-
+### Test Procedure
 ---
 Back to [HfLA GitHub Actions](HfLA-GitHub-Actions)
+
 ```
 
 ### Hack for LA's GHAs
