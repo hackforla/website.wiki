@@ -43,9 +43,7 @@ Current estimate is 5 hours
    1. Issues with Issues Numbers as their dependencies (10 issues per min)
    1. Issues that need review to see if they need other issues made or judgement calls on if the criteria have been met (3-5 per issue)
 1. Check to see if there are any overlap between technology and languages https://www.hackforla.org/projects-check/ (5 min)
-    - E.g., currently 12 projects are using dockerfile, but only 6 have docker listed under technologies. One of the projects has docker listed on technologies but because they don't have a docker file, it does not show up on the docker file results
-https://www.hackforla.org/projects-check/?languages=Dockerfile
-https://www.hackforla.org/projects-check/?technologies=Docker
+
 
 
 
