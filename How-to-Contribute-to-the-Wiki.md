@@ -47,3 +47,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 |[DR: img tag](https://github.com/hackforla/website/issues/4363#issuecomment-1925799436) with additional edits||Pending: Permalinks need to be changed to code blocks in website-wiki|
 [Feasibility and DR: use of CodeQL for VS Code](https://github.com/hackforla/website/issues/5180#issuecomment-1963260375)
 | [GHA: add update label weekly](https://github.com/hackforla/website/issues/4856#issuecomment-1974826346) | | |
+| [WINS Apps Script Development Guide](https://github.com/hackforla/website/issues/4134#issuecomment-1741851926)  | | |
