@@ -49,4 +49,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [GHA: add update label weekly](https://github.com/hackforla/website/issues/4856#issuecomment-1974826346) | | |
 | [WINS Apps Script Development Guide](https://github.com/hackforla/website/issues/4134#issuecomment-1741851926)  | | This doc includes a link to [Testing Wins in a test repository](https://github.com/hackforla/website/issues/5746#issuecomment-1846549069)|
 | [HfLA GitHub Actions](https://github.com/hackforla/website/issues/4856#issuecomment-1986419244)
-|[how to remove unwanted files during the Pull Request process](https://github.com/hackforla/website/issues/5885)||||
+|[How to remove unwanted files during the Pull Request process](https://github.com/hackforla/website/issues/5885)||||
