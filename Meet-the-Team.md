@@ -16,4 +16,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Ren Demeis-Ortiz - Slack DM](https://hackforla.slack.com/app_redirect?channel=U059K7A1VFB)
 - [J Pham - Slack DM](https://hackforla.slack.com/app_redirect?channel=U064FRUF893)
 - [Nayan Bhatt - Slack DM](https://hackforla.slack.com/app_redirect?channel=U05TZLLJAUV)
-- [Gayle Martin - Slack DM](https://hackforla.slack.com/app_redirect?channel=U06HC3A0DM0)
+- [Gayle Martin - Slack DM](https://hackforla.slack.com/team/U06HC3A0DM0)
