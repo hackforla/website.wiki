@@ -50,4 +50,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [HfLA GitHub Actions](https://github.com/hackforla/website/issues/4856#issuecomment-1986419244)
 |[How to remove unwanted files during the Pull Request process](https://github.com/hackforla/website/issues/5885)|||
 [How to manage spell check warnings](https://github.com/hackforla/website/issues/6519#issuecomment-2021279777) ||||
-| [DR: The "Hack for LA's GitHub Actions" Wiki guide needs additional explanation #6537](https://github.com/hackforla/website/issues/6537) |  | Updates an existing [issue (4790)](https://github.com/hackforla/website/issues/4790) in the queue for updating this Wiki page |
+| [DR: The "Hack for LA's GitHub Actions" Wiki guide needs additional explanation #6537](https://github.com/hackforla/website/issues/6537#issuecomment-2041147335) |  | Updates an existing [issue (4790)](https://github.com/hackforla/website/issues/4790) in the queue for updating this Wiki page |
