@@ -34,7 +34,6 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737) |  |  |
 | [DR: Create a wiki for milestone information](https://github.com/hackforla/website/issues/2316#issuecomment-1546946975) |  |  |
 | [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618) |  |  |
-| [DR: Add notes about naming of personal tokens to "Hack for LA's GitHub Actions" Wiki page](https://github.com/hackforla/website/issues/4790#issuecomment-1603951213) |  |  |
 | [DR: Updated Program Areas so Projects are Linked to Project Pages - revised to remove "good second issue"](https://github.com/hackforla/website/wiki/DR:-Updated-Program-Areas-so-Projects-are-Linked-to-Project-Pages) |  |  |
 | [GHA: Adding Missing Labels to Issues](https://github.com/hackforla/website/issues/5166#issuecomment-1802875050)| | |
 | [GHA: Ask for Preliminary Update](https://github.com/hackforla/website/issues/5166#issuecomment-1803027276) | | |
@@ -51,3 +50,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [HfLA GitHub Actions](https://github.com/hackforla/website/issues/4856#issuecomment-1986419244)
 |[How to remove unwanted files during the Pull Request process](https://github.com/hackforla/website/issues/5885)|||
 [How to manage spell check warnings](https://github.com/hackforla/website/issues/6519#issuecomment-2021279777) ||||
+| [DR: The "Hack for LA's GitHub Actions" Wiki guide needs additional explanation #6537](https://github.com/hackforla/website/issues/6537) |  | Updates an existing [issue (4790)](https://github.com/hackforla/website/issues/4790) in the queue for updating this Wiki page |
