@@ -53,3 +53,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [DR: The "Hack for LA's GitHub Actions" Wiki guide needs additional explanation #6537](https://github.com/hackforla/website/issues/6537#issuecomment-2041147335) |  | Updates an existing [issue (4790)](https://github.com/hackforla/website/issues/4790) in the queue for updating this Wiki page |
 | [How to resolve CodeQL alerts](https://github.com/hackforla/website/issues/6463#issuecomment-2002573270)|||
 | [Create wiki page providing guidance how to test the WINS page](https://github.com/hackforla/website/issues/6680#issuecomment-2072920611) | | |
+|[How to make SVGs and other images WCAG compliant](https://github.com/hackforla/website/issues/6653#issuecomment-2086713272)|||
