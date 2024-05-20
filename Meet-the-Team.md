@@ -17,3 +17,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [J Pham - Slack DM](https://hackforla.slack.com/team/U064FRUF893)
 - [Nayan Bhatt - Slack DM](https://hackforla.slack.com/team/U05TZLLJAUV)
 - [Gayle Martin - Slack DM](https://hackforla.slack.com/team/U06HC3A0DM0)
+- [Mario Antonini - Slack DM](https://hackforla.slack.com/team/U06MTPZ67V3)
