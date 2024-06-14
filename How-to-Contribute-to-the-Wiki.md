@@ -57,3 +57,5 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [GHA: "Schedule Monthly" and<br>"WR Schedule Monthly" workflow](https://github.com/hackforla/website/issues/6399#issuecomment-2118484360) | | Information regarding the "Schedule Monthly" and "WR Schedule Monthly" workflows |
 | [GHA: github data](https://github.com/hackforla/website/issues/6643#issuecomment-2132043028) | |Revised the GHA wiki page `github-data` and added two new sections|
 | [GHA: "Update Label Directory" workflow](https://github.com/hackforla/website/issues/6968#issuecomment-2153437947) | | Information regarding the "Update Label Directory" workflow |
+| [How to Customize the Fill Color of an SVG Icon](https://github.com/hackforla/website/issues/6654#issuecomment-2109089325) | 
+
