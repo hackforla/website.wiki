@@ -239,7 +239,7 @@ If neither of the two criteria are met, then the collaborator might have made a 
 
 Every pull request comes with a post by the collaborator. Usually, a post contains: 1) a linked issue, 2) comments on the changes, and 3) screenshots of the changes. For this step, we will focus on the **linked issue**.
 
-When a collaborator make changes, they implement them based on issues with the website. These issues are outlined in a separate post called a **linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
+When a collaborator makes changes, they implement them based on issues with the website. These issues are outlined in a separate post called a **linked issue**. Therefore, the linked issue provides important context that frames the collaborator's changes. Without it, there would be no way to tell whether changes are *applicable*!
 
 Linked issues are usually in a *Word* #*number* (or in regex: [A-Za-z]* #\d*) format. They always link to a different post. Here are some, but not all, examples of a properly-formatted linked issue: Fixes [#940][github_issue_940], Fixed [#1151][github_issue_1151], Resolves [#1326][github_issue_1326], Closes [#1444][github_issue_1444].
 
