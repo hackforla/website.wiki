@@ -390,7 +390,7 @@ If something about the code is off, leave an inline comment and **request change
 
 ## Step 5: Check for anything else.
 
-After viewing the changes in your browser and in the source code, the changes might still appear inadequate, erroneous, or incomplete. For example, the changes might have created an entirely new, unforeseen issue. Or there might have been a mistake in the original issue's wording which the collaborator did not caught. In such cases, leave a comment to discuss with the creator of the issue about your concerns. In some cases, you might also want the creator of the issue to review the pull request with you. Open the image below to see how to add them as a reviewer. 
+After viewing the changes in your browser and in the source code, the changes might still appear inadequate, erroneous, or incomplete. For example, the changes might have created an entirely new, unforeseen issue. Or there might have been a mistake in the original issue's wording which the collaborator did not catch. In such cases, leave a comment to discuss your concerns with the creator of the issue. In some cases, you might also want the creator of the issue to review the pull request with you. Open the image below to see how to add them as a reviewer. 
 
 <details>
 <summary>Manually adding another reviewer</summary>
