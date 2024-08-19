@@ -266,7 +266,7 @@ As an aside, we also ask that collaborators include before and after screenshots
 
 Before a reviewer can understand the collaborator's changes, they must first have an firm grasp on the **linked issue**. Visit the linked issue. Read the post and the comments below, visit all relevant links, and click on any dropdowns. Approach the issue with the goal of understanding the issue, so that, later, you may accurately assess the collaborator's changes.
 
-A good way to test your understanding is to restate or summarize the issue in your own words (or to your [rubber duck][wikipedia_rubberduck_debug], if desired). This helps in finding gaps to your knowledge and prevents you from blindly reviewing changes you might not firmly understanding.
+A good way to test your understanding is to restate or summarize the issue in your own words (or to your [rubber duck][wikipedia_rubberduck_debug], if desired). This helps you find gaps in your knowledge and prevents you from blindly reviewing changes you might not firmly understand.
 
 If after reading the linked issue, you find yourself confused, do not panic! This can arise from unclear wording, or unfamiliar jargon. At this point you have several options:
 
