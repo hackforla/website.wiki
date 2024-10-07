@@ -22,4 +22,5 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 - [Squashing PR GitHub Actions bug, not adding labels or instructions](https://github.com/hackforla/website/wiki/DR:-Squashing-PR-GitHub-Actions-bug,-not-adding-labels-or-instructions)
 - [Investigate use of GitHub Bundler for testing HfLA website locally without Docker](https://github.com/hackforla/website/issues/4409#issuecomment-1570590607)
 - [Wins form entry edit feature](https://github.com/hackforla/website/issues/3223#issuecomment-1659885762)
+- [Unintended GitHub Pages Deployment on Forked Repositories](https://github.com/hackforla/website/issues/6689#issuecomment-2397187690)
 ---
