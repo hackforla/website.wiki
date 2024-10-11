@@ -25,3 +25,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618)
 - [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737)
 - [DR: Adding emojis to labels, updating Github Actions](https://github.com/hackforla/website/issues/4050#issuecomment-1646282976)
+- [DR: Best practices for maintaining GitHub secrets](https://github.com/hackforla/website/issues/3290#issuecomment-2400247250)
