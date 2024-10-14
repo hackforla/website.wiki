@@ -59,3 +59,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [GHA: "Update Label Directory" workflow](https://github.com/hackforla/website/issues/6968#issuecomment-2153437947) | | Information regarding the "Update Label Directory" workflow |
 | [How to Customize the Fill Color of an SVG Icon](https://github.com/hackforla/website/issues/6654#issuecomment-2109089325) | 
 |[Maintaining GitHub secrets](https://github.com/hackforla/website/issues/3290#issuecomment-2372033439)| | Would likely fit best on the [GitHub Actions page](https://hackforla.github.io/website-wiki/roles/dev/github-actions/) |
+| [DR: Preventing Unintended GitHub Pages Deployment on Forked Repositories](https://github.com/hackforla/website/issues/6689#issuecomment-2397187690) | | |
