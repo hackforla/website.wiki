@@ -22,7 +22,7 @@ This guide describes how to set up a local branch while working off of a feature
 - Update the branch with the latest changes using the following command
     ```bash
     # example: git pull upstream wins-feature-1
-    git pull {NAME OF REMOTE} {FEATURE BRANCH NAME}
+    git pull upstream {FEATURE BRANCH NAME}
     ```
 ### Step 3: Create a pull request
 - Stage and commit your changes
