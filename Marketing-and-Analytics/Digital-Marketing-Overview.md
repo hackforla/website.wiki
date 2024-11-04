@@ -1,5 +1,5 @@
-### Get Acquainted with [Google Analytics](https://analytics.google.com/analytics/academy/course/6)
-
+### Get Acquainted with Google Analytics]
+[GA4] Enroll in Analytics Academy courses on Skillshop](https://analytics.google.com/analytics/academy/course/6)
 ***
 **A digital marketer must answer 3 questions:**  
 
