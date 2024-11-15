@@ -14,3 +14,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Ren Demeis-Ortiz - Slack DM](https://hackforla.slack.com/team/U059K7A1VFB)
 - [J Pham - Slack DM](https://hackforla.slack.com/team/U064FRUF893)
 - [Danielle Hanson Aras - Slack DM](https://hackforla.slack.com/team/U076DT96PUJ)
+- [Daniel Franco - Slack DM](https://hackforla.slack.com/team/U076AV5ALPP)
