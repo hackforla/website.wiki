@@ -61,3 +61,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 |[Maintaining GitHub secrets](https://github.com/hackforla/website/issues/3290#issuecomment-2372033439)| | Would likely fit best on the [GitHub Actions page](https://hackforla.github.io/website-wiki/roles/dev/github-actions/) |
 | [DR: Preventing Unintended GitHub Pages Deployment on Forked Repositories](https://github.com/hackforla/website/issues/6689#issuecomment-2397187690) | | |
 | [How to work off of a feature branch](https://github.com/hackforla/website/wiki/How-to-work-off-of-a-feature-branch) | | In "Step 2: Update your branch with upstream changes", change `git pull {NAME OF REMOTE} {FEATURE BRANCH NAME}` to `git pull upstream {FEATURE BRANCH NAME}` in order to clarify the instructions. |
+| [Projects-Check Page Wiki](https://github.com/hackforla/website/issues/3487#issuecomment-2499663602) | | Instructions for how to use the Projects-Check Page |
