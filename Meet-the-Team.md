@@ -6,7 +6,6 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 
 
 **_Tech Co-Leads_**
-- [Roslyn Wythe - Slack DM](https://hackforla.slack.com/app_redirect?channel=U046PD8UT55)
 - [Will Gillis - Slack DM](https://hackforla.slack.com/team/U043LGHSZFT)
 
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
