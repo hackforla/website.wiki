@@ -7,11 +7,12 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 
 **_Tech Co-Leads_**
 - [Will Gillis - Slack DM](https://hackforla.slack.com/team/U043LGHSZFT)
+- [Danielle Hanson Aras - Slack DM](https://hackforla.slack.com/team/U076DT96PUJ)
 
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
 - [Ren Demeis-Ortiz - Slack DM](https://hackforla.slack.com/team/U059K7A1VFB)
 - [J Pham - Slack DM](https://hackforla.slack.com/team/U064FRUF893)
-- [Danielle Hanson Aras - Slack DM](https://hackforla.slack.com/team/U076DT96PUJ)
 - [Daniel Franco - Slack DM](https://hackforla.slack.com/team/U076AV5ALPP)
 - [Siyun Feng - Slack DM](https://hackforla.slack.com/team/U07QWL2A5BN)
 - [Kristen Cardon - Slack DM](https://hackforla.slack.com/team/U07HCNXLCKH)
+- [Mugdh Chauhan - Slack DM](https://hackforla.slack.com/team/U08041Y2E72)
