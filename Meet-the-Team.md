@@ -14,5 +14,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [J Pham - Slack DM](https://hackforla.slack.com/team/U064FRUF893)
 - [Daniel Franco - Slack DM](https://hackforla.slack.com/team/U076AV5ALPP)
 - [Siyun Feng - Slack DM](https://hackforla.slack.com/team/U07QWL2A5BN)
-- [Kristen Cardon - Slack DM](https://hackforla.slack.com/team/U07HCNXLCKH)
 - [Mugdh Chauhan - Slack DM](https://hackforla.slack.com/team/U08041Y2E72)
