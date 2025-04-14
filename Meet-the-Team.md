@@ -15,3 +15,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Daniel Franco - Slack DM](https://hackforla.slack.com/team/U076AV5ALPP)
 - [Siyun Feng - Slack DM](https://hackforla.slack.com/team/U07QWL2A5BN)
 - [Mugdh Chauhan - Slack DM](https://hackforla.slack.com/team/U08041Y2E72)
+- [Santiago Vidal - Slack DM](https://hackforla.slack.com/team/U06MQ37T90E)
