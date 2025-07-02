@@ -12,6 +12,5 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
 - [Ren Demeis-Ortiz - Slack DM](https://hackforla.slack.com/team/U059K7A1VFB)
 - [J Pham - Slack DM](https://hackforla.slack.com/team/U064FRUF893)
-- [Siyun Feng - Slack DM](https://hackforla.slack.com/team/U07QWL2A5BN)
 - [Mugdh Chauhan - Slack DM](https://hackforla.slack.com/team/U08041Y2E72)
 - [Santiago Vidal - Slack DM](https://hackforla.slack.com/team/U06MQ37T90E)
