@@ -1,3 +1,7 @@
+# NOTE: This wiki file is OUTDATED- do not use
+### There is an updated version of this file at [Update GitHub Data (updated)](https://github.com/hackforla/website/issues/6643#issuecomment-2132043028)  
+---
+
 ## Summary
 [get-project-data.js](https://github.com/hackforla/website/blob/gh-pages/github-actions/trigger-schedule/github-data/get-project-data.js) appends new project data to [github-data.json](https://github.com/hackforla/website/blob/gh-pages/_data/external/github-data.json) and commits that to the repository
 ### Scheduled
