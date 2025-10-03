@@ -1,3 +1,7 @@
+# NOTE: This wiki file is OUTDATED- do not use
+### There is an updated version of this file at [GHA: Issue Trigger (updated)](https://github.com/hackforla/website/issues/5166#issuecomment-1804861467)
+---
+
 ## Summary
 - Check if an issue has the three required labels. If not, add the 'missing' labels and post a comment about adding missing labels. If the issue has all, post a comment that congratulates and gives more details about the project board
 ### Scheduled
