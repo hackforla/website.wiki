@@ -1,5 +1,6 @@
-[Revised HfLA GitHub Actions](https://github.com/hackforla/website/issues/4856#issuecomment-1986419244)
-
+# NOTE: This file is OUTDATED- do not use
+### There is an updated version of this file at [HfLA GitHub Actions (updated)](https://github.com/hackforla/website/issues/4856#issuecomment-1986419244)
+---
 #### Workflows are yaml files
 #### Supporting files can be
 * js
