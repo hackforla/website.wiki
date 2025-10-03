@@ -1,5 +1,5 @@
 <!-- Reference Links ToC -->
-# NOTE: This file is OUTDATED- do not use
+# NOTE: This wiki file is OUTDATED- do not use
 ### There is an updated version of this file at [Hack for LA's GitHub Actions (updated)](https://github.com/hackforla/website/issues/6537#issuecomment-2041147335)  
 ---
 
