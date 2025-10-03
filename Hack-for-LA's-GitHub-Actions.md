@@ -1,7 +1,7 @@
 <!-- Reference Links ToC -->
 # NOTE: This file is OUTDATED- do not use
-## There is an updated version of this file at [Hack for LA's GitHub Actions (updated)](https://github.com/hackforla/website/issues/6537#issuecomment-2041147335)  
-
+### There is an updated version of this file at [Hack for LA's GitHub Actions (updated)](https://github.com/hackforla/website/issues/6537#issuecomment-2041147335)  
+---
 
 
 [#intro]: https://github.com/hackforla/website/wiki/Hack-for-LA's-GitHub-Actions#introduction
