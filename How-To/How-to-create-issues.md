@@ -240,9 +240,9 @@ Issues with a dependency typically goes into the "Ice Box" column rather than "N
 [Return to top][#toc]
 
 
-## Step 9: Add `ready for [ROLE] lead` label (no dependency)
+## Step 9: Add `ready for...` label (no dependency)
 
-If the issue does not have a dependency, make sure to put a `ready for [ROLE] lead`, where [ROLE] is dev, design, research, etc. For example, if you are writing an issue for developers, put a `ready for dev lead` label, so that a dev lead can review the issue.
+If the issue does not have a dependency and it has a `role: front end` and/or `role: back end/devOps`, add a `ready for merge team` label. For all other issues, make sure to put a `ready for [ROLE] lead`, where [ROLE] is dev, design, research, etc. For example, if you are writing an issue for designers, put a `ready for design lead` label, so that a design lead can review the issue.
 
 This also applies to leads writing issues for other teams. For example, if you are a dev lead writing an issue for design, please add the `ready for design lead` label.
 
