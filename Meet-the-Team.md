@@ -16,3 +16,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Darshin Van Parijs - Slack DM](https://hackforla.slack.com/team/U08CGHWKC1W)
 - [Xavier Neal-Carson - Slack DM](https://hackforla.slack.com/team/U08GNFS09SL)
 - [Kerstin Carson - Slack DM](https://hackforla.slack.com/team/U08G2GETURJ)
+- [Ryan Keller - Slack DM](https://hackforla.slack.com/team/U08SCL4KK3N)
