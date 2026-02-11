@@ -64,3 +64,4 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [Projects-Check Page Wiki](https://github.com/hackforla/website/issues/3487#issuecomment-2499663602) | | Instructions for how to use the Projects-Check Page |
 | [How to cancel Zoom meetings](https://github.com/hackforla/website/issues/7690#issuecomment-2638286570)| | Instructions for how to cancel meetings from the Zoom management portal |
 | [How to create issues](https://github.com/hackforla/website/wiki/How-to-create-issues) | | Update step 9 per [revision changes here](https://github.com/hackforla/website/wiki/How-to-create-issues/_compare/d9c674497c8ee8daaff5cf8a0f357d2e8ca1de66...b43822be70550ab2468dfff71540528c0f7def28)
+| [How to verify that CodeQL Alerts are resolved](https://github.com/hackforla/website/issues/8351#issuecomment-3886770081) | | Instructions for verifying that code changes have addressed CodeQL Alerts |
