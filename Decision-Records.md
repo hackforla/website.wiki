@@ -23,6 +23,6 @@ It is important for our team to keep track of Decisions we have made and the det
 * ✅ [DR: Use of CLASP in Google Apps Script Development](https://github.com/hackforla/website/wiki/DR:-Use-of-CLASP-in-Google-Apps-Script-Development)
 * ✅ [DR: Card with the Letter on About page has square edges](https://github.com/hackforla/website/issues/4426#issuecomment-1575364618)
 * ✅ [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737)
-
+* ✅ [DR: Add Docker to Technologies and Ignore Dockerfile as a Language](https://github.com/hackforla/website/wiki/DR:-Add-Docker-to-Technologies-and-Ignore-Dockerfile-as-a-Language)
 
 
