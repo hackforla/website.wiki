@@ -7,7 +7,7 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 Adding Docker to the technologies of the projects with Dockerfile as a language and ignoring the Dockerfile language so that the projects are displayed accurately.
 
 #### Potential Solution
-Identify the projects with Dockerfile as a language, ask them if they are using Docker, add Docker as a technology, and edit the current projects filter to ignore the Dockerfile language. 
+Identify the projects with Dockerfile as a language, ask them if they are using Docker, add Docker as a technology if it is being used, and edit the current projects filter to ignore the Dockerfile language. 
 
 #### Feasibility Determination
 It was decided that we would add Docker to the technologies of the projects with Dockerfile as a language and ignore the Dockerfile language. More details can be found in https://github.com/hackforla/website/issues/8485#issuecomment-4196012646
