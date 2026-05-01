@@ -26,3 +26,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - [DR: VS Code Spell Checker Extension](https://github.com/hackforla/website/issues/4471#issuecomment-1585074737)
 - [DR: Adding emojis to labels, updating Github Actions](https://github.com/hackforla/website/issues/4050#issuecomment-1646282976)
 - [DR: Best practices for maintaining GitHub secrets](https://github.com/hackforla/website/issues/3290#issuecomment-2400247250)
+- [DR: Add Docker to Technologies and Ignore Dockerfile as a Language](https://github.com/hackforla/website/wiki/DR:-Add-Docker-to-Technologies-and-Ignore-Dockerfile-as-a-Language)
