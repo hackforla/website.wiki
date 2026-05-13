@@ -15,5 +15,6 @@ It was decided that we would add Docker to the technologies of the projects with
 Summary of reason for adding Docker and ignoring Dockerfile:
 - A project may use Docker without using Dockerfile
 - GitHub is only recognizing files specifically named "Dockerfile" as the Dockerfile language
-- There shouldn't be a need for a Dockerfile if a project does not use Docker
+- Some projects have an old Dockerfile even when they no longer use Docker
 - All current projects with a Dockerfile also mention Docker in their documentation
+- Visitors to the site that want to be on or not be on a project that uses Docker will be able to sort the projects
