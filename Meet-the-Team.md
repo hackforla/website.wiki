@@ -10,9 +10,6 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Danielle Hanson Aras - Slack DM](https://hackforla.slack.com/team/U076DT96PUJ)
 
 **_Merge Team_** [GitHub Merge Team](https://github.com/orgs/hackforla/teams/website-merge/members)
-- [Santiago Vidal - Slack DM](https://hackforla.slack.com/team/U06MQ37T90E)
 - [Donovan Vernon - Slack DM](https://hackforla.slack.com/team/U081EQ0JZJS)
-- [Darshin Van Parijs - Slack DM](https://hackforla.slack.com/team/U08CGHWKC1W)
-- [Xavier Neal-Carson - Slack DM](https://hackforla.slack.com/team/U08GNFS09SL)
-- [Kerstin Carson - Slack DM](https://hackforla.slack.com/team/U08G2GETURJ)
-- [Ryan Keller - Slack DM](https://hackforla.slack.com/team/U08SCL4KK3N)
+- [Jose Santiago - Slack DM](https://hackforla.slack.com/team/U091RQ37UBC)
+- [Maleah Castillo Smith - Slack DM](https://hackforla.slack.com/team/U0AUK3E8K6Y)
