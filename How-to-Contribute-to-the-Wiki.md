@@ -22,8 +22,7 @@ We are currently in the process of moving the old wiki to the new [website-wiki 
 | [Web Developer](https://github.com/hackforla/website/wiki/Web-Developer) |  | Revised to remove "good second issue" |
 | [Being a Part of the Hack for LA Dev Team](https://github.com/hackforla/website/wiki/Being-a-Part-of-the-Hack-For-LA--Dev-Team/1cc460cf1721b9e509bbe0eed2dcd1183ba5a7fe) |  | Revised to remove "good second issue" |
 | [How to read and interpret labels](https://github.com/hackforla/website/wiki/How-to-read-and-interpret-labels/254018a594ccfabd188a99a398cc38e4fade098a) |  | Revised to remove "good second issue" |
-| [How to review Pull Requests](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests) |  | Revised to remove "good second issue" 
-[Improve testing instructions #8552](https://github.com/hackforla/website/issues/8552#issuecomment-5482598010) |
+| [How to review Pull Requests](https://github.com/hackforla/website/wiki/How-to-Review-Pull-Requests) |  | Revised to remove "good second issue" [Improve testing instructions #8552](https://github.com/hackforla/website/issues/8552#issuecomment-5482598010) |
 | [HFLA Google Apps Script Development/Review Process](https://github.com/hackforla/website/issues/4134) |  |  |
 | [DR: img tag](https://github.com/hackforla/website/issues/4363#issuecomment-1493176038) | [Standardize HTML img tag](https://hackforla.github.io/website-wiki/decision-records/adopted/standardize-html-img-tag/)  | [PR](https://github.com/hackforla/website-wiki/pull/8) |
 | [DR: Updating Hack for LA Website’s Device Width Breakpoints to Account for Fractional Widths](https://github.com/hackforla/website/issues/3975#issuecomment-1502671608) |  |  |
