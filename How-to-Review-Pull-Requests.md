@@ -327,7 +327,7 @@ git pull https://github.com/[nameOfCollaborator]/website.git [nameOfFromBranch]
 
 </details>
 
-Once the branch is installed, run the website and [view it in the browser][localhost_4000]. You will also want to open [our website][hackforla_homepage] in a new tab. Locate the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
+Once the branch is installed, run a local copy of the updated site [using Docker](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md#16-dev-setup-6-build-and-serve-the-website-locally), and open [the current live site](https://www.hackforla.org/) in a new tab. Locate the collaborator's changes on both sites and consider whether these changes address the issue. Some important questions to ask are:
 
 1. Are the changes applicable to the issue?
 2. Are there changes beyond those applicable to the issue?
