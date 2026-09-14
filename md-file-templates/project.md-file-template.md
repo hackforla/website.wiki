@@ -87,6 +87,7 @@ problem:
 solution:
 # The impact of this project 
 impact: 
+
 sdgs:
     # The Sustainable Development Goal (SDG) this project falls under (e.g. 9)
   - goal-number: 
