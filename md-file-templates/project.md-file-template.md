@@ -90,9 +90,13 @@ impact:
 
 sdgs:
     # The Sustainable Development Goal (SDG) this project falls under (e.g. 9)
-  - goal-number: 
+  - goal-number: 1
     # The Sustainable Development Goal (SDG) target (e.g. b)
     target:
+      - 2
+      - 5.3
+      - a
+      - b.1
   - goal-number:
     target:
   - goal-number:
