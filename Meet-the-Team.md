@@ -13,4 +13,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Donovan Vernon - Slack DM](https://hackforla.slack.com/team/U081EQ0JZJS)
 - [Jose Santiago - Slack DM](https://hackforla.slack.c[om/team/U091RQ37UBC)
 - [Maleah Castillo Smith - Slack DM](https://hackforla.slack.com/team/U0AUK3E8K6Y)
-- [Sushma Ramachandra Hegde - Slack DM](https://hackforla.slack.com/team/)U0AUC3E1D2R)
+- [Sushma Ramachandra Hegde - Slack DM](https://hackforla.slack.com/team/U0AUC3E1D2R)
