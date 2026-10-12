@@ -80,7 +80,7 @@ visible: true
 #  available: true
 #  src: ""
 
-# program area card data
+# Value (used on program area page cards, project pages, eventually SDG pages)
 # What problem this project addresses
 problem: 
 # How this project provides a solution to the problem
