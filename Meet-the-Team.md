@@ -16,3 +16,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Sushma Ramachandra Hegde - Slack DM](https://hackforla.slack.com/team/U0AUC3E1D2R)
 - [Michael Hughes - Slack DM](https://hackforla.slack.com/team/U0BMZF5MQE9)
 - [Meghan OConnell - Slack DM](https://hackforla.slack.com/team/U0A6HT024Q7)
+- [Jung Hwan Kim (Nathan) - Slack DM](https://hackforla.slack.com/team/U0AUUE6NSJV)
