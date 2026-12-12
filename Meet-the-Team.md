@@ -16,3 +16,4 @@ Feel free to Slack DM anyone on this list in case you have any questions.
 - [Meghan OConnell - Slack DM](https://hackforla.slack.com/team/U0A6HT024Q7)
 - [Jung Hwan Kim (Nathan) - Slack DM](https://hackforla.slack.com/team/U0AUUE6NSJV)
 - [Anthony Lo - Slack DM](https://hackforla.slack.com/team/U050RCWBTJ7)
+- [Jonathan Alvarez - Slack DM](https://hackforla.slack.com/team/U0AGX3N9TT8)
